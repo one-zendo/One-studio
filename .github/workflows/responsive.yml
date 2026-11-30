@@ -22,11 +22,17 @@ jobs:
           mkdir -p test-results
           node scripts/build-portfolio.mjs
           node tests/portfolio-preview.mjs
+          node tests/good-cut.mjs
       - uses: actions/upload-artifact@v4
         if: success()
         with:
           name: consolidated-portfolio-preview
           path: portfolio-preview/
+      - uses: actions/upload-artifact@v4
+        if: success()
+        with:
+          name: good-cut-preview
+          path: projects/the-good-cut/
       - uses: actions/upload-pages-artifact@v3
         if: success() && github.ref == 'refs/heads/main'
         with:
