@@ -22,7 +22,7 @@ Use this sequence independently for every site. Status below applies to flagship
 - [x] 14 Review
 
 ## 4. Brand identity
-- [ ] 15 Naming and messaging
+- [x] 15 Naming and messaging
 - [ ] 16 Original logo
 - [ ] 17 Variants and favicon
 - [ ] 18 Colors
