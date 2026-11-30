@@ -1,3 +1,3 @@
 # One Studio
 
-Single flagship portfolio. Run `node scripts/build-portfolio.mjs` to package the static preview. GitHub Actions runs Chromium and WebKit checks before preview deployment. Commercial release remains subject to founder approval and suitable hosting.
+Single flagship static portfolio. Open `index.html` locally to preview. GitHub Actions packages the three website files and deploys the preview. Commercial release remains subject to founder approval and suitable hosting.
