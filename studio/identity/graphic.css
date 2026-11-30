@@ -1,0 +1,31 @@
+:root {
+  --os-radius-detail: 6px;
+  --os-radius-control: 10px;
+  --os-radius-card: 16px;
+  --os-radius-editorial: 24px;
+  --os-radius-pill: 9999px;
+  --os-border-width: 1px;
+  --os-focus-width: 2px;
+  --os-focus-offset: 3px;
+  --os-icon-small: 16px;
+  --os-icon-inline: 20px;
+  --os-icon-control: 24px;
+  --os-icon-feature: 32px;
+  --os-icon-stroke: 1.75;
+  --os-icon-gap: 8px;
+  --os-target-min: 44px;
+  --os-motif-opacity: .12;
+}
+.os-icon {
+  display: inline-block;
+  inline-size: var(--os-icon-control);
+  block-size: var(--os-icon-control);
+  flex-shrink: 0;
+  vertical-align: middle;
+  color: inherit;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: var(--os-icon-stroke);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
