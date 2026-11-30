@@ -1,0 +1,319 @@
+{
+  "language": "en-CA",
+  "status": "copy ready except evidence and implementation dependent fields",
+  "pages": {
+    "index.html": {
+      "title": "One Studio — Independent creative & digital studio",
+      "h1": "Your ideas. Beautifully online.",
+      "lead": "Thoughtful digital experiences for people, brands and businesses.",
+      "sections": [
+        [
+          "Selected work",
+          "Explore independent design concepts, each with a personality of its own."
+        ],
+        [
+          "What we do",
+          "Website design, development and redesign, with care for the details that make a digital experience feel right."
+        ],
+        [
+          "A simple place to start",
+          "CA$149 for up to three standard pages and two revision rounds. Domain, hosting, paid integrations and applicable taxes are separate. Advanced apps and checkout are excluded."
+        ],
+        [
+          "Independent by design",
+          "A founder-led creative practice based in Canada, available for freelance projects worldwide."
+        ],
+        [
+          "Have something in mind?",
+          "Tell us about your idea. We can work out the next step together."
+        ]
+      ],
+      "links": [
+        {
+          "label": "Explore our work",
+          "route": "work/index.html"
+        },
+        {
+          "label": "View pricing",
+          "route": "pricing/index.html"
+        },
+        {
+          "label": "Say hello",
+          "route": "contact/index.html"
+        }
+      ]
+    },
+    "work/index.html": {
+      "title": "Work — One Studio",
+      "h1": "Selected work.",
+      "lead": "Different ideas. Distinct identities. Thoughtful digital design.",
+      "sections": [
+        [
+          "Independent concepts",
+          "These projects are self-initiated demonstrations, not commissioned client work."
+        ]
+      ],
+      "requires": [
+        "verified project screenshots and case study links"
+      ],
+      "links": [
+        {
+          "label": "Explore case studies",
+          "route": "work/case-studies/index.html"
+        },
+        {
+          "label": "Say hello",
+          "route": "contact/index.html"
+        }
+      ]
+    },
+    "work/case-studies/index.html": {
+      "title": "Case studies — One Studio",
+      "h1": "Behind the design.",
+      "lead": "Explore the thinking, creative decisions and development behind our independent concepts.",
+      "sections": [
+        [
+          "Our approach",
+          "Each concept starts with a purpose, then brings together visual identity, content and interaction."
+        ]
+      ],
+      "requires": [
+        "verified case study entries"
+      ],
+      "links": [
+        {
+          "label": "Back to work",
+          "route": "work/index.html"
+        },
+        {
+          "label": "Say hello",
+          "route": "contact/index.html"
+        }
+      ]
+    },
+    "services/index.html": {
+      "title": "Services — One Studio",
+      "h1": "Design for your next idea.",
+      "lead": "From a first website to a fresh direction for an existing one.",
+      "sections": [
+        [
+          "Website design",
+          "Clear layouts, distinctive visual identities and thoughtful experiences for different screen sizes."
+        ],
+        [
+          "Website development",
+          "Responsive websites built around your agreed content and requirements."
+        ],
+        [
+          "Website redesign",
+          "A fresh look and clearer structure for a website that needs a new direction."
+        ],
+        [
+          "Custom digital projects",
+          "Have something different in mind? We can discuss the requirements and prepare an individual quote."
+        ]
+      ],
+      "links": [
+        {
+          "label": "View pricing",
+          "route": "pricing/index.html"
+        },
+        {
+          "label": "How we work",
+          "route": "process/index.html"
+        },
+        {
+          "label": "Say hello",
+          "route": "contact/index.html"
+        }
+      ]
+    },
+    "pricing/index.html": {
+      "title": "Pricing — One Studio",
+      "h1": "Clear pricing. Thoughtful work.",
+      "lead": "Start with a straightforward website package, or discuss a custom project.",
+      "sections": [
+        [
+          "Introductory website package",
+          "CA$149 for up to three standard pages and two revision rounds. Domain, hosting, paid integrations and applicable taxes are separate. Advanced apps and checkout are excluded."
+        ],
+        [
+          "Custom projects",
+          "Larger websites and other freelance projects are quoted individually in a clearly stated currency. We agree on scope and costs before work begins."
+        ]
+      ],
+      "links": [
+        {
+          "label": "How we work",
+          "route": "process/index.html"
+        },
+        {
+          "label": "Say hello",
+          "route": "contact/index.html"
+        }
+      ]
+    },
+    "about/index.html": {
+      "title": "About — One Studio",
+      "h1": "Independent by design.",
+      "lead": "One Studio is an independent creative and digital studio and founder-led freelance practice.",
+      "sections": [
+        [
+          "Made for people",
+          "We believe good digital design should be clear, approachable and useful, with a personality that feels true to the idea behind it."
+        ],
+        [
+          "Based in Canada",
+          "Available for projects across Canada and freelance opportunities worldwide."
+        ]
+      ],
+      "links": [
+        {
+          "label": "Explore our work",
+          "route": "work/index.html"
+        },
+        {
+          "label": "Say hello",
+          "route": "contact/index.html"
+        }
+      ]
+    },
+    "process/index.html": {
+      "title": "Process — One Studio",
+      "h1": "From idea to online.",
+      "lead": "A straightforward process, with clear expectations along the way.",
+      "sections": [
+        [
+          "01 — Discover",
+          "Tell us about your idea, audience and goals."
+        ],
+        [
+          "02 — Agree",
+          "We confirm scope, costs, responsibilities, ownership and handover terms before work begins."
+        ],
+        [
+          "03 — Design and build",
+          "We develop the agreed website and share it for review."
+        ],
+        [
+          "04 — Refine",
+          "The introductory package includes two revision rounds. Additional work is agreed separately."
+        ],
+        [
+          "05 — Handover",
+          "We review the agreed deliverables together and provide the files and guidance specified in our agreement."
+        ]
+      ],
+      "links": [
+        {
+          "label": "View services",
+          "route": "services/index.html"
+        },
+        {
+          "label": "Say hello",
+          "route": "contact/index.html"
+        }
+      ]
+    },
+    "contact/index.html": {
+      "title": "Contact — One Studio",
+      "h1": "Say hello.",
+      "lead": "A new idea, a website that needs a fresh start, or a question about working together? Tell us what you have in mind.",
+      "fields": [
+        {
+          "label": "Your name",
+          "required": true
+        },
+        {
+          "label": "Email address",
+          "required": true
+        },
+        {
+          "label": "Tell us about your project",
+          "required": true
+        },
+        {
+          "label": "Budget",
+          "required": false
+        },
+        {
+          "label": "Preferred timing",
+          "required": false
+        }
+      ],
+      "help": "Please leave out passwords, payment details and other sensitive information.",
+      "requires": [
+        "verified delivery method",
+        "verified fallback contact",
+        "accurate privacy notice",
+        "transport-specific submit and status messages"
+      ]
+    },
+    "privacy/index.html": {
+      "title": "Privacy — One Studio",
+      "h1": "Your privacy.",
+      "status": "blocked for publication",
+      "requires": [
+        "actual controller identity and contact",
+        "actual hosting logs and collection",
+        "purposes and legal requirements",
+        "processors and transfers",
+        "retention",
+        "rights and complaint contact"
+      ],
+      "sections": []
+    },
+    "404.html": {
+      "title": "Page not found — One Studio",
+      "h1": "A little off track.",
+      "lead": "We couldn't find that page. You can head home or explore our work.",
+      "links": [
+        {
+          "label": "Back to home",
+          "route": "index.html"
+        },
+        {
+          "label": "Explore our work",
+          "route": "work/index.html"
+        }
+      ]
+    }
+  },
+  "caseStudy": {
+    "disclosure": "Independent concept website by One Studio; not an operating business.",
+    "headings": [
+      "The idea",
+      "Design direction",
+      "The experience",
+      "Development"
+    ],
+    "requires": [
+      "verified project name and context",
+      "actual design decisions",
+      "actual screenshots and alt text",
+      "verified implementation details",
+      "verified demo URL"
+    ],
+    "links": [
+      {
+        "label": "Back to work",
+        "route": "work/index.html"
+      },
+      {
+        "label": "Say hello",
+        "route": "contact/index.html"
+      }
+    ]
+  },
+  "shared": {
+    "cta": {
+      "label": "Say hello",
+      "route": "contact/index.html"
+    },
+    "footer": "One Studio — Independent creative & digital studio",
+    "skip": "Skip to content",
+    "conceptSignature": "Designed by One Studio",
+    "menu": "Menu",
+    "closeMenu": "Close menu"
+  }
+}
