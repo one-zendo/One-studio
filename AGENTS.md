@@ -79,17 +79,3 @@ Provide the actual working website or verified preview, genuine rendered screens
 
 ### 25 — Governing principle
 Every website represents One Studio's reputation. Create work that demonstrates original thinking, exceptional visual craftsmanship, genuine commercial understanding and professional engineering. Prioritize meaningful quality over superficial decoration, unnecessary complexity and rapid but careless output. Deliver the strongest achievable website within the available tools, resources and zero-spending constraint. Begin actual production immediately when a project is requested.
-
-## Mandatory sequential production gates (founder-directed amendment)
-This section governs execution and takes precedence over any conflicting autonomy or immediate implementation language above. Do not treat the master prompt as an unordered checklist. For a new showcase, complete stages in sequence:
-1. Research and strategy: recorded sources, customer needs, competitors, positioning and conversion objective.
-2. Brand identity: resolved name, vector identity, palette, typography and voice with actual artifacts.
-3. Art direction: two distinct directions, selected direction and composition/imagery rationale.
-4. Visual assets: actual original or rights-cleared assets, inspected and provenance recorded.
-5. UX and content: sitemap, customer flows, final copy and interaction requirements.
-6. Interface design: actual page designs or non-production visual prototypes, component tokens, mobile/tablet/desktop compositions and review. A verbal description alone is not a design deliverable.
-7. Development: implement the completed design, preserve flagship and safeguards.
-8. Quality assurance: actual browser evidence, visual comparison against design, functional/accessibility checks, defect repair and retest.
-9. Delivery: verified preview, case study, portfolio integration and authorized release.
-
-At the start of every turn read AGENTS.md and SAVE-POINT.md and verify the active project and current gate. Work only on the earliest unfinished gate. Before advancing, record the actual deliverable locations, verification evidence, completed requirements and remaining blockers in SAVE-POINT.md and synchronize HQ. A gate is complete only when its deliverables exist and have been inspected; plans, promises, unsupported claims and test success alone cannot substitute for the required evidence. If blocked, keep the gate open and perform supported work within it. Never start production website code before gate 6 is complete. Do not advance automatically across a missing gate, restart a project, or repeatedly rewrite the operating prompt. Continue from the verified save point when the founder says Continue. Routine decisions do not require approval; founder-directed stop/reset and financial/publication authority remain binding. Multiple gates may be completed in a turn only with separate evidence and saved closure for each before beginning the next. Zero additional spending.
