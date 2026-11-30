@@ -6,3 +6,5 @@ Founder-approved primary CTA: Say hello (supersedes Let's work together).
 Founder decision: flagship milestones 23–26 are deferred, not completed, and are not prerequisites for milestone 27 or flagship launch. Use actual concept website screenshots, typography and existing original vector assets; commission or generate photography only when a concrete need arises. Image quality, provenance and accessibility gates still apply to assets actually used. Showcase photography requirements remain independent. Zero spending.
 
 Status: 38 completed milestones (01–22 and 27–42); 4 deferred (23–26); 34 pending. Phase 07 underway. No deployed flagship routes yet.
+
+Commercial-first verification update: run 46355661425 at commit 255d339 passed 704 responsive observations with zero failures and all 16 fresh-reset browser checks across Chromium/WebKit. Artifact 15348157811 uploaded; new screenshots not visually inspected. Actual browser zoom and manual accessibility remain open; Phase 07 not closed. Master planner synchronized at dc5151a. Noncritical polish belongs in refinement; release gates remain mandatory. CAD0 additional spending.
