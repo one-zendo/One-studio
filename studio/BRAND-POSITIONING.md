@@ -19,3 +19,5 @@ Lead with customer benefit and work, then price and process; show ownership/hand
 Business strategy deliverables 05–09 complete as planning records. Next 10 Professional creative references: research credible agency and editorial references, document transferable principles without copying layouts, assets or brand identities. No visual identity finalized yet.
 
 Founder scope clarification: serve small businesses anywhere in Canada; Calgary is the initial local research market, not a geographic service restriction. National demand remains unvalidated. Existing pricing and creative direction unchanged.
+
+Founder-approved public messaging: Your business. Beautifully online. Supporting copy: Thoughtful websites for businesses across Canada. Mission: Helping Canadian businesses modernize, one website at a time. Small businesses, startups and independent professionals are internal acquisition priorities, not public eligibility restrictions. Supersedes narrower public messaging; CA$149 scope unchanged.
