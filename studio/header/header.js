@@ -12,8 +12,8 @@ export function initHeader(header) {
     const restore = !wide.matches && nav.contains(document.activeElement);
     const menuFocused = document.activeElement === button;
     button.hidden = wide.matches;
-    if (wide.matches && menuFocused) nav.querySelector('a')?.focus();
     setOpen(false, restore);
+    if (wide.matches && menuFocused) nav.querySelector('a')?.focus();
   };
   button.addEventListener('click', () => setOpen(nav.hidden));
   header.addEventListener('keydown', event => {
