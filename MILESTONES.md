@@ -38,7 +38,7 @@ Use this sequence independently for every site. Status below applies to flagship
 - [ ] 26 Optimization and library — DEFERRED (not completed)
 
 ## 6. Experience architecture
-- [ ] 27 Sitemap
+- [x] 27 Sitemap
 - [ ] 28 Journeys
 - [ ] 29 Navigation
 - [ ] 30 Content strategy
