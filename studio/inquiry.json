@@ -1,0 +1,74 @@
+{
+  "status": "planned-blocked-until-recipient-verified",
+  "route": "contact/index.html",
+  "transport": {
+    "type": "mailto",
+    "recipient": null,
+    "verified": false,
+    "subject": "One Studio — Project inquiry",
+    "submitLabel": "Open email draft",
+    "fallback": [
+      "Copy message",
+      "Copy verified email address"
+    ],
+    "successClaim": false
+  },
+  "fields": [
+    {
+      "id": "name",
+      "label": "Your name",
+      "required": true,
+      "maxLength": 100,
+      "autocomplete": "name"
+    },
+    {
+      "id": "email",
+      "label": "Email address",
+      "required": true,
+      "type": "email",
+      "maxLength": 254,
+      "autocomplete": "email"
+    },
+    {
+      "id": "project",
+      "label": "Tell us about your project",
+      "required": true,
+      "maxLength": 1200
+    },
+    {
+      "id": "budget",
+      "label": "Budget",
+      "required": false,
+      "maxLength": 100
+    },
+    {
+      "id": "timing",
+      "label": "Preferred timing",
+      "required": false,
+      "maxLength": 100
+    }
+  ],
+  "messages": {
+    "draft": "Your email app may open with a draft. Review and send it there.",
+    "fallback": "If your email app did not open, copy your message and send it to our verified email address.",
+    "invalid": "Please review the highlighted fields.",
+    "unavailable": "Contact is not available yet.",
+    "copied": "Message copied.",
+    "copyError": "Select and copy the message manually."
+  },
+  "privacy": {
+    "websiteStorage": false,
+    "analytics": false,
+    "thirdPartyFormService": false,
+    "noticeRoute": "privacy/index.html",
+    "status": "pending actual hosting and email practices"
+  },
+  "releaseGate": [
+    "founder-approved public recipient",
+    "verified inbox receipt and reply",
+    "verified copy fallback",
+    "accurate privacy notice",
+    "browser and accessibility tests",
+    "commercial hosting terms verified"
+  ]
+}
