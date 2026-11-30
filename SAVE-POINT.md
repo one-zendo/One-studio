@@ -1,2 +1,2 @@
 # Save point — Reborn V2.0
-Milestones 01–08 complete. Commercial objectives committed and HQ readback verified. Targets illustrative, no verified sales baseline. Next 09 Brand positioning. Featured GOODPAW, NORTHLINE, Sunday retained; additional slots and order provisional. No website source or deployment yet. Legacy repositories untouched. CAD0 spending.
+Milestones 01–09 complete; phases 01 Foundation and 02 Business strategy complete. Brand positioning committed and HQ readback verified. Messaging proposed; customer validation and trademark clearance pending. Next 10 Professional references. Featured GOODPAW, NORTHLINE, Sunday retained; additional slots and order provisional. No website source or deployment yet. Legacy repositories untouched. CAD0 spending.
