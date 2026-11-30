@@ -40,3 +40,5 @@ Founder-approved public messaging: Your business. Beautifully online. Supporting
 
 
 Current founder-approved dual positioning (supersedes earlier public messaging): One Studio is an independent creative and digital studio and founder-led freelance practice. Headline: Your ideas. Beautifully online. Supporting copy: Thoughtful digital experiences for people, brands and businesses. Canada is the primary direct-client market; international freelance opportunities welcome. Small businesses remain an internal acquisition priority, not an eligibility restriction. Apple Blue, Neighbourhood Studio and CA$149 fixed website scope unchanged.
+
+Current flagship brand authority: BRAND.md supersedes conflicting historical identity wording; founder decisions and QUALITY.md release gates remain binding. Primary CTA Say hello.
