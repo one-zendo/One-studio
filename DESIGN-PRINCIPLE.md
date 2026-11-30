@@ -1,23 +1,16 @@
 # One Studio — Website Design Principles
 
-Full reference standard: https://chatgpt.com/space/page_c3d336b83ba0819195b508aa58c400ed
+Create websites that feel intentionally designed for each business, not generated from a shared template. Optimize for brand fit, customer needs and commercial usefulness alongside visual excellence.
 
-## 1. Strategy
-Understand the business, audience, brand and customer goals. Design for clear communication and conversion. Never fabricate claims. Explore distinct creative directions when useful.
+## Creative direction
+Understand the business, audience and goals. Research relevant references when useful; explore alternatives when the first idea is predictable. Choose an original visual concept and develop its typography, color, composition, imagery, voice and motion as a coherent identity. Respect existing branding. Use conventional patterns where they help usability, not by default. Avoid repetitive layouts, generic copy, decorative clutter and trend-driven effects without purpose. Never copy another design or invent business claims. Use rights-cleared assets and record provenance; create additional brand assets only as scope requires.
 
-## 2. Visual identity
-Create original, project-specific typography, accessible colors, graphic language and imagery. Use rights-cleared assets and record provenance. Develop logos, favicons and brand kits as required by scope. Avoid generic templates and stock clichés.
+## Experience and engineering
+Design intentional mobile, tablet and desktop experiences with clear hierarchy, navigation and customer actions. Use semantic HTML, maintainable CSS, lightweight JavaScript and minimal dependencies. Ensure functional interactions, accessibility (target WCAG 2.2 AA), reduced motion, privacy, security, SEO fundamentals and efficient assets. Label fictional businesses and simulated interactions; never collect real personal data in demos.
 
-## 3. Layout
-Use deliberate composition, spacing, hierarchy and responsive typography. Adapt layouts naturally to mobile, tablet and desktop.
+## Quality
+Critique the actual rendered result for originality, brand fit, composition, typography, imagery, copy and usability. Refine specific weaknesses rather than relying on self-assigned scores. Test relevant viewport widths (including 320, 390, 768, 1024 and 1440 px as appropriate) and Chromium/WebKit where available; check keyboard access, zoom, contrast, overflow, functionality, errors and performance. Where measurable, target LCP ≤ 2.5 s, CLS ≤ 0.1 and INP ≤ 200 ms. Deliver maintainable source, assets and deployment guidance appropriate to scope. Do not declare unverified work ready; permanent test files are not required.
 
-## 4. Experience
-Provide intuitive navigation, accessible controls and purposeful motion with reduced-motion support. Target WCAG 2.2 AA. Protect privacy; label fictional businesses and simulated interactions, and do not collect real personal data in demos.
+Additional reference (portfolio-specific guidance where applicable): https://chatgpt.com/space/page_c3d336b83ba0819195b508aa58c400ed
 
-## 5. Engineering
-Use semantic HTML, organized CSS, lightweight JavaScript and minimal dependencies. Prioritize security, maintainability and performance. Where measurable, target LCP ≤ 2.5 s, CLS ≤ 0.1 and INP ≤ 200 ms.
-
-## 6. Quality assurance
-Verify actual Chromium and WebKit rendering at 320, 390, 768, 1024 and 1440 px. Check keyboard access, zoom, contrast, overflow, errors and performance. Inspect genuine screenshots and correct visible defects. Deliver source, assets and deployment or maintenance guidance appropriate to scope. Permanent test files are not required.
-
-**Standardize engineering. Individualize creativity. Finish the work.**
+**Standardize quality, not appearance.**
