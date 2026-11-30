@@ -1,0 +1,143 @@
+{
+  "status": "planned",
+  "pages": [
+    {
+      "name": "Home",
+      "path": "index.html",
+      "sections": [
+        "Approved headline and supporting copy",
+        "Selected work with actual screenshots",
+        "Services overview",
+        "CA$149 offer and exclusions link",
+        "Founder-led introduction",
+        "Say hello"
+      ]
+    },
+    {
+      "name": "Work",
+      "path": "work/index.html",
+      "sections": [
+        "Concept disclosure",
+        "Featured GOODPAW, NORTHLINE, Sunday when ready",
+        "Actual screenshots and case study links",
+        "Say hello"
+      ]
+    },
+    {
+      "name": "Case studies",
+      "path": "work/case-studies/index.html",
+      "sections": [
+        "Concept index",
+        "Project context and design goals",
+        "Actual implementation evidence",
+        "Verified demo links",
+        "Related services and Say hello"
+      ]
+    },
+    {
+      "name": "Services",
+      "path": "services/index.html",
+      "sections": [
+        "Website design",
+        "Website development",
+        "Redesign",
+        "Custom digital projects subject to scope",
+        "Pricing and process links",
+        "Say hello"
+      ]
+    },
+    {
+      "name": "Pricing",
+      "path": "pricing/index.html",
+      "sections": [
+        "CA$149 introductory package",
+        "Included pages and revisions",
+        "Separate costs and exclusions",
+        "Custom quotation",
+        "Say hello"
+      ]
+    },
+    {
+      "name": "About",
+      "path": "about/index.html",
+      "sections": [
+        "Founder-led independent practice",
+        "Canada and worldwide freelance availability",
+        "Design principles",
+        "Work and Say hello"
+      ]
+    },
+    {
+      "name": "Process",
+      "path": "process/index.html",
+      "sections": [
+        "Discovery",
+        "Scope and agreement",
+        "Design and build",
+        "Two revision rounds for package",
+        "Acceptance and handover",
+        "Say hello"
+      ]
+    },
+    {
+      "name": "Contact",
+      "path": "contact/index.html",
+      "sections": [
+        "Friendly introduction",
+        "Essential project and reply details",
+        "Optional timing and budget",
+        "Privacy and verified contact fallback"
+      ]
+    },
+    {
+      "name": "Privacy",
+      "path": "privacy/index.html",
+      "sections": [
+        "Actual controller and contact details",
+        "Actual collection and purposes",
+        "Retention and sharing",
+        "Rights and contact"
+      ]
+    },
+    {
+      "name": "404",
+      "path": "404.html",
+      "sections": [
+        "Plain-language missing page message",
+        "Home and Work recovery links"
+      ]
+    }
+  ],
+  "caseStudyDetail": [
+    "Concept disclosure",
+    "Design challenge",
+    "Creative decisions",
+    "Actual screenshots",
+    "Verified implementation and demo",
+    "Related service",
+    "Say hello"
+  ],
+  "offer": {
+    "currency": "CAD",
+    "amount": 149,
+    "maxStandardPages": 3,
+    "revisionRounds": 2,
+    "separate": [
+      "domain",
+      "hosting",
+      "paid integrations",
+      "applicable taxes"
+    ],
+    "excluded": [
+      "advanced apps",
+      "checkout"
+    ]
+  },
+  "primaryCTA": "Say hello",
+  "assetPolicy": "Actual verified screenshots first; no fictional clients or placeholder screenshots at release",
+  "featured": [
+    "goodpaw",
+    "northline",
+    "sunday"
+  ]
+}
