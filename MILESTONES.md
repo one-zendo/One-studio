@@ -28,7 +28,7 @@ Use this sequence independently for every site. Status below applies to flagship
 - [x] 18 Colors
 - [x] 19 Typography
 - [x] 20 Graphic language and icons
-- [ ] 21 Guidelines
+- [x] 21 Guidelines
 
 ## 5. Photography
 - [ ] 22 Art direction
