@@ -54,7 +54,7 @@ Use this sequence independently for every site. Status below applies to flagship
 - [x] 38 Homepage wireframe
 - [x] 39 Internal wireframes
 - [x] 40 High fidelity home
-- [ ] 41 High fidelity internal pages
+- [x] 41 High fidelity internal pages
 - [ ] 42 Mobile and tablet
 - [ ] 43 Design verification
 
