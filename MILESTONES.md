@@ -17,7 +17,7 @@ Use this sequence independently for every site. Status below applies to flagship
 ## 3. Creative direction
 - [x] 10 Professional references
 - [x] 11 Concept exploration
-- [ ] 12 Moodboard
+- [x] 12 Moodboard
 - [ ] 13 Definitive art direction
 - [ ] 14 Review
 
