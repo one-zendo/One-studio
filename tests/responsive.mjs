@@ -22,7 +22,7 @@ for(const engine of [chromium,webkit]){
  if(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth+1)){failures++;console.error('Text spacing overflow',engine.name(),width,name);}
  await spacing.evaluate(el=>el.remove());
  const zoom=await page.addStyleTag({content:'html { font-size:200% !important; }'});
- if(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth+1)){failures++;console.error('Text resize overflow',engine.name(),width,name);}
+ if(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth+1)){failures++;console.error('Text resize overflow',engine.name(),width,name,await page.evaluate(()=>[...document.querySelectorAll('body *')].filter(e=>e.getBoundingClientRect().right>innerWidth+1).slice(0,12).map(e=>({tag:e.tagName,cls:e.className,right:e.getBoundingClientRect().right}))));}
  await zoom.evaluate(el=>el.remove());
  }
  if(width<1024){const menu=page.locator('.os-menu');await menu.click();if(await menu.getAttribute('aria-expanded')!=='true')failures++;await page.keyboard.press('Escape');if(await menu.getAttribute('aria-expanded')!=='false')failures++;}
