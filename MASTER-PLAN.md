@@ -37,3 +37,6 @@ Act as creative director, strategist, art director, photographer, UX designer, c
 Apple System Blue: #007AFF (light), #0A84FF (dark). Use for the Studio wordmark accent and flagship brand accents; contrast-adjust interactive text as necessary to meet WCAG AA. Preserve independent concept brand palettes and adapt the signature where contrast requires. Supersedes #3478F6 for One Studio branding.
 
 Founder-approved public messaging: Your business. Beautifully online. Supporting copy: Thoughtful websites for businesses across Canada. Mission: Helping Canadian businesses modernize, one website at a time. Small businesses, startups and independent professionals are internal acquisition priorities, not public eligibility restrictions. Supersedes narrower public messaging; CA$149 scope unchanged.
+
+
+Current founder-approved dual positioning (supersedes earlier public messaging): One Studio is an independent creative and digital studio and founder-led freelance practice. Headline: Your ideas. Beautifully online. Supporting copy: Thoughtful digital experiences for people, brands and businesses. Canada is the primary direct-client market; international freelance opportunities welcome. Small businesses remain an internal acquisition priority, not an eligibility restriction. Apple Blue, Neighbourhood Studio and CA$149 fixed website scope unchanged.
