@@ -1,3 +1,3 @@
-# One Studio Reborn
-Authoritative production: MASTER-PLAN.md, QUALITY.md, MILESTONES.md, SAVE-POINT.md.
-Zero spending; preserve prior repositories. Flagship: studio/. Featured concepts: GOODPAW, NORTHLINE, Sunday. Additional proposed showcases: SORA, AXIS, OBJECT; MORROW and MERIDIAN preserved in archives. Expanded roster not final. Project directories use neutral slots until reconciled. All concept sites require Designed by One Studio footer and explicit concept disclosure.
+# One Studio
+
+Primary repository for the consolidated portfolio and Reborn flagship. Root index.html, style.css and app.js are the migrated portfolio source; original concepts: Fern Hour, Still Current, Kiln & Letter. CI produces portfolio-preview/ with generated screenshots and retains the separate Reborn site/ build. Neither package is cleared for commercial release. See MASTER-PLAN.md, QUALITY.md, MILESTONES.md and SAVE-POINT.md. Original Portfolio repository remains intact.
