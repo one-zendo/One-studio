@@ -1,0 +1,2 @@
+# Save point — Reborn V2.0
+Foundation: repository and production protocol verified. Master plan committed and HQ copy read back; signature approved. Existing repositories untouched. Next unfinished foundation work: reconcile HQ project records, establish detailed project structure and quality documentation; then business strategy. No website source, design or deployment completed. HQ root still contains older priority and needs reconciliation.
