@@ -14,7 +14,7 @@ for(const engine of [chromium,webkit]){
  await page.evaluate(t=>document.documentElement.dataset.theme=t,theme);
  const result=await page.evaluate(()=>{const h=document.querySelector('.os-header');window.scrollTo(0,500);return {overflow:document.documentElement.scrollWidth>innerWidth+1,sticky:Math.abs(h.getBoundingClientRect().top)<2};});
  observations++;
- if([320,768,1440].includes(width)&&height===900) await page.screenshot({path:`test-results/${engine.name()}-${width}-${name}-${theme}.png`,fullPage:true});
+ if([320,768,1440].includes(width)&&height===900) { await page.evaluate(()=>window.scrollTo(0,0)); await page.screenshot({path:`test-results/${engine.name()}-${width}-${name}-${theme}.png`,fullPage:true}); }
  if(result.overflow||!result.sticky){failures++;console.error(engine.name(),width,height,name,theme,result);}
  }
  if(width===320||width===768){
