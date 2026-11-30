@@ -1,6 +1,6 @@
 # One Studio Reborn — Master Portfolio Production Plan V2.0
 ## Mission and scope
-Seven complete independent websites: flagship One Studio, SORA (beauty), NORTHLINE (architecture), GOODPAW (pet care), and three proposed concepts in hospitality, fitness and retail subject to reconciliation with existing HQ records. Zero spending. Preserve old repositories; no inherited visual decisions. Honest concept disclosures; no fabricated clients, testimonials or credentials.
+Seven independent websites remain the long-term scope: flagship One Studio and six entirely new original showcase concepts. First commercial release targets the flagship and three original showcases; the remaining three follow. Previous showcase identities, layouts and assets are archived and excluded. Zero spending; honest concept disclosures; no fabricated clients, testimonials or credentials.
 ## Twelve-phase curriculum (per project)
 1. Foundation: repository permissions, documentation, quality standards, structure and save points.
 2. Business strategy: brief, audience, competitors, commercial objectives, positioning.
@@ -15,23 +15,16 @@ Seven complete independent websites: flagship One Studio, SORA (beauty), NORTHLI
 11. Publication: deployment configuration, public deployment, live verification, presentation screenshots, case study.
 12. Commercial release: portfolio integration, services/pricing, inquiry verification, outreach materials, commercial readiness.
 ## Page architecture
-One Studio: Home, Work, Case Studies, Services, Pricing, About, Process, Contact, Privacy, 404.
-SORA: Home, Services, Service Details, Pricing, Gallery, About, Booking Inquiry, Contact, 404.
-NORTHLINE: Home, Projects, Project Studies, Architecture Services, Studio, Process, Contact, 404.
-GOODPAW: Home, Grooming Services, Packages/Pricing, Approach, Gallery, FAQ, Booking Inquiry, Contact, 404.
-Hospitality: Home, Menu, Story, Gallery, Location, Contact, 404.
-Fitness: Home, Programs, Coaching, Memberships, About, FAQ, Contact, 404.
-Retail: Home, Collections, Catalog, Product Details, Bag, About, Contact, 404.
-Clearly label simulated bookings, shopping and inquiries; no real transactions on concept sites.
+One Studio: Home, Work, Case Studies, Services, Pricing, About, Process, Contact, Privacy, 404. New showcase routes are determined by each original concept’s customer journey; prioritize service information, clear calls to action and simulated booking where relevant. Clearly label simulated bookings, shopping and inquiries; no real transactions on concept sites.
 ## Global Signature Standard — founder approved
 Exact visible wording: **Designed by One Studio**. Mandatory on every demonstration website footer and linked to the verified flagship URL (use a valid relative link within the collection until deployment is verified). Adapt typography and color to the individual brand; maintain readable contrast, responsive wrapping, visible keyboard focus, semantic anchor, accessible name and subtle reduced-motion-safe hover. Separate explicit concept-work disclosure, e.g. “Independent concept website by One Studio; not an operating business.” Test footer and backlink on every page and viewport. Flagship may use a self-credit without redundant self-link. No invented copyright ownership.
 ## Design and engineering
 Independent responsive type scales, brand/semantic colors, spacing, grids, components, iconography, original coherent imagery, motion timing/easing, navigation and hover/pressed/focus/disabled/loading states. WCAG 2.2 AA target; replace obsolete code rather than stack overrides.
-Repository: README.md, MASTER-PLAN.md, PRODUCTION.md (historical), SAVE-POINT.md, studio/, projects/{sora,northline,goodpaw,project-04,project-05,project-06}/, case-studies/, tests/, .github/workflows/. Each project owns brand guidelines, tokens, source, assets and records.
+Repository: README.md, MASTER-PLAN.md, PRODUCTION.md (historical), SAVE-POINT.md, studio/, projects/ (six fresh concept directories, named after identity selection), case-studies/, tests/, .github/workflows/. Each project owns brand guidelines, tokens, source, assets and records.
 ## Release gates
 Lighthouse targets performance 95+, accessibility 100, best practices 95+, SEO 95+. Manual accessibility review required. No unresolved critical defects, broken internal links, unintended overflow, fabricated claims; test required interactions, mobile/tablet/desktop and verify actual public deployment.
 ## Execution and order
-Act as creative director, strategist, art director, photographer, UX designer, copywriter, engineer, QA and commercial strategist. Retrieve verified save point each turn; execute next unfinished milestone with actual deliverables; inspect, correct, commit, read back, synchronize HQ; provide exact next Continue prompt. If blocked, resume same milestone. No unnecessary approvals or spending. Finish flagship foundation and identity, then SORA, NORTHLINE, GOODPAW, remaining three projects, flagship integration, final QA and launch. Begin outreach when flagship and first three projects are ready. Completion requires all seven websites tested, publicly accessible, presented and integrated with verified inquiry mechanisms. Disclose limitations.
+Execute in commercial-first order: finish milestone 43 essential design checks; implement flagship architecture and functional production routes; develop three fresh original showcase websites; integrate genuine screenshots and case studies; verify inquiry delivery, accessibility, deployment and release gates; begin targeted Calgary outreach. Complete remaining three showcases after initial commercial release. Batch related implementation and verification work; avoid repeated inspection-only cycles. Keep manual accessibility and release gates mandatory, and move noncritical visual polish to the refinement phase without claiming it completed. Retrieve save point, commit actual deliverables, read back and synchronize HQ. No unnecessary approvals or spending. Full portfolio completion still requires all seven websites tested, public and integrated.
 
 ## Approved One Studio brand color
 Apple System Blue: #007AFF (light), #0A84FF (dark). Use for the Studio wordmark accent and flagship brand accents; contrast-adjust interactive text as necessary to meet WCAG AA. Preserve independent concept brand palettes and adapt the signature where contrast requires. Supersedes #3478F6 for One Studio branding.
