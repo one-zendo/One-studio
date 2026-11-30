@@ -16,6 +16,18 @@ for(const engine of [chromium,webkit]){
  for(const link of new Set(links))assert((await page.request.get(link)).ok(),link);
  assert.deepEqual(errors,[],name);assert.deepEqual(external,[],name+' must be self-contained');page.off('response',onError);page.off('request',onRequest);
  }
- console.log(engine.name()+': 11 production routes verified');
+ await page.goto(root+'contact.html');
+ await page.getByRole('button',{name:'Prepare message'}).click();
+ assert.equal(await page.locator('#draft-panel').isVisible(),false);
+ await page.locator('#name').fill('Example visitor');
+ await page.locator('#email').fill('visitor@example.com');
+ await page.locator('#project').fill('A small business website');
+ await page.getByRole('button',{name:'Prepare message'}).click();
+ assert.equal(await page.locator('#draft-panel').isVisible(),true);
+ assert.match(await page.locator('#draft').inputValue(),/A small business website/);
+ assert.match(await page.locator('#inquiry-status').innerText(),/Nothing has been sent/);
+ await page.locator('#project').fill('Updated project');
+ assert.equal(await page.locator('#draft-panel').isVisible(),false);
+ console.log(engine.name()+': 11 production routes and inquiry preparation verified');
  }finally{await browser.close()}
 }
