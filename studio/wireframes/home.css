@@ -1,4 +1,4 @@
-body { margin:0; background:var(--os-canvas); color:var(--os-ink); font:var(--os-type-body)/var(--os-leading-body) var(--os-font); }
+body { overflow-wrap:anywhere; margin:0; background:var(--os-canvas); color:var(--os-ink); font:var(--os-type-body)/var(--os-leading-body) var(--os-font); }
 .os-home-hero { display:grid; gap:var(--os-space-5); padding-block:var(--os-section-space); }
 .os-home-hero h1 { font-size:var(--os-type-display); line-height:var(--os-leading-display); letter-spacing:var(--os-tracking-display); font-weight:var(--os-weight-semibold); margin:0; overflow-wrap:anywhere; }
 .os-home-hero h1 span { display:block; color:var(--os-action); }
