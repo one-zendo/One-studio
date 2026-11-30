@@ -5,10 +5,10 @@ Use this sequence independently for every site. Status below applies to flagship
 - [x] 01 Repository permissions
 - [x] 02 Documentation
 - [x] 03 Quality standards
-- [ ] 04 Structure and save points
+- [x] 04 Structure and save points
 
 ## 2. Business strategy
-- [ ] 05 Business brief
+- [x] 05 Business brief
 - [ ] 06 Audience research
 - [ ] 07 Competitor analysis
 - [ ] 08 Commercial objectives
