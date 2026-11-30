@@ -17,6 +17,14 @@ for(const engine of [chromium,webkit]){
  if([320,768,1440].includes(width)&&height===900) await page.screenshot({path:`test-results/${engine.name()}-${width}-${name}-${theme}.png`,fullPage:true});
  if(result.overflow||!result.sticky){failures++;console.error(engine.name(),width,height,name,theme,result);}
  }
+ if(width===320||width===768){
+ const spacing=await page.addStyleTag({content:'* { line-height:1.5 !important; letter-spacing:.12em !important; word-spacing:.16em !important; } p { margin-block-end:2em !important; }'});
+ if(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth+1)){failures++;console.error('Text spacing overflow',engine.name(),width,name);}
+ await spacing.evaluate(el=>el.remove());
+ const zoom=await page.addStyleTag({content:'html { font-size:200% !important; }'});
+ if(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth+1)){failures++;console.error('Text resize overflow',engine.name(),width,name);}
+ await zoom.evaluate(el=>el.remove());
+ }
  if(width<1024){const menu=page.locator('.os-menu');await menu.click();if(await menu.getAttribute('aria-expanded')!=='true')failures++;await page.keyboard.press('Escape');if(await menu.getAttribute('aria-expanded')!=='false')failures++;}
  }
  await page.close();
