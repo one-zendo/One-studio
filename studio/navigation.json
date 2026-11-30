@@ -1,0 +1,90 @@
+{
+  "home": {
+    "label": "One Studio",
+    "route": "index.html"
+  },
+  "primary": [
+    {
+      "label": "Work",
+      "route": "work/index.html"
+    },
+    {
+      "label": "Services",
+      "route": "services/index.html"
+    },
+    {
+      "label": "About",
+      "route": "about/index.html"
+    }
+  ],
+  "cta": {
+    "label": "Say hello",
+    "route": "contact/index.html"
+  },
+  "footer": [
+    {
+      "label": "Work",
+      "route": "work/index.html"
+    },
+    {
+      "label": "Services",
+      "route": "services/index.html"
+    },
+    {
+      "label": "Pricing",
+      "route": "pricing/index.html"
+    },
+    {
+      "label": "About",
+      "route": "about/index.html"
+    },
+    {
+      "label": "Process",
+      "route": "process/index.html"
+    },
+    {
+      "label": "Contact",
+      "route": "contact/index.html"
+    },
+    {
+      "label": "Privacy",
+      "route": "privacy/index.html"
+    }
+  ],
+  "activeSections": {
+    "work/": "Work",
+    "services/": "Services",
+    "about/": "About"
+  },
+  "contextual": {
+    "404": [
+      "Home",
+      "Work"
+    ],
+    "Services": [
+      "Pricing",
+      "Process",
+      "Contact"
+    ],
+    "Work": [
+      "Case studies",
+      "Contact"
+    ],
+    "Case studies": [
+      "Work",
+      "Services",
+      "Contact"
+    ],
+    "Pricing": [
+      "Services",
+      "Contact"
+    ],
+    "Process": [
+      "Services",
+      "Contact"
+    ]
+  },
+  "compactBreakpointRem": 48,
+  "header": "sticky",
+  "mobileMenu": "disclosure"
+}
