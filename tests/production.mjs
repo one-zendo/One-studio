@@ -12,6 +12,7 @@ for(const engine of [chromium,webkit]){
  assert.equal(await page.locator('main').count(),1);
  assert.equal(await page.locator('meta[name=robots]').getAttribute('content'),'noindex,nofollow');
  assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth+1),false,name);
+ if(['index','work','case-studies'].includes(name)){const images=page.locator('img[src$="preview.jpg"]');assert.equal(await images.count(),3,name);for(const img of await images.all()){await img.scrollIntoViewIfNeeded();assert(await img.evaluate(async el=>{try{await el.decode();return el.naturalWidth===1200&&el.naturalHeight===750}catch{return false}}),name);}}
  const links=await page.locator('a[href]').evaluateAll(a=>a.map(x=>x.href).filter(x=>x.startsWith(location.origin+'/site/')&&!x.includes('#')));
  for(const link of new Set(links))assert((await page.request.get(link)).ok(),link);
  assert.deepEqual(errors,[],name);assert.deepEqual(external,[],name+' must be self-contained');page.off('response',onError);page.off('request',onRequest);

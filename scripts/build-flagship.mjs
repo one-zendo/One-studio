@@ -1,5 +1,6 @@
 import {readFile,mkdir,writeFile,copyFile} from 'node:fs/promises';
 import {resolve,dirname} from 'node:path';
+const projects=[['fern-hour','Fern Hour','Floral studio','A seasonal editorial identity and direct path from arrangement discovery to a simulated inquiry.'],['still-current','Still Current','Movement studio','A calm visual language and clear class selection for first-time visitors.'],['kiln-letter','Kiln &amp; Letter','Ceramics workshop','Warm material-inspired illustration and an approachable workshop selection flow.']];
 const pages=['home','work','case-studies','case-study-detail','services','pricing','about','process','contact','privacy','404'];
 const out=resolve('site');
 await mkdir(out,{recursive:true});
@@ -17,8 +18,11 @@ for(const page of pages){
   await copyFile(resolve('studio',asset),dest);
  }
  html=html.replaceAll('../studio/','assets/');
- if(page==='home')html=html.replace('<p>Our new collection is in development.</p>',"<ul class=\"os-editorial-list\"><li><h3>Fern Hour</h3><p>Floral studio · Independent concept</p><p>A seasonal editorial identity and direct path from arrangement discovery to a simulated inquiry.</p><a class=\"os-link\" href=\"projects/fern-hour/index.html\">Explore Fern Hour</a></li><li><h3>Still Current</h3><p>Movement studio · Independent concept</p><p>A calm visual language and clear class selection for first-time visitors.</p><a class=\"os-link\" href=\"projects/still-current/index.html\">Explore Still Current</a></li><li><h3>Kiln &amp; Letter</h3><p>Ceramics workshop · Independent concept</p><p>Warm material-inspired illustration and an approachable workshop selection flow.</p><a class=\"os-link\" href=\"projects/kiln-letter/index.html\">Explore Kiln &amp; Letter</a></li></ul>");
- if(page==='work'||page==='case-studies')html=html.replace('<p>Our new collection is in development.</p><a class="os-link" href="case-study-detail.html">Inspect case study layout specimen</a>',"<ul class=\"os-editorial-list\"><li><h3>Fern Hour</h3><p>Floral studio · Independent concept</p><p>A seasonal editorial identity and direct path from arrangement discovery to a simulated inquiry.</p><a class=\"os-link\" href=\"projects/fern-hour/index.html\">Explore Fern Hour</a></li><li><h3>Still Current</h3><p>Movement studio · Independent concept</p><p>A calm visual language and clear class selection for first-time visitors.</p><a class=\"os-link\" href=\"projects/still-current/index.html\">Explore Still Current</a></li><li><h3>Kiln &amp; Letter</h3><p>Ceramics workshop · Independent concept</p><p>Warm material-inspired illustration and an approachable workshop selection flow.</p><a class=\"os-link\" href=\"projects/kiln-letter/index.html\">Explore Kiln &amp; Letter</a></li></ul>");
+ const listing='<ul class="os-editorial-list">'+projects.map(([slug,name,industry,description])=>'<li><h3>'+name+'</h3><p>'+industry+' · Independent concept</p><a href="projects/'+slug+'/index.html"><img src="projects/'+slug+'/preview.jpg" width="1200" height="750" style="display:block;width:100%;height:auto" alt="'+name+' website screenshot" loading="lazy"></a><p>'+description+'</p><a class="os-link" href="projects/'+slug+'/index.html">Explore '+name+'</a></li>').join('')+'</ul>';
+ if(page==='home'||page==='work'||page==='case-studies')html=html.replace(/<p>Our new collection is in development\.<\/p>(?:<a[^>]*>Inspect case study layout specimen<\/a>)?/,listing);
+ html=html.replace(/<p>Internal preview: screenshots and case study evidence pending\.<\/p>/g,'').replace(/<aside id="route-reservations"[^>]*>[\s\S]*?<\/aside>/g,'').replace(/<section class="os-editorial os-page-requirements">[\s\S]*?<\/section>/g,'');
+ html=html.replace('Pre-release website · not yet accepting inquiries.','Portfolio preview · inquiries are not open yet.');
+
  await writeFile(resolve(out,page==='home'?'index.html':page+'.html'),html);
 }
 console.log('Generated '+pages.length+' pre-release flagship routes in site/');
