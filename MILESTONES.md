@@ -48,7 +48,7 @@ Use this sequence independently for every site. Status below applies to flagship
 ## 7. Interface design
 - [x] 33 Layout and spacing
 - [x] 34 Header and navigation
-- [ ] 35 Footer
+- [x] 35 Footer
 - [ ] 36 Buttons and controls
 - [ ] 37 Cards and components
 - [ ] 38 Homepage wireframe
