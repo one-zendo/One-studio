@@ -10,7 +10,7 @@
   --os-space-7: 3rem;
   --os-space-8: 4rem;
   --os-space-9: 6rem;
-  --os-section-space: clamp(3rem, 8vw, 7rem);
+  --os-section-space: clamp(2rem, 6vw, 7rem);
   --os-grid-gap: 1rem;
   --os-grid-columns: 4;
 }
