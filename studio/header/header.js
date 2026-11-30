@@ -2,7 +2,7 @@ export function initHeader(header) {
   const button = header.querySelector('.os-menu');
   const nav = header.querySelector('.os-primary');
   if (!button || !nav) return;
-  const wide = matchMedia('(min-width: 48rem)');
+  const wide = matchMedia('(min-width: 64rem)');
   const setOpen = (open, restore = false) => {
     nav.hidden = !wide.matches && !open;
     button.setAttribute('aria-expanded', String(!nav.hidden));
@@ -10,7 +10,9 @@ export function initHeader(header) {
   };
   const sync = () => {
     const restore = !wide.matches && nav.contains(document.activeElement);
+    const menuFocused = document.activeElement === button;
     button.hidden = wide.matches;
+    if (wide.matches && menuFocused) nav.querySelector('a')?.focus();
     setOpen(false, restore);
   };
   button.addEventListener('click', () => setOpen(nav.hidden));
