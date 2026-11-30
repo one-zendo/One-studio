@@ -35,3 +35,5 @@ Act as creative director, strategist, art director, photographer, UX designer, c
 
 ## Approved One Studio brand color
 Apple System Blue: #007AFF (light), #0A84FF (dark). Use for the Studio wordmark accent and flagship brand accents; contrast-adjust interactive text as necessary to meet WCAG AA. Preserve independent concept brand palettes and adapt the signature where contrast requires. Supersedes #3478F6 for One Studio branding.
+
+Founder-approved public messaging: Your business. Beautifully online. Supporting copy: Thoughtful websites for businesses across Canada. Mission: Helping Canadian businesses modernize, one website at a time. Small businesses, startups and independent professionals are internal acquisition priorities, not public eligibility restrictions. Supersedes narrower public messaging; CA$149 scope unchanged.
