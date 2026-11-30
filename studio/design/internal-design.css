@@ -1,13 +1,13 @@
 .os-page-intro { display:grid; gap:var(--os-space-5); padding-block:var(--os-section-space); border-block-end:var(--os-border-width) solid var(--os-border); }
 .os-page-intro h1 { font-size:var(--os-type-display); line-height:var(--os-leading-display); letter-spacing:var(--os-tracking-display); font-weight:var(--os-weight-semibold); margin:0; overflow-wrap:anywhere; max-inline-size:var(--os-heading-width); }
-.os-page-intro p { font-size:var(--os-type-lead); color:var(--os-muted); margin:0; max-inline-size:var(--os-reading-width); }
+.os-page-intro p { overflow-wrap:anywhere; font-size:var(--os-type-lead); color:var(--os-muted); margin:0; max-inline-size:var(--os-reading-width); }
 .os-page-kicker { color:var(--os-action); font-size:var(--os-type-caption); font-weight:var(--os-weight-medium); }
 .os-page-requirements { border-block-start:var(--os-border-width) solid var(--os-border); padding-block:var(--os-space-7); }
 .os-page-requirements li { margin-block:var(--os-space-2); }
-.os-page-journey { display:grid; gap:var(--os-space-5); padding-block:var(--os-section-space); }
+.os-page-journey { display:grid; grid-template-columns:minmax(0,1fr); padding-inline-start:var(--os-space-5); margin:0; gap:var(--os-space-5); padding-block:var(--os-section-space); }
 .os-page-journey > li { border-block-start:var(--os-border-width) solid var(--os-border); padding-block:var(--os-space-5); }
 .os-page-journey h2 { margin-block-end:var(--os-space-3); }
 .os-page-recovery { padding-block:var(--os-section-space); }
-.os-page-contact { display:grid; gap:var(--os-space-6); padding-block:var(--os-section-space); }
+.os-page-contact { display:grid; grid-template-columns:minmax(0,1fr); gap:var(--os-space-6); padding-block:var(--os-section-space); }
 .os-page-contact fieldset { min-inline-size:0; }
-@media (min-width:48rem) { .os-page-intro { grid-template-columns:minmax(0,3fr) minmax(0,2fr); align-items:end; } .os-page-kicker { grid-column:1/-1; } .os-page-journey { grid-template-columns:repeat(2,minmax(0,1fr)); } .os-page-contact { grid-template-columns:minmax(0,2fr) minmax(0,3fr); } }
+@media (min-width:64rem) { .os-page-intro { grid-template-columns:minmax(0,3fr) minmax(0,2fr); align-items:end; } .os-page-kicker { grid-column:1/-1; } .os-page-journey { grid-template-columns:repeat(2,minmax(0,1fr)); } .os-page-contact { grid-template-columns:minmax(0,2fr) minmax(0,3fr); } }
