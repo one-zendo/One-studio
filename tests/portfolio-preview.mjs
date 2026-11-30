@@ -12,7 +12,9 @@ for(const engine of [chromium,webkit]){
  assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth+1),false);
  assert.equal(await page.locator('a[href^="projects/"],img[src^="projects/"]').count(),0);
  for(const id of ['work','pricing','process','inquiry'])assert.equal(await page.locator('#'+id).count(),1);
- await page.screenshot({path:'test-results/consolidated-'+engine.name()+'-'+width+'.png',fullPage:true});
+ await page.locator('.hero').evaluate(async el=>{await Promise.all(el.getAnimations().map(a=>a.finished.catch(()=>{})));});
+ assert.equal(await page.locator('.hero').evaluate(el=>getComputedStyle(el).opacity),'1');
+ await page.screenshot({animations:'disabled',path:'test-results/consolidated-'+engine.name()+'-'+width+'.png',fullPage:true});
  }
  await page.locator('#name').fill('Test visitor');await page.locator('#details').fill('Test website');
  await page.getByRole('button',{name:'Prepare project brief'}).click();
