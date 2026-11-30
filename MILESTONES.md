@@ -19,7 +19,7 @@ Use this sequence independently for every site. Status below applies to flagship
 - [x] 11 Concept exploration
 - [x] 12 Moodboard
 - [x] 13 Definitive art direction
-- [ ] 14 Review
+- [x] 14 Review
 
 ## 4. Brand identity
 - [ ] 15 Naming and messaging
