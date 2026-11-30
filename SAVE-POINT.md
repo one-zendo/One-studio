@@ -24,3 +24,7 @@ Release-critical continuation: corrected showcase workflow 46423837109 passed; a
 
 ## Consolidation — 2026-11-30
 Consolidation: root index.html/style.css/app.js migrated from Portfolio commit 403d128; hashes matched at b758723 and regression 46426109179 passed (existing flagship suite). Root portfolio now links only Fern Hour, Still Current and Kiln & Letter; CI generates genuine 1200x750 previews and packages portfolio-preview/ via scripts/build-portfolio.mjs; dedicated browser suite added through df77f7d. New run and live deployment not yet verified. Root preview retains noindex and registration gate. Preserve original Portfolio and generated Reborn site/ architecture; deploy only tested package, not entire repository. CAD0 spending.
+
+
+## Preview publication correction
+Founder screenshot confirms homepage loads but all three generated preview images are missing on live site. Regression 46427199654 passed; no manual dispatch visible. Commit df3ada6 enables automatic main-branch deployment of tested portfolio-preview/ only, retaining noindex and noncommercial safeguards. Live verification pending. Showcase creative review (milestone 58) and individual quality evidence remain outstanding; no design reset authorized. Preserve original Portfolio. CAD0.
