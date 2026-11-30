@@ -35,7 +35,18 @@ for(const engine of [chromium,webkit]){
  assert((await page.goto(root+'projects/'+slug+'/index.html')).ok());
  assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth+1),false,slug);
  assert.equal(await page.getByRole('link',{name:'Designed by One Studio'}).getAttribute('href'),'../../index.html');
- await page.locator('#choice').selectOption({index:1});await page.locator('#time').selectOption({index:1});
+ assert.equal(await page.locator('form#demo').getAttribute('aria-describedby'),'inquiry-disclosure');
+ assert.match(await page.locator('#inquiry-disclosure').innerText(),/simulated inquiry/);
+ assert(await page.locator('svg[role=img]').getAttribute('aria-label'));
+ await page.keyboard.press('Tab');
+ assert(await page.evaluate(()=>document.activeElement?.matches('a[href="#main"]')),slug+' skip link');
+ await page.keyboard.press('Enter');
+ assert(await page.evaluate(()=>document.activeElement?.id==='main'),slug+' skip destination focus');
+ const service=page.locator('[data-choice]').first();
+ const selected=await service.getAttribute('data-choice');
+ await service.focus();await page.keyboard.press('Enter');
+ assert.equal(await page.locator('#choice').inputValue(),selected);
+ await page.locator('#time').selectOption({index:1});
  await page.getByRole('button',{name:'Preview inquiry'}).click();assert.match(await page.locator('#result').innerText(),/Nothing was booked or sent/);
  await page.goto(root+'projects/'+slug+'/index.html');await page.screenshot({path:'test-results/'+engine.name()+'-'+slug+'-'+width+'.png',fullPage:true});
  }
