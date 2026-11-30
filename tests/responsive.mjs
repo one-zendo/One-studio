@@ -29,6 +29,17 @@ for(const engine of [chromium,webkit]){
  }
  await page.close();
  }}
+ const resetPage=await browser.newPage();
+ for(const folder of ['design','wireframes']){
+  for(const name of ['home','work','case-studies','case-study-detail']){
+   const response=await resetPage.goto('http://localhost:8000/studio/'+folder+'/'+name+'.html');
+   const main=await resetPage.locator('main').innerText();
+   const expected=name==='case-study-detail'?'Verified project evidence required.':'Our new collection is in development.';
+   if(!response?.ok()||!main.includes(expected)||/\b(SORA|GOODPAW|NORTHLINE)\b/i.test(main)){failures++;console.error('Showcase reset regression',engine.name(),folder,name);}
+   else console.log('Showcase reset verified',engine.name(),folder,name);
+  }
+ }
+ await resetPage.close();
  await browser.close();
 }
 if(failures)process.exitCode=1;
