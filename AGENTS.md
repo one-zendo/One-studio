@@ -1,6 +1,8 @@
 # AGENTS.md
 
-- Never modify existing portfolio files unless explicitly instructed by the founder.
-- Obtain founder approval of a project specification before implementing a new client website.
-- Do not generate unnecessary documentation or commits.
-- Avoid generic SaaS templates, default blue accents, stock clichés and placeholder Lorem Ipsum. Use distinct typography, custom CSS color variables and rights-cleared local images.
+- Follow the founder's instructions and DESIGN-PRINCIPLE.md for website quality.
+- Obtain founder approval of project specifications before implementation.
+- Protect existing projects and unrelated files; modify the portfolio only when explicitly instructed.
+- Keep code maintainable and the repository minimal. Avoid unnecessary files, dependencies, documentation and commits.
+- Verify changes, fix defects and disclose unresolved issues. Never claim unverified results.
+- Do not incur expenses, publish commercial projects or make commercial commitments without founder approval.

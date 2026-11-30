@@ -1,7 +1,23 @@
-# Master Website Design Principle v2.0
+# One Studio — Website Design Principles
 
-Authoritative full standard: https://chatgpt.com/space/page_c3d336b83ba0819195b508aa58c400ed
+Full reference standard: https://chatgpt.com/space/page_c3d336b83ba0819195b508aa58c400ed
 
-Create original commercially effective accessible maintainable websites. Research the business and two distinct creative directions. Establish independent vector logos, favicon, typography, accessible colors, graphic language, photography and voice. Inspect original placement-specific assets and record provenance. Design around customer needs and conversion; no fabricated claims. Use deliberate composition, responsive typography and purposeful motion; reject shared templates. Implement semantic HTML, organized CSS, lightweight JS, accessible controls, privacy and minimal dependencies. Test actual Chromium and WebKit at 320, 390, 768, 1024 and 1440px; keyboard, zoom, contrast, WCAG 2.2 AA, overflow, errors and performance. Target LCP <=2.5s, CLS <=0.1, INP <=200ms where measurable. Capture genuine screenshots, critique and fix visible defects. Deliver brand kit, assets, source, tests, deployment and maintenance notes. Label fictional businesses and simulated interactions; no real personal data collection. Attribution: Demo concept crafted by One Studio. Complete one showcase at a time, zero spending, preserve unrelated work, disclose blockers and reserve publication and commercial commitments for founder approval.
+## 1. Strategy
+Understand the business, audience, brand and customer goals. Design for clear communication and conversion. Never fabricate claims. Explore distinct creative directions when useful.
 
-Standardize engineering. Individualize creativity. Finish the work.
+## 2. Visual identity
+Create original, project-specific typography, accessible colors, graphic language and imagery. Use rights-cleared assets and record provenance. Develop logos, favicons and brand kits as required by scope. Avoid generic templates and stock clichés.
+
+## 3. Layout
+Use deliberate composition, spacing, hierarchy and responsive typography. Adapt layouts naturally to mobile, tablet and desktop.
+
+## 4. Experience
+Provide intuitive navigation, accessible controls and purposeful motion with reduced-motion support. Target WCAG 2.2 AA. Protect privacy; label fictional businesses and simulated interactions, and do not collect real personal data in demos.
+
+## 5. Engineering
+Use semantic HTML, organized CSS, lightweight JavaScript and minimal dependencies. Prioritize security, maintainability and performance. Where measurable, target LCP ≤ 2.5 s, CLS ≤ 0.1 and INP ≤ 200 ms.
+
+## 6. Quality assurance
+Verify actual Chromium and WebKit rendering at 320, 390, 768, 1024 and 1440 px. Check keyboard access, zoom, contrast, overflow, errors and performance. Inspect genuine screenshots and correct visible defects. Deliver source, assets and deployment or maintenance guidance appropriate to scope. Permanent test files are not required.
+
+**Standardize engineering. Individualize creativity. Finish the work.**
