@@ -1,29 +1,26 @@
 # One Studio — Website Design Principles
 
-Create websites authored for each business, not variations of a shared template. Match strong professional studio work in visual identity, craft and commercial usefulness. **Standardize quality, not appearance.**
+Standardize quality, not appearance. Create an authored experience for each business, not a reskinned template. Originality must improve recognition, relevance or the customer experience.
 
-## Creative identity
+## Identity and composition
+Express a specific idea rooted in the business, audience, offering and place. Let it influence architecture, copy, imagery, typography and interactions. Respect existing branding. A palette, typeface or illustration style alone is not an identity.
 
-Derive a recognizable creative idea from the business, audience, offering and context. Let it shape the visual language, page architecture, copy and customer experience, not merely colors, fonts and images. Respect existing branding. If the same composition could serve unrelated businesses with cosmetic substitutions, reconsider it. Originality should serve the brand and customer, not novelty for its own sake.
+Give the first screen a clear visual point of view and an immediate understanding of the offer. Design the relationship between image, text, whitespace, scale and action as one composition. Carry that idea through the rest of the site with purposeful changes of rhythm and density. Avoid interchangeable hero layouts, repeated card grids and decorative motifs unless they genuinely serve the concept or usability. Familiar conventions are welcome where they help customers.
 
-## Visual craft
-
-- Typography: establish a brand-appropriate type system with expressive hierarchy, readable text, intentional spacing and considered line lengths.
-- Imagery: use purposeful, high-quality photography, illustration or other media that communicates the business and its atmosphere. Integrate imagery into the composition; use production-ready assets rather than fragments of presentation mockups. Judge actual rendered assets, not promised imagery.
-- Composition: create deliberate focal points, proportion, rhythm, alignment, contrast and relationships between sections. Let content and the creative idea determine structure. Avoid interchangeable heroes, repetitive grids, arbitrary whitespace and trend-driven decoration when they add no value. Familiar patterns are welcome when they improve usability.
-- Brand expression: carry distinctive visual details, material qualities, motifs and a specific human voice consistently through the experience. Avoid generic slogans, invented credentials, claims and testimonials. Motion should support hierarchy, storytelling or feedback.
-- Fidelity: retain the meaningful artistic qualities of the developed design in the implementation. Adapt intentionally to different screens and technical constraints; do not flatten distinctive compositions into convenient generic structures.
+## Art direction and craft
+- Typography: select expressive, appropriate type and establish intentional hierarchy, line breaks, spacing, alignment and readable text. Judge the actual typeset composition, not just font names.
+- Imagery: choose a coherent visual language and subject, framing, lighting, texture and crops that communicate the offering. For sensory products, establish desirability through convincing product imagery or an equally compelling intentional artistic treatment. Basic symbolic drawings are not substitutes for rich product imagery. Illustration-led identities are welcome when the illustration itself demonstrates professional craft.
+- Brand expression: carry specific details, material qualities and a human voice throughout the experience. Avoid filler copy, invented credentials, claims or testimonials. Motion should support hierarchy, storytelling or feedback.
+- Responsive fidelity: preserve the signature visual relationships on every screen. Recompose deliberately when necessary; do not merely stack desktop blocks or reduce a rich design to generic components.
 
 ## Customer experience and engineering
-
-Make essential information and primary customer actions easy to discover, understand and complete. Design mobile, tablet and desktop intentionally. Preserve readability, touch and keyboard usability.
-
-Use semantic HTML, maintainable CSS, lightweight JavaScript and minimal dependencies. Target WCAG 2.2 AA, reduced motion, privacy, security, SEO fundamentals and efficient assets. Use rights-cleared assets with recorded provenance. Clearly label fictional businesses and simulated interactions; do not collect real personal data in demos.
+Make essential information and primary actions easy to discover, understand and complete. Support touch, keyboard and readable zoom. Use semantic HTML, maintainable CSS, lightweight JavaScript and minimal dependencies. Target WCAG 2.2 AA, reduced motion, privacy, security, SEO fundamentals and efficient assets. Label fictional businesses and simulated interactions; do not collect real personal data in demos.
 
 ## Acceptance
+Judge the rendered experience against the developed design and relevant professional work. Would a prospective customer understand the offer, find it appealing, remember the brand and know what to do next? Would the composition still be distinctive without its logo and colors? Is the imagery convincing at its actual size? Does the mobile version retain the identity? Identify concrete visible deficiencies, not numerical design scores.
 
-Judge the implemented website, not its concept, technical completeness or stated intentions. Compare rendered compositions, brand expression, imagery and interaction states against the developed design and relevant professional references. Correct conspicuous mismatches; technical correctness alone does not establish creative quality, and visual polish alone does not prove commercial effectiveness.
+A material failure in identity, composition, asset quality, implementation fidelity or the primary customer journey prevents a commercial-ready claim. Functional simulations are acceptable for clearly labeled fictional demos. Technical success does not establish artistic quality; aesthetic polish does not establish commercial effectiveness.
 
-Verify representative viewports (320, 390, 768, 1024 and 1440 px as appropriate), Chromium/WebKit where available, keyboard access, zoom, contrast, overflow, functionality and errors. Where measurable, target LCP ≤ 2.5 s, CLS ≤ 0.1 and INP ≤ 200 ms. Deliver runnable source, required assets and launch guidance. Clearly labeled functional simulations are acceptable for fictional demos. Do not declare incomplete or unverified work ready. Permanent test files are not required.
+Verify representative widths (320, 390, 768, 1024 and 1440 px as appropriate), Chromium/WebKit where available, keyboard access, zoom, contrast, overflow, errors and functionality. Where measurable, target LCP ≤ 2.5 s, CLS ≤ 0.1 and INP ≤ 200 ms. Deliver runnable source, assets and launch guidance; distinguish verified results from unavailable checks. Permanent test files are not required.
 
-Additional reference (portfolio-specific guidance where applicable): https://chatgpt.com/space/page_c3d336b83ba0819195b508aa58c400ed
+Portfolio-specific guidance where applicable: https://chatgpt.com/space/page_c3d336b83ba0819195b508aa58c400ed
