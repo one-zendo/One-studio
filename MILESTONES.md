@@ -52,7 +52,7 @@ Use this sequence independently for every site. Status below applies to flagship
 - [x] 36 Buttons and controls
 - [x] 37 Cards and components
 - [x] 38 Homepage wireframe
-- [ ] 39 Internal wireframes
+- [x] 39 Internal wireframes
 - [ ] 40 High fidelity home
 - [ ] 41 High fidelity internal pages
 - [ ] 42 Mobile and tablet
