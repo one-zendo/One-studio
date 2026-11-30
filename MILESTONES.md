@@ -43,7 +43,7 @@ Use this sequence independently for every site. Status below applies to flagship
 - [x] 29 Navigation
 - [x] 30 Content strategy
 - [x] 31 Complete copy
-- [ ] 32 Conversion and inquiry flows
+- [x] 32 Conversion and inquiry flows
 
 ## 7. Interface design
 - [ ] 33 Layout and spacing
