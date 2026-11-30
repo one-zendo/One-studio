@@ -28,6 +28,17 @@ for(const engine of [chromium,webkit]){
  assert.match(await page.locator('#inquiry-status').innerText(),/Nothing has been sent/);
  await page.locator('#project').fill('Updated project');
  assert.equal(await page.locator('#draft-panel').isVisible(),false);
- console.log(engine.name()+': 11 production routes and inquiry preparation verified');
+ for(const slug of ["fern-hour","still-current","kiln-letter"]){
+ for(const width of [320,768,1440]){
+ await page.setViewportSize({width,height:900});
+ assert((await page.goto(root+'projects/'+slug+'/index.html')).ok());
+ assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth+1),false,slug);
+ assert.equal(await page.getByRole('link',{name:'Designed by One Studio'}).getAttribute('href'),'../../index.html');
+ await page.locator('#choice').selectOption({index:1});await page.locator('#time').selectOption({index:1});
+ await page.getByRole('button',{name:'Preview inquiry'}).click();assert.match(await page.locator('#result').innerText(),/Nothing was booked or sent/);
+ await page.goto(root+'projects/'+slug+'/index.html');await page.screenshot({path:'test-results/'+engine.name()+'-'+slug+'-'+width+'.png',fullPage:true});
+ }
+ }
+ console.log(engine.name()+': flagship and three showcase routes verified');
  }finally{await browser.close()}
 }
