@@ -20,3 +20,8 @@ for(const page of pages){
  await writeFile(resolve(out,page==='home'?'index.html':page+'.html'),html);
 }
 console.log('Generated '+pages.length+' pre-release flagship routes in site/');
+
+for(const slug of ["fern-hour","still-current","kiln-letter"]){
+ const dir=resolve(out,'projects',slug);await mkdir(dir,{recursive:true});
+ for(const file of ['index.html','style.css','demo.js'])await copyFile(resolve('projects',slug,file),resolve(dir,file));
+}
