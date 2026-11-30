@@ -31,7 +31,7 @@ Use this sequence independently for every site. Status below applies to flagship
 - [x] 21 Guidelines
 
 ## 5. Photography
-- [ ] 22 Art direction
+- [x] 22 Art direction
 - [ ] 23 Shot list
 - [ ] 24 Original production
 - [ ] 25 Consistency review
