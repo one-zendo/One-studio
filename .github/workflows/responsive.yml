@@ -19,6 +19,11 @@ jobs:
           node tests/responsive.mjs
           node tests/production.mjs
       - uses: actions/upload-artifact@v4
+        if: success()
+        with:
+          name: verified-prelaunch-site
+          path: site/
+      - uses: actions/upload-artifact@v4
         if: always()
         with:
           name: responsive-screenshots

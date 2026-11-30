@@ -40,6 +40,17 @@ for(const engine of [chromium,webkit]){
  await page.goto(root+'projects/'+slug+'/index.html');await page.screenshot({path:'test-results/'+engine.name()+'-'+slug+'-'+width+'.png',fullPage:true});
  }
  }
+ for(const route of ['index.html','work.html','case-studies.html','contact.html','projects/fern-hour/index.html','projects/still-current/index.html','projects/kiln-letter/index.html']){
+ await page.setViewportSize({width:320,height:900});await page.goto(root+route);
+ assert.equal(await page.locator('h1').count(),1,route);
+ await page.keyboard.press('Tab');assert(await page.evaluate(()=>document.activeElement?.matches('a[href="#main"]')),route+' skip focus');
+ await page.keyboard.press('Enter');assert.equal(await page.evaluate(()=>location.hash),'#main',route);
+ const enlarge=await page.addStyleTag({content:'html{font-size:200%!important}'});
+ assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth+1),false,route+' text enlargement');
+ await enlarge.evaluate(e=>e.remove());
+ await page.setViewportSize({width:1440,height:900});await page.goto(root+route);
+ if(!route.startsWith('projects/'))await page.screenshot({path:'test-results/production-'+engine.name()+'-'+route.replace('.html','')+'.png',fullPage:true});
+ }
  console.log(engine.name()+': flagship and three showcase routes verified');
  }finally{await browser.close()}
 }
