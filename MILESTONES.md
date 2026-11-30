@@ -32,10 +32,10 @@ Use this sequence independently for every site. Status below applies to flagship
 
 ## 5. Photography
 - [x] 22 Art direction
-- [ ] 23 Shot list
-- [ ] 24 Original production
-- [ ] 25 Consistency review
-- [ ] 26 Optimization and library
+- [ ] 23 Shot list — DEFERRED (not completed)
+- [ ] 24 Original production — DEFERRED (not completed)
+- [ ] 25 Consistency review — DEFERRED (not completed)
+- [ ] 26 Optimization and library — DEFERRED (not completed)
 
 ## 6. Experience architecture
 - [ ] 27 Sitemap
@@ -100,3 +100,5 @@ Use this sequence independently for every site. Status below applies to flagship
 - [ ] 74 Inquiry verification
 - [ ] 75 Outreach
 - [ ] 76 Readiness
+
+Founder decision: flagship milestones 23–26 are deferred, not completed, and are not prerequisites for milestone 27 or flagship launch. Use actual concept website screenshots, typography and existing original vector assets; commission or generate photography only when a concrete need arises. Image quality, provenance and accessibility gates still apply to assets actually used. Showcase photography requirements remain independent. Zero spending.
