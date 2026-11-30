@@ -40,7 +40,7 @@ Use this sequence independently for every site. Status below applies to flagship
 ## 6. Experience architecture
 - [x] 27 Sitemap
 - [x] 28 Journeys
-- [ ] 29 Navigation
+- [x] 29 Navigation
 - [ ] 30 Content strategy
 - [ ] 31 Complete copy
 - [ ] 32 Conversion and inquiry flows
