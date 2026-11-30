@@ -12,7 +12,7 @@ Use this sequence independently for every site. Status below applies to flagship
 - [x] 06 Audience research
 - [x] 07 Competitor analysis
 - [x] 08 Commercial objectives
-- [ ] 09 Brand positioning
+- [x] 09 Brand positioning
 
 ## 3. Creative direction
 - [ ] 10 Professional references
