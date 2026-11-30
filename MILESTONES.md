@@ -11,7 +11,7 @@ Use this sequence independently for every site. Status below applies to flagship
 - [x] 05 Business brief
 - [x] 06 Audience research
 - [x] 07 Competitor analysis
-- [ ] 08 Commercial objectives
+- [x] 08 Commercial objectives
 - [ ] 09 Brand positioning
 
 ## 3. Creative direction
