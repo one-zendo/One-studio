@@ -1,9 +1,0 @@
-body { overflow-wrap:anywhere; margin:0; background:var(--os-canvas); color:var(--os-ink); font:var(--os-type-body)/var(--os-leading-body) var(--os-font); }
-.os-home-hero { display:grid; gap:var(--os-space-5); padding-block:var(--os-section-space); }
-.os-home-hero h1 { font-size:var(--os-type-display); line-height:var(--os-leading-display); letter-spacing:var(--os-tracking-display); font-weight:var(--os-weight-semibold); margin:0; overflow-wrap:anywhere; }
-.os-home-hero h1 span { display:block; color:var(--os-action); }
-.os-home-hero p { font-size:var(--os-type-lead); margin:0; max-inline-size:var(--os-reading-width); color:var(--os-muted); }
-.os-home-notice { display:flex; flex-wrap:wrap; align-items:center; gap:var(--os-space-3); overflow-wrap:anywhere; font-size:var(--os-type-caption); color:var(--os-muted); padding-block:var(--os-space-3); }
-.os-home-work .os-grid { row-gap:var(--os-space-7); }
-.os-home-work .os-project:last-child:nth-child(3) { grid-column:1/-1; }
-.os-home-intro { border-block-start:var(--os-border-width) solid var(--os-border); }
