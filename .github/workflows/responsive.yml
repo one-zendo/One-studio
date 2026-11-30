@@ -9,12 +9,14 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
+      - run: node scripts/build-flagship.mjs
       - run: npm install --no-save --package-lock=false playwright@1.51.1
       - run: npx playwright install --with-deps chromium webkit
       - run: |
           python3 -m http.server 8000 &
           for i in {1..30}; do curl -fsS http://localhost:8000/studio/design/home.html >/dev/null && break; sleep 1; done
           node tests/responsive.mjs
+          node tests/production.mjs
       - uses: actions/upload-artifact@v4
         if: always()
         with:
