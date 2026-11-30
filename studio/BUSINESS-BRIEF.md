@@ -4,3 +4,6 @@ Mission: help Canadian small businesses modernize their websites, one website at
 Founder scope clarification: serve small businesses anywhere in Canada; Calgary is the initial local research market, not a geographic service restriction. National demand remains unvalidated. Existing pricing and creative direction unchanged.
 
 Founder-approved public messaging: Your business. Beautifully online. Supporting copy: Thoughtful websites for businesses across Canada. Mission: Helping Canadian businesses modernize, one website at a time. Small businesses, startups and independent professionals are internal acquisition priorities, not public eligibility restrictions. Supersedes narrower public messaging; CA$149 scope unchanged.
+
+
+Current founder-approved dual positioning (supersedes earlier public messaging): One Studio is an independent creative and digital studio and founder-led freelance practice. Headline: Your ideas. Beautifully online. Supporting copy: Thoughtful digital experiences for people, brands and businesses. Canada is the primary direct-client market; international freelance opportunities welcome. Small businesses remain an internal acquisition priority, not an eligibility restriction. Apple Blue, Neighbourhood Studio and CA$149 fixed website scope unchanged.
