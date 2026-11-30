@@ -9,7 +9,7 @@ Use this sequence independently for every site. Status below applies to flagship
 
 ## 2. Business strategy
 - [x] 05 Business brief
-- [ ] 06 Audience research
+- [x] 06 Audience research
 - [ ] 07 Competitor analysis
 - [ ] 08 Commercial objectives
 - [ ] 09 Brand positioning
