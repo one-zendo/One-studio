@@ -1,0 +1,297 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>First Batch Bakery · Ramsay, Calgary (One Studio concept)</title>
+<meta name="description" content="First Batch is a small bread and pastry bakery in Ramsay, Calgary. Sourdough out at 7, croissants by half past. Order ahead for pickup. Fictional business: a One Studio portfolio concept.">
+<meta name="theme-color" content="#1f3fae">
+<meta property="og:title" content="First Batch Bakery · Ramsay, Calgary">
+<meta property="og:description" content="Bread and pastry out of the oven from 7 a.m. A One Studio portfolio concept.">
+<meta property="og:image" content="img/og.jpg">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/zillaslab-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" type="image/webp" imagesrcset="img/hero-tray-800.webp 800w, img/hero-tray-1400.webp 1400w, img/hero-tray-2000.webp 2000w" imagesizes="100vw" fetchpriority="high">
+<link rel="stylesheet" href="style.css">
+<script defer src="app.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<p class="demo-bar">Concept website for a <strong>fictional</strong> bakery, made by One Studio. Orders are simulated, and nothing you type leaves this page. <a href="#about-demo">About this demo</a></p>
+<div class="ticking" aria-hidden="true"></div>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="wordmark" href="#main" aria-label="First Batch Bakery, home">
+      <span class="wordmark-name">First Batch</span>
+      <span class="wordmark-sub">Bakery · Ramsay</span>
+    </a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="#today">Today's oven</a></li>
+        <li><a href="#counter">The counter</a></li>
+        <li><a href="#visit">Visit</a></li>
+      </ul>
+    </nav>
+    <a class="btn btn-ink" href="#order">Order for pickup</a>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+
+  <!-- HERO: today's tray with the bag label -->
+  <section class="hero" id="today" aria-labelledby="hero-title">
+    <div class="hero-photo">
+      <img src="img/hero-tray-1400.webp" srcset="img/hero-tray-800.webp 800w, img/hero-tray-1400.webp 1400w, img/hero-tray-2000.webp 2000w" sizes="100vw" width="2000" height="1250" alt="A baking tray of golden pain au chocolat, with custard tarts and buns on trays behind." fetchpriority="high">
+    </div>
+    <div class="hero-wrap">
+      <div class="label">
+        <p class="stamp" aria-hidden="true"><span>Ramsay</span><span>Calgary</span></p>
+        <h1 id="hero-title">Bread at seven. Croissants by half past.</h1>
+        <p class="label-lead">A small bread and pastry bakery on a Ramsay corner. Two bakers, one deck oven, open Wednesday to Sunday until it's gone.</p>
+
+        <div class="oven" aria-labelledby="oven-title">
+          <div class="oven-head">
+            <h2 id="oven-title">Today's oven</h2>
+            <p class="oven-day" data-oven-day>Wednesday to Sunday</p>
+          </div>
+          <p class="oven-note" data-oven-note hidden></p>
+          <ul class="oven-list" data-oven-list role="list">
+            <li><span class="oven-time">7:00</span><span class="oven-item">Country sourdough &amp; seeded rye</span><span class="oven-status">7 am</span></li>
+            <li><span class="oven-time">7:30</span><span class="oven-item">Croissants &amp; pain au chocolat</span><span class="oven-status">7:30 am</span></li>
+            <li><span class="oven-time">9:00</span><span class="oven-item">Milk bread</span><span class="oven-status">9 am</span></li>
+            <li><span class="oven-time">10:00</span><span class="oven-item">Cinnamon buns (Sat &amp; Sun)</span><span class="oven-status">10 am</span></li>
+          </ul>
+        </div>
+
+        <div class="label-actions">
+          <a class="btn btn-ink" href="#order">Order for pickup</a>
+          <a class="btn btn-line" href="#counter">See the counter</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- THE COUNTER: printed price board -->
+  <section class="counter" id="counter" aria-labelledby="counter-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="counter-title">The counter</h2>
+        <p>Everything is baked here the same morning. Prices are per piece or per loaf.</p>
+      </div>
+
+      <div class="board">
+        <div class="board-group">
+          <h3 class="board-title">Bread</h3>
+          <ul role="list">
+            <li class="item">
+              <img src="img/sourdough-360.webp" width="360" height="360" loading="lazy" alt="A round country sourdough loaf with a floured, scored crust.">
+              <div><h4>Country sourdough</h4><p>White and whole wheat, 36-hour ferment, blistered crust. 900 g.</p><p class="item-meta">Out at 7:00</p></div>
+              <p class="price">$9</p>
+            </li>
+            <li class="item">
+              <img src="img/rye-360.webp" width="360" height="360" loading="lazy" alt="Slices of dark seeded rye bread stacked on a white surface.">
+              <div><h4>Seeded rye</h4><p>Dark rye with sunflower, flax and caraway. Dense, keeps all week.</p><p class="item-meta">Out at 7:00</p></div>
+              <p class="price">$10</p>
+            </li>
+            <li class="item">
+              <img src="img/milk-loaf-360.webp" width="360" height="360" loading="lazy" alt="A tall, glossy golden milk bread loaf.">
+              <div><h4>Milk bread</h4><p>Soft sandwich loaf for toast and school lunches. Sliced on request.</p><p class="item-meta">Out at 9:00</p></div>
+              <p class="price">$8</p>
+            </li>
+          </ul>
+        </div>
+        <div class="board-group">
+          <h3 class="board-title">Pastry</h3>
+          <ul role="list">
+            <li class="item">
+              <img src="img/croissant-360.webp" width="360" height="360" loading="lazy" alt="Butter croissants with deep golden, flaky layers on baking paper.">
+              <div><h4>Butter croissant</h4><p>Laminated over three days with Alberta butter.</p><p class="item-meta">Out at 7:30</p></div>
+              <p class="price">$4.25</p>
+            </li>
+            <li class="item">
+              <img src="img/pain-au-chocolat-360.webp" width="360" height="360" loading="lazy" alt="Rows of glossy pain au chocolat on a tray.">
+              <div><h4>Pain au chocolat</h4><p>Two batons of dark chocolate in croissant dough.</p><p class="item-meta">Out at 7:30</p></div>
+              <p class="price">$4.75</p>
+            </li>
+            <li class="item">
+              <img src="img/cinnamon-bun-360.webp" width="360" height="360" loading="lazy" alt="Cinnamon buns with pearl sugar seen from above on a floured dark surface.">
+              <div><h4>Cinnamon bun</h4><p>Cardamom dough, brown-butter cinnamon, pearl sugar. Weekends only.</p><p class="item-meta">Sat &amp; Sun, out at 10:00</p></div>
+              <p class="price">$5</p>
+            </li>
+          </ul>
+        </div>
+        <div class="board-group board-wide">
+          <h3 class="board-title">Order two days ahead</h3>
+          <ul role="list">
+            <li class="item">
+              <img src="img/berry-pie-360.webp" width="360" height="360" loading="lazy" alt="Two lattice-top berry pies on a white table with fresh berries.">
+              <div><h4>Saskatoon berry pie</h4><p>Nine inches, all-butter lattice crust, Prairie Saskatoons. Serves eight.</p><p class="item-meta">Needs two days' notice</p></div>
+              <p class="price">$28</p>
+            </li>
+          </ul>
+          <p class="board-note">Day-old bread is half price after 1 pm. Ask about nuts, sesame and dairy: we bake everything in one small kitchen.</p>
+        </div>
+      </div>
+      <p class="photo-note">Photos are illustrative stock images (Unsplash Licence), not this fictional bakery's own bakes.</p>
+    </div>
+  </section>
+
+  <!-- BAKERS: ink band -->
+  <section class="bakers" aria-labelledby="bakers-title">
+    <div class="wrap bakers-inner">
+      <img class="bakers-photo" src="img/kneading-1400.webp" srcset="img/kneading-800.webp 800w, img/kneading-1400.webp 1400w" sizes="(max-width: 860px) 100vw, 50vw" width="1400" height="933" loading="lazy" alt="Floury hands kneading a ball of dough on a wooden bench, a striped tea towel behind.">
+      <div>
+        <h2 id="bakers-title">In at 3:30. Out of the oven at 7.</h2>
+        <p class="bakers-lead">We're two bakers with one deck oven, so we bake small batches and the counter empties by early afternoon. If you want something for sure, order ahead.</p>
+        <ul class="facts" role="list">
+          <li><strong>36 hours</strong> of slow fermenting for every sourdough</li>
+          <li><strong>3 days</strong> to laminate a batch of croissants</li>
+          <li><strong>Half price</strong> on day-old bread after 1 pm</li>
+          <li><strong>Leftovers</strong> go to a Ramsay community fridge at close</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ORDER AHEAD: the order slip -->
+  <section class="order" id="order" aria-labelledby="order-title">
+    <div class="wrap order-inner">
+      <div class="order-intro">
+        <h2 id="order-title">Order ahead, skip the line.</h2>
+        <p>Pick a day, fill your bag, and it waits behind the counter with your name on it. Pay when you pick up.</p>
+        <ol class="how" role="list">
+          <li>Order by 6 pm the day before.</li>
+          <li>Pies need two days' notice.</li>
+          <li>Pick up any time in your window.</li>
+        </ol>
+        <p class="demo-note">Demo: no order is placed and nothing is sent or saved. Please use a made-up name and number.</p>
+      </div>
+
+      <div class="slip-wrap">
+        <form class="slip" id="order-form" novalidate data-slip>
+          <fieldset class="slip-part">
+            <legend><span class="num">1</span> Pickup day</legend>
+            <div class="days" data-days></div>
+          </fieldset>
+
+          <fieldset class="slip-part">
+            <legend><span class="num">2</span> Your bag</legend>
+            <ul class="lines" data-lines role="list"></ul>
+            <p class="error" id="items-error" hidden>Add at least one thing to your bag.</p>
+          </fieldset>
+
+          <fieldset class="slip-part">
+            <legend><span class="num">3</span> Pickup window</legend>
+            <div class="windows">
+              <label class="pill"><input type="radio" name="window" value="7–9 am" checked><span>7–9 am</span></label>
+              <label class="pill"><input type="radio" name="window" value="9–11 am"><span>9–11 am</span></label>
+              <label class="pill"><input type="radio" name="window" value="11 am–2 pm"><span>11 am–2 pm</span></label>
+            </div>
+          </fieldset>
+
+          <fieldset class="slip-part">
+            <legend><span class="num">4</span> Name for the bag</legend>
+            <div class="fields">
+              <div class="field">
+                <label for="name">Name</label>
+                <input id="name" name="name" type="text" maxlength="50" autocomplete="off" required aria-describedby="name-error">
+                <p class="error" id="name-error" hidden>Please add a name for the bag.</p>
+              </div>
+              <div class="field">
+                <label for="phone">Mobile number</label>
+                <input id="phone" name="phone" type="tel" inputmode="tel" maxlength="20" autocomplete="off" placeholder="403-555-0100" required aria-describedby="phone-error">
+                <p class="error" id="phone-error" hidden>Please enter a 10-digit number so we can text you.</p>
+              </div>
+            </div>
+          </fieldset>
+
+          <div class="slip-total">
+            <p><span data-total-label>Your bag</span><strong data-total>$0.00</strong></p>
+            <button class="btn btn-ink btn-big" type="submit">Place pickup order</button>
+            <p class="slip-fine">Pay at pickup by tap, card or cash. Prices include GST.</p>
+          </div>
+        </form>
+
+        <div class="receipt" data-receipt hidden tabindex="-1">
+          <p class="receipt-kicker">Order received · Demo</p>
+          <h3 data-receipt-title>Your bag is on the list.</h3>
+          <ul class="receipt-lines" data-receipt-lines role="list"></ul>
+          <p class="receipt-total"><span>Total, pay at pickup</span><strong data-receipt-total></strong></p>
+          <p>In a real order, First Batch would text you a confirmation. <strong>This is a demo: nothing was sent or saved.</strong></p>
+          <div class="receipt-actions">
+            <button type="button" class="btn btn-line" data-ics>Add to calendar</button>
+            <button type="button" class="btn btn-ink" data-restart>Start a new order</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VISIT -->
+  <section class="visit" id="visit" aria-labelledby="visit-title">
+    <div class="wrap visit-inner">
+      <img class="visit-photo" src="img/counter-1000.webp" srcset="img/counter-600.webp 600w, img/counter-1000.webp 1000w" sizes="(max-width: 860px) 100vw, 34vw" width="1000" height="1250" loading="lazy" alt="A bakery counter with baskets of loaves and baguettes behind a glass case.">
+      <div class="visit-info">
+        <h2 id="visit-title">Come by early.</h2>
+        <address>
+          First Batch Bakery<br>
+          8th Street SE, Ramsay<br>
+          Calgary, AB <span class="fictional">(fictional address)</span>
+        </address>
+        <p>A short walk from 9th Avenue SE in Inglewood and the Bow River pathway. Bike rack out front; street parking on the side streets.</p>
+        <table class="hours">
+          <caption>Hours</caption>
+          <tbody>
+            <tr><th scope="row">Wednesday – Friday</th><td>7 am – 2 pm</td></tr>
+            <tr><th scope="row">Saturday – Sunday</th><td>7:30 am – 2 pm</td></tr>
+            <tr><th scope="row">Monday – Tuesday</th><td>Closed (we're resting)</td></tr>
+          </tbody>
+        </table>
+        <p class="visit-links">
+          <a class="btn btn-ink" href="tel:+14035550178">Call 403-555-0178</a>
+          <a class="btn btn-line" href="https://www.openstreetmap.org/search?query=Ramsay%2C%20Calgary" target="_blank" rel="noopener">Map of Ramsay<span class="visually-hidden"> (opens in a new tab)</span></a>
+        </p>
+      </div>
+      <div class="faq">
+        <h3>Good to know</h3>
+        <details>
+          <summary>What time do you sell out?</summary>
+          <p>Croissants usually go by 11 on weekends; bread lasts a bit longer. Ordering ahead guarantees your bag.</p>
+        </details>
+        <details>
+          <summary>Do you have vegan or gluten-free options?</summary>
+          <p>The country sourdough and seeded rye are vegan. We don't offer gluten-free: there's flour in the air of our small kitchen.</p>
+        </details>
+        <details>
+          <summary>Can I order for an office or event?</summary>
+          <p>Yes, with three days' notice for up to 48 pastries. Call us and we'll sort it out.</p>
+        </details>
+        <details>
+          <summary>Do you slice bread?</summary>
+          <p>Yes, any loaf, when you pick it up. Just ask.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer" id="about-demo">
+  <div class="ticking ticking-light" aria-hidden="true"></div>
+  <div class="wrap footer-inner">
+    <p class="footer-mark">First Batch</p>
+    <div>
+      <p><strong>About this demo.</strong> First Batch Bakery is a fictional business created by One Studio as a portfolio concept. The address, phone number (a reserved 555 number), prices, hours and oven times are illustrative. Ordering is simulated: no data is sent, stored or tracked.</p>
+      <p>Photography: stock images from Unsplash, used under the Unsplash Licence. Type: Zilla Slab and Work Sans (SIL Open Font Licence), self-hosted.</p>
+      <p><a href="../../index.html">← Back to One Studio</a></p>
+    </div>
+  </div>
+</footer>
+
+<div class="mobile-bar is-hidden">
+  <a class="btn btn-line" href="tel:+14035550178">Call</a>
+  <a class="btn btn-ink" href="#order">Order for pickup</a>
+</div>
+</body>
+</html>
