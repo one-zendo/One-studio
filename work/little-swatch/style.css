@@ -243,6 +243,7 @@ fieldset{border:0;margin:0;padding:0;min-width:0}
   .col-head{padding:6px 6px;font-size:13px}
   .pencil-go{width:100%}
 }
+@media (max-width:370px){.bar-right a:nth-child(2){display:none}}
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
   *,*::before,*::after{transition:none!important}
