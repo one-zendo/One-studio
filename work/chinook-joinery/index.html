@@ -1,0 +1,712 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Chinook Joinery: Solid-wood furniture, made in Calgary (concept)</title>
+  <meta name="description" content="Concept website for Chinook Joinery, a fictional solid-wood furniture workshop in Calgary, Alberta. Designed by One Studio.">
+  <meta name="theme-color" content="#1f2a24">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script>document.documentElement.classList.add('js');</script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <aside class="notice" aria-label="Concept notice">
+    <p>Concept website for a fictional shop, made by One Studio. Nothing here is for sale, and nothing you type leaves this page.</p>
+  </aside>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top" aria-label="Chinook Joinery, back to top">
+        <svg class="brand-mark" viewBox="0 0 40 32" aria-hidden="true" focusable="false">
+          <path d="M6 22a14 14 0 0 1 28 0" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+          <rect x="2" y="25" width="36" height="3.5" rx="1" fill="currentColor"/>
+          <circle cx="20" cy="16" r="3" fill="var(--clay)"/>
+        </svg>
+        <span class="brand-name">Chinook <em>Joinery</em></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="nav-toggle-bars" aria-hidden="true"></span>
+        <span class="nav-toggle-label">Menu</span>
+      </button>
+      <nav id="site-nav" class="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="#pieces">Pieces</a></li>
+          <li><a href="#build">Build a table</a></li>
+          <li><a href="#process">Process</a></li>
+          <li><a href="#materials">Wood &amp; care</a></li>
+          <li><a href="#visit" class="nav-cta">Visit the shop</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Solid-wood furniture &middot; Inglewood, Calgary</p>
+          <h1 id="hero-title">Built slowly, <br class="br-wide">for the long <span class="ital">prairie</span> years.</h1>
+          <p class="lede">Chinook Joinery is a four-person workshop making dining tables, chairs and shelving from solid North American hardwood. Every piece is cut, joined and oiled by hand, ten minutes from the Bow River, and built to be handed down.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#build">Design your dining table</a>
+            <a class="btn btn-ghost" href="#pieces">See the pieces</a>
+          </div>
+          <dl class="hero-facts">
+            <div><dt>Joinery</dt><dd>Mortise &amp; tenon, no screws in sight</dd></div>
+            <div><dt>Lead time</dt><dd>8&ndash;10 weeks, made to order</dd></div>
+            <div><dt>Guarantee</dt><dd>Repairs for life, free</dd></div>
+          </dl>
+        </div>
+
+        <figure class="hero-art">
+          <svg viewBox="0 0 600 640" role="img" aria-labelledby="hero-art-title" focusable="false">
+            <title id="hero-art-title">Illustration: a solid oak table and chair under the arch of clear sky that a chinook wind opens over the Rocky Mountain foothills.</title>
+            <defs>
+              <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#e9c9a1"/>
+                <stop offset=".55" stop-color="#f1dcc0"/>
+                <stop offset="1" stop-color="#f4e7d4"/>
+              </linearGradient>
+              <linearGradient id="cloud" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#3a4a45"/>
+                <stop offset="1" stop-color="#55665f"/>
+              </linearGradient>
+              <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#e7dccb"/>
+                <stop offset="1" stop-color="#d9cab3"/>
+              </linearGradient>
+            </defs>
+            <rect width="600" height="640" fill="url(#sky)"/>
+            <!-- chinook arch: cloud deck with a clean arched underside -->
+            <path d="M0 0H600V232C520 132 400 92 300 92S80 132 0 232Z" fill="url(#cloud)"/>
+            <path d="M0 232C80 132 200 92 300 92S520 132 600 232" fill="none" stroke="#f6e3c6" stroke-width="2" opacity=".6"/>
+            <circle cx="300" cy="232" r="54" fill="#d9a04f" opacity=".9"/>
+            <!-- rockies -->
+            <path d="M0 330 60 268l34 30 48-62 40 44 30-26 58 66 46-52 44 40 52-70 52 58 36-28 58 60 42-24V360H0Z" fill="#9aa7a3"/>
+            <path d="M142 236l14 16-8 2-12-8zM388 236l16 22-12-4-8 2zM252 278l14 14-10 0z" fill="#f4ebdd" opacity=".85"/>
+            <!-- foothills -->
+            <path d="M0 360c80-34 140-38 210-20s130 10 200-14 140-14 190 8V420H0Z" fill="#5f746a"/>
+            <path d="M0 400c90-22 170-18 260-2s190 6 340-20V440H0Z" fill="#3b5148"/>
+            <!-- floor -->
+            <rect y="432" width="600" height="208" fill="url(#floor)"/>
+            <ellipse cx="300" cy="586" rx="230" ry="16" fill="#1f2a24" opacity=".12"/>
+            <!-- table -->
+            <g class="hero-table">
+              <rect x="86" y="452" width="330" height="18" rx="3" fill="#c49a64"/>
+              <rect x="86" y="452" width="330" height="4" rx="2" fill="#dcbb8d"/>
+              <path d="M110 459h120M260 461h130M150 464h90" stroke="#a97f4c" stroke-width="1.2" opacity=".6"/>
+              <rect x="120" y="470" width="18" height="110" fill="#9b7445"/>
+              <rect x="364" y="470" width="18" height="110" fill="#9b7445"/>
+              <rect x="106" y="470" width="46" height="10" fill="#b58a55"/>
+              <rect x="350" y="470" width="46" height="10" fill="#b58a55"/>
+              <rect x="138" y="526" width="226" height="10" fill="#b58a55"/>
+              <rect x="98" y="574" width="62" height="12" rx="3" fill="#b58a55"/>
+              <rect x="342" y="574" width="62" height="12" rx="3" fill="#b58a55"/>
+              <!-- bowl -->
+              <path d="M220 452c0-20 16-30 34-30s34 10 34 30Z" fill="#a1491f"/>
+              <path d="M226 438c8 3 48 3 56 0" stroke="#c9693c" stroke-width="2" fill="none"/>
+            </g>
+            <!-- chair -->
+            <g class="hero-chair">
+              <rect x="440" y="388" width="11" height="198" rx="3" fill="#5a3d2a"/>
+              <rect x="512" y="388" width="11" height="198" rx="3" fill="#5a3d2a"/>
+              <rect x="440" y="396" width="83" height="20" rx="6" fill="#6f4c35"/>
+              <rect x="460" y="416" width="5" height="62" fill="#5a3d2a"/>
+              <rect x="479" y="416" width="5" height="62" fill="#5a3d2a"/>
+              <rect x="498" y="416" width="5" height="62" fill="#5a3d2a"/>
+              <path d="M428 478h108l8 18H420Z" fill="#7a5439"/>
+              <rect x="420" y="494" width="124" height="6" fill="#5a3d2a"/>
+              <rect x="424" y="500" width="12" height="86" rx="2" fill="#6f4c35"/>
+              <rect x="528" y="500" width="12" height="86" rx="2" fill="#6f4c35"/>
+              <rect x="436" y="548" width="92" height="5" fill="#5a3d2a"/>
+            </g>
+          </svg>
+          <figcaption>The chinook arch: a band of clear sky that opens over Calgary when the warm west wind arrives. Our namesake, and our logo.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- PIECES -->
+    <section class="section pieces" id="pieces" aria-labelledby="pieces-title">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="eyebrow"><span class="num">01</span> The collection</p>
+          <h2 id="pieces-title">Six pieces we make most often</h2>
+          <p class="section-intro">Each is a starting point. We'll adjust a length, swap a species or change the height of a shelf. Prices are in Canadian dollars, before GST, and include delivery within Calgary city limits.</p>
+        </header>
+
+        <ul class="product-grid" role="list">
+          <li class="product" style="--w:#c9a272;--wd:#9b7445;--wl:#e0c497;--bg:#efe4d2">
+            <div class="product-art">
+              <svg viewBox="0 0 320 240" role="img" aria-label="Illustration of the Bowfront dining table: a long oak top on two trestle legs joined by a stretcher." focusable="false">
+                <ellipse cx="160" cy="206" rx="126" ry="7" class="shadow"/>
+                <rect x="34" y="86" width="252" height="13" rx="2" class="w"/>
+                <rect x="34" y="86" width="252" height="3" rx="1.5" class="wl"/>
+                <path d="M54 92h80M150 94h96M90 96h60" class="grain"/>
+                <rect x="66" y="99" width="40" height="8" class="w"/>
+                <rect x="214" y="99" width="40" height="8" class="w"/>
+                <rect x="79" y="107" width="14" height="88" class="wd"/>
+                <rect x="227" y="107" width="14" height="88" class="wd"/>
+                <rect x="93" y="146" width="134" height="8" class="w"/>
+                <rect x="60" y="193" width="52" height="10" rx="3" class="w"/>
+                <rect x="208" y="193" width="52" height="10" rx="3" class="w"/>
+              </svg>
+            </div>
+            <div class="product-body">
+              <h3>Bowfront Dining Table</h3>
+              <p class="product-note">Our signature trestle table, with a through-tenon stretcher you can see.</p>
+              <dl class="specs">
+                <div><dt>Wood</dt><dd>White oak</dd></div>
+                <div><dt>Size</dt><dd>213 &times; 97 &times; 76&nbsp;cm</dd></div>
+              </dl>
+              <p class="price"><span class="visually-hidden">Price: </span>CA$&nbsp;4,850</p>
+            </div>
+          </li>
+
+          <li class="product" style="--w:#6f4c35;--wd:#4a3222;--wl:#8a6448;--bg:#e8ddd3">
+            <div class="product-art">
+              <svg viewBox="0 0 320 240" role="img" aria-label="Illustration of the Elbow chair: a walnut dining chair with a curved crest rail and three spindles." focusable="false">
+                <ellipse cx="160" cy="206" rx="80" ry="7" class="shadow"/>
+                <rect x="112" y="40" width="10" height="162" rx="3" class="wd"/>
+                <rect x="198" y="40" width="10" height="162" rx="3" class="wd"/>
+                <path d="M110 50q50-12 100 0v20q-50-10-100 0Z" class="w"/>
+                <rect x="139" y="68" width="5" height="54" class="wd"/>
+                <rect x="157.5" y="66" width="5" height="56" class="wd"/>
+                <rect x="176" y="68" width="5" height="54" class="wd"/>
+                <path d="M100 120h120l10 18H90Z" class="w"/>
+                <rect x="90" y="138" width="140" height="6" class="wd"/>
+                <rect x="96" y="144" width="11" height="58" rx="2" class="w"/>
+                <rect x="213" y="144" width="11" height="58" rx="2" class="w"/>
+                <rect x="107" y="178" width="106" height="5" class="wd"/>
+              </svg>
+            </div>
+            <div class="product-body">
+              <h3>Elbow Chair</h3>
+              <p class="product-note">Steam-bent crest rail and a seat carved to sit in, not on.</p>
+              <dl class="specs">
+                <div><dt>Wood</dt><dd>Black walnut</dd></div>
+                <div><dt>Size</dt><dd>52 &times; 54 &times; 79&nbsp;cm</dd></div>
+              </dl>
+              <p class="price"><span class="visually-hidden">Price: </span>CA$&nbsp;690</p>
+            </div>
+          </li>
+
+          <li class="product" style="--w:#e0c79a;--wd:#b99d6e;--wl:#f0dfbc;--bg:#ece6d8">
+            <div class="product-art">
+              <svg viewBox="0 0 320 240" role="img" aria-label="Illustration of the Coulee bench: a long, low maple bench on four splayed legs." focusable="false">
+                <ellipse cx="160" cy="206" rx="124" ry="7" class="shadow"/>
+                <polygon points="78,140 90,140 98,202 86,202" class="wd"/>
+                <polygon points="230,140 242,140 234,202 222,202" class="wd"/>
+                <rect x="38" y="126" width="244" height="14" rx="4" class="w"/>
+                <rect x="38" y="126" width="244" height="3" rx="1.5" class="wl"/>
+                <path d="M60 133h70M150 134h110" class="grain"/>
+                <polygon points="58,140 72,140 62,204 48,204" class="w"/>
+                <polygon points="248,140 262,140 272,204 258,204" class="w"/>
+                <rect x="66" y="172" width="188" height="5" class="wd"/>
+              </svg>
+            </div>
+            <div class="product-body">
+              <h3>Coulee Bench</h3>
+              <p class="product-note">Splayed legs wedged through the seat. Seats three at a table, or holds boots by the door.</p>
+              <dl class="specs">
+                <div><dt>Wood</dt><dd>Hard maple</dd></div>
+                <div><dt>Size</dt><dd>150 &times; 36 &times; 46&nbsp;cm</dd></div>
+              </dl>
+              <p class="price"><span class="visually-hidden">Price: </span>CA$&nbsp;1,180</p>
+            </div>
+          </li>
+
+          <li class="product" style="--w:#c9a272;--wd:#9b7445;--wl:#e0c497;--bg:#e3e6df">
+            <div class="product-art">
+              <svg viewBox="0 0 320 240" role="img" aria-label="Illustration of the Ramsay bookshelf: a tall oak shelf with five shelves holding books and a vase." focusable="false">
+                <ellipse cx="160" cy="210" rx="84" ry="6" class="shadow"/>
+                <rect x="96" y="24" width="10" height="182" rx="2" class="wd"/>
+                <rect x="214" y="24" width="10" height="182" rx="2" class="wd"/>
+                <rect x="104" y="44" width="10" height="26" fill="#a1491f"/>
+                <rect x="115" y="48" width="8" height="22" fill="#2f4a3e"/>
+                <rect x="124" y="46" width="11" height="24" fill="#d4a04c"/>
+                <circle cx="190" cy="62" r="9" fill="#2f4a3e"/>
+                <rect x="186" y="46" width="8" height="10" fill="#2f4a3e"/>
+                <rect x="160" y="84" width="40" height="7" fill="#7b8f87"/>
+                <rect x="164" y="91" width="34" height="7" fill="#a1491f"/>
+                <rect x="166" y="98" width="30" height="7" fill="#d9c7a6"/>
+                <rect x="108" y="120" width="9" height="24" fill="#3b5148"/>
+                <rect x="118" y="124" width="9" height="20" fill="#d9c7a6"/>
+                <rect x="128" y="118" width="10" height="26" fill="#a1491f"/>
+                <rect x="139" y="122" width="8" height="22" fill="#d4a04c"/>
+                <polygon points="150,144 158,122 166,124 158,144" fill="#7b8f87"/>
+                <rect x="186" y="158" width="26" height="22" rx="3" fill="#d4a04c" opacity=".85"/>
+                <rect x="96" y="22" width="128" height="8" rx="2" class="w"/>
+                <rect x="104" y="70" width="112" height="7" class="w"/>
+                <rect x="104" y="106" width="112" height="7" class="w"/>
+                <rect x="104" y="144" width="112" height="7" class="w"/>
+                <rect x="104" y="180" width="112" height="7" class="w"/>
+              </svg>
+            </div>
+            <div class="product-body">
+              <h3>Ramsay Bookshelf</h3>
+              <p class="product-note">Housed shelves that won't sag under a full set of encyclopedias. Wall-anchored.</p>
+              <dl class="specs">
+                <div><dt>Wood</dt><dd>White oak</dd></div>
+                <div><dt>Size</dt><dd>92 &times; 32 &times; 182&nbsp;cm</dd></div>
+              </dl>
+              <p class="price"><span class="visually-hidden">Price: </span>CA$&nbsp;2,340</p>
+            </div>
+          </li>
+
+          <li class="product" style="--w:#a8613f;--wd:#7e4429;--wl:#c27b56;--bg:#efe0d4">
+            <div class="product-art">
+              <svg viewBox="0 0 320 240" role="img" aria-label="Illustration of the Ninth Avenue sideboard: a long cherry cabinet with three doors on slim legs." focusable="false">
+                <ellipse cx="160" cy="206" rx="120" ry="7" class="shadow"/>
+                <rect x="44" y="70" width="232" height="10" rx="2" class="wd"/>
+                <rect x="50" y="80" width="220" height="92" class="w"/>
+                <rect x="58" y="88" width="64" height="76" rx="1" class="wl" opacity=".55"/>
+                <rect x="128" y="88" width="64" height="76" rx="1" class="wl" opacity=".55"/>
+                <rect x="198" y="88" width="64" height="76" rx="1" class="wl" opacity=".55"/>
+                <rect x="114" y="118" width="3" height="18" rx="1.5" class="wd"/>
+                <rect x="184" y="118" width="3" height="18" rx="1.5" class="wd"/>
+                <rect x="254" y="118" width="3" height="18" rx="1.5" class="wd"/>
+                <rect x="62" y="172" width="9" height="32" class="wd"/>
+                <rect x="249" y="172" width="9" height="32" class="wd"/>
+                <path d="M200 70c0-14 10-22 22-22s22 8 22 22Z" fill="#2f4a3e"/>
+                <rect x="84" y="40" width="4" height="30" fill="#3b5148"/>
+                <ellipse cx="86" cy="40" rx="12" ry="6" fill="#7b8f87"/>
+              </svg>
+            </div>
+            <div class="product-body">
+              <h3>Ninth Avenue Sideboard</h3>
+              <p class="product-note">Cherry darkens beautifully in Calgary sun. Adjustable shelves behind each door.</p>
+              <dl class="specs">
+                <div><dt>Wood</dt><dd>Cherry</dd></div>
+                <div><dt>Size</dt><dd>168 &times; 46 &times; 78&nbsp;cm</dd></div>
+              </dl>
+              <p class="price"><span class="visually-hidden">Price: </span>CA$&nbsp;3,950</p>
+            </div>
+          </li>
+
+          <li class="product" style="--w:#6f4c35;--wd:#4a3222;--wl:#8a6448;--bg:#e6e1d6">
+            <div class="product-art">
+              <svg viewBox="0 0 320 240" role="img" aria-label="Illustration of the Foothill stool: a small walnut stool with a dished seat and three splayed legs." focusable="false">
+                <ellipse cx="160" cy="206" rx="64" ry="6" class="shadow"/>
+                <polygon points="154,128 166,128 166,202 154,202" class="wd"/>
+                <rect x="124" y="166" width="72" height="5" class="wd"/>
+                <polygon points="120,128 134,128 120,204 106,204" class="w"/>
+                <polygon points="186,128 200,128 214,204 200,204" class="w"/>
+                <path d="M108 118q52 10 104 0v8q0 6-6 6H114q-6 0-6-6Z" class="w"/>
+                <path d="M110 118q50 8 100 0" stroke="var(--wl)" stroke-width="3" fill="none" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <div class="product-body">
+              <h3>Foothill Stool</h3>
+              <p class="product-note">A small, sturdy stool with a dished seat. People buy them in twos and threes.</p>
+              <dl class="specs">
+                <div><dt>Wood</dt><dd>Black walnut</dd></div>
+                <div><dt>Size</dt><dd>40 &times; 32 &times; 45&nbsp;cm</dd></div>
+              </dl>
+              <p class="price"><span class="visually-hidden">Price: </span>CA$&nbsp;420</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- CONFIGURATOR -->
+    <section class="section build" id="build" aria-labelledby="build-title">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="eyebrow"><span class="num">02</span> Made to measure</p>
+          <h2 id="build-title">Design your dining table</h2>
+          <p class="section-intro">Pick a species, a length and a base. The drawing and the estimate update as you go. When it looks right, ask us for a quote. (On this concept site, nothing is actually sent.)</p>
+        </header>
+
+        <div class="configurator">
+          <form class="config-controls" id="config-form" aria-describedby="config-help" novalidate>
+            <p id="config-help" class="visually-hidden">Changing any option updates the table drawing and the price estimate.</p>
+
+            <fieldset class="field-group">
+              <legend>1. Wood</legend>
+              <div class="swatches">
+                <label class="swatch">
+                  <input type="radio" name="wood" value="oak" checked>
+                  <span class="swatch-chip" style="--chip:#c9a272" aria-hidden="true"></span>
+                  <span class="swatch-text"><strong>White oak</strong><small>Pale honey, tight grain</small></span>
+                </label>
+                <label class="swatch">
+                  <input type="radio" name="wood" value="walnut">
+                  <span class="swatch-chip" style="--chip:#6f4c35" aria-hidden="true"></span>
+                  <span class="swatch-text"><strong>Black walnut</strong><small>Deep chocolate, rich figure</small></span>
+                </label>
+                <label class="swatch">
+                  <input type="radio" name="wood" value="maple">
+                  <span class="swatch-chip" style="--chip:#e0c79a" aria-hidden="true"></span>
+                  <span class="swatch-text"><strong>Hard maple</strong><small>Creamy, very hard-wearing</small></span>
+                </label>
+                <label class="swatch">
+                  <input type="radio" name="wood" value="cherry">
+                  <span class="swatch-chip" style="--chip:#a8613f" aria-hidden="true"></span>
+                  <span class="swatch-text"><strong>Cherry</strong><small>Warm red, deepens with age</small></span>
+                </label>
+              </div>
+            </fieldset>
+
+            <div class="field-group">
+              <div class="range-head">
+                <label for="length" class="legend-like">2. Length</label>
+                <output id="length-out" for="length" class="range-value">210 cm</output>
+              </div>
+              <input type="range" id="length" name="length" min="150" max="300" step="10" value="210" aria-describedby="length-hint">
+              <div class="range-scale" aria-hidden="true"><span>150</span><span>200</span><span>250</span><span>300 cm</span></div>
+              <p id="length-hint" class="hint">Depth is set for you: <span id="depth-out">95 cm</span>. Height is a standard 76&nbsp;cm.</p>
+            </div>
+
+            <fieldset class="field-group">
+              <legend>3. Seats</legend>
+              <div class="pills">
+                <label class="pill"><input type="radio" name="seats" value="4"><span>4</span></label>
+                <label class="pill"><input type="radio" name="seats" value="6" checked><span>6</span></label>
+                <label class="pill"><input type="radio" name="seats" value="8"><span>8</span></label>
+                <label class="pill"><input type="radio" name="seats" value="10"><span>10</span></label>
+              </div>
+              <p class="hint" id="seat-note" aria-live="polite"></p>
+            </fieldset>
+
+            <fieldset class="field-group">
+              <legend>4. Base</legend>
+              <div class="pills pills-wide">
+                <label class="pill"><input type="radio" name="base" value="trestle" checked><span>Trestle</span></label>
+                <label class="pill"><input type="radio" name="base" value="legs"><span>Tapered legs</span></label>
+              </div>
+            </fieldset>
+
+            <div class="field-group">
+              <label class="check">
+                <input type="checkbox" id="chairs" name="chairs">
+                <span>Add matching Elbow Chairs <span class="hint-inline">(one per seat)</span></span>
+              </label>
+            </div>
+          </form>
+
+          <div class="config-preview">
+            <div class="preview-stage">
+              <svg id="table-elev" viewBox="0 0 600 260" role="img" aria-labelledby="elev-title" focusable="false">
+                <title id="elev-title">Side view of your table</title>
+                <line x1="20" y1="236" x2="580" y2="236" class="floor-line"/>
+                <ellipse id="elev-shadow" cx="300" cy="238" rx="220" ry="6" class="shadow"/>
+                <g id="elev-base"></g>
+                <rect id="elev-top" x="90" y="88" width="420" height="16" rx="2" class="cfg-w"/>
+                <rect id="elev-edge" x="90" y="88" width="420" height="4" rx="2" class="cfg-wl"/>
+                <g id="elev-grain" class="cfg-grain"></g>
+                <g id="elev-dim" class="dim">
+                  <line id="dim-line" x1="90" y1="60" x2="510" y2="60"/>
+                  <line id="dim-l" x1="90" y1="52" x2="90" y2="68"/>
+                  <line id="dim-r" x1="510" y1="52" x2="510" y2="68"/>
+                  <text id="dim-text" x="300" y="50" text-anchor="middle">210 cm</text>
+                </g>
+              </svg>
+              <svg id="table-plan" viewBox="0 0 600 190" role="img" aria-labelledby="plan-title" focusable="false">
+                <title id="plan-title">Top view showing seating</title>
+                <g id="plan-chairs"></g>
+                <rect id="plan-top" x="90" y="50" width="420" height="90" rx="6" class="cfg-w"/>
+              </svg>
+            </div>
+
+            <section class="estimate" aria-labelledby="estimate-title">
+              <h3 id="estimate-title" class="estimate-title">Your estimate</h3>
+              <p class="estimate-summary" id="summary-text">White oak trestle table, 210 &times; 95 cm, seats 6</p>
+              <dl class="breakdown">
+                <div><dt>Solid-wood top</dt><dd id="b-top">CA$ 0</dd></div>
+                <div><dt>Base &amp; joinery</dt><dd id="b-base">CA$ 0</dd></div>
+                <div><dt>Hardwax-oil finish &amp; Calgary delivery</dt><dd id="b-finish">CA$ 0</dd></div>
+                <div id="b-chairs-row" hidden><dt id="b-chairs-label">Elbow Chairs</dt><dd id="b-chairs">CA$ 0</dd></div>
+              </dl>
+              <p class="total">
+                <span class="total-label">Estimated total</span>
+                <span class="total-value" id="total">CA$ 0</span>
+              </p>
+              <p class="fineprint">Estimate &plusmn;10%, before 5% GST. Lead time about <span id="lead">8 weeks</span>.</p>
+              <p class="visually-hidden" id="estimate-live" aria-live="polite" aria-atomic="true"></p>
+              <button type="button" class="btn btn-primary btn-block" id="open-quote" aria-controls="quote-panel" aria-expanded="false">Request a quote</button>
+            </section>
+          </div>
+        </div>
+
+        <!-- QUOTE PANEL -->
+        <div class="quote-panel" id="quote-panel" hidden>
+          <form class="quote-form" id="quote-form" novalidate aria-labelledby="quote-title">
+            <h3 id="quote-title" tabindex="-1">Request a quote</h3>
+            <p class="quote-intro">We'll reply within two working days with a firm price and a sketch. <strong>On this concept site, nothing leaves your browser.</strong></p>
+            <div class="form-grid">
+              <div class="form-field">
+                <label for="q-name">Your name <span class="req" aria-hidden="true">*</span></label>
+                <input id="q-name" name="name" type="text" autocomplete="name" required aria-describedby="q-name-err">
+                <p class="error" id="q-name-err"></p>
+              </div>
+              <div class="form-field">
+                <label for="q-email">Email <span class="req" aria-hidden="true">*</span></label>
+                <input id="q-email" name="email" type="email" autocomplete="email" required aria-describedby="q-email-err">
+                <p class="error" id="q-email-err"></p>
+              </div>
+              <div class="form-field">
+                <label for="q-postal">Postal code <span class="optional">(optional)</span></label>
+                <input id="q-postal" name="postal" type="text" autocomplete="postal-code" inputmode="text" maxlength="7" aria-describedby="q-postal-hint q-postal-err">
+                <p class="hint" id="q-postal-hint">Delivery is free inside Calgary. Example: T2G 1M8</p>
+                <p class="error" id="q-postal-err"></p>
+              </div>
+              <div class="form-field">
+                <label for="q-when">When do you need it?</label>
+                <select id="q-when" name="when">
+                  <option>No rush</option>
+                  <option>Within 3 months</option>
+                  <option>Before the holidays</option>
+                  <option>Just exploring</option>
+                </select>
+              </div>
+              <div class="form-field form-field-full">
+                <label for="q-notes">Anything else? <span class="optional">(optional)</span></label>
+                <textarea id="q-notes" name="notes" rows="3" placeholder="Room size, an extension leaf, a rounded corner for small kids…"></textarea>
+              </div>
+            </div>
+            <div class="quote-actions">
+              <button type="submit" class="btn btn-primary">Send request (simulated)</button>
+              <button type="button" class="btn btn-ghost" id="cancel-quote">Back to the table</button>
+            </div>
+          </form>
+
+          <div class="confirm" id="confirm" hidden>
+            <svg class="confirm-mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+              <path d="M10 44a22 22 0 0 1 44 0" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/>
+              <path d="M22 34l7 7 14-15" fill="none" stroke="var(--clay)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+              <rect x="6" y="48" width="52" height="5" rx="2" fill="currentColor"/>
+            </svg>
+            <h3 id="confirm-title" tabindex="-1">Thank you, <span id="confirm-name">friend</span>.</h3>
+            <p>If this were a real shop, your request <strong id="confirm-ref">CJ-0000</strong> would now be on the bench in Inglewood:</p>
+            <p class="confirm-summary" id="confirm-summary"></p>
+            <p class="confirm-note">This is a concept website by One Studio, so nothing was sent or stored. Your details never left this page.</p>
+            <button type="button" class="btn btn-ghost" id="restart">Design another table</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROCESS -->
+    <section class="section process" id="process" aria-labelledby="process-title">
+      <div class="wrap">
+        <header class="section-head section-head-light">
+          <p class="eyebrow"><span class="num">03</span> Made to order</p>
+          <h2 id="process-title">From rough board to your dining room, in four steps</h2>
+        </header>
+        <ol class="steps">
+          <li class="step">
+            <span class="step-num" aria-hidden="true">i</span>
+            <h3>Conversation</h3>
+            <p>Come to the shop or send us your room size. We sketch the piece, agree on the wood and give you a firm price. A 30% deposit holds your place on the bench.</p>
+            <p class="step-time">Week 1</p>
+          </li>
+          <li class="step">
+            <span class="step-num" aria-hidden="true">ii</span>
+            <h3>Boards</h3>
+            <p>We choose boards from the same tree where we can, so the grain runs on across the top. They rest in the shop for two weeks to settle into Calgary's dry air.</p>
+            <p class="step-time">Weeks 2&ndash;3</p>
+          </li>
+          <li class="step">
+            <span class="step-num" aria-hidden="true">iii</span>
+            <h3>Joinery</h3>
+            <p>Hand-cut mortise and tenon, drawbored with oak pegs. No metal brackets, nothing that will work loose. We send you photos along the way.</p>
+            <p class="step-time">Weeks 4&ndash;7</p>
+          </li>
+          <li class="step">
+            <span class="step-num" aria-hidden="true">iv</span>
+            <h3>Finish &amp; delivery</h3>
+            <p>Three coats of hardwax oil, rubbed out by hand. Two of us deliver it, set it up and level it. You get a care kit and our phone number for life.</p>
+            <p class="step-time">Weeks 8&ndash;10</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- MATERIALS -->
+    <section class="section materials" id="materials" aria-labelledby="materials-title">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="eyebrow"><span class="num">04</span> Materials &amp; care</p>
+          <h2 id="materials-title">Four hardwoods, one simple routine</h2>
+          <p class="section-intro">We buy kiln-dried lumber from two family mills, one in Ontario and one in Wisconsin, and keep every offcut for stools, cutting boards and the shop stove.</p>
+        </header>
+
+        <div class="materials-grid">
+          <ul class="woods" role="list">
+            <li class="wood">
+              <span class="wood-chip" style="--chip:#c9a272;--chip-d:#9b7445" aria-hidden="true"></span>
+              <div>
+                <h3>White oak</h3>
+                <p>Strong, stable and water-resistant. Our house wood. Silvers slightly over decades.</p>
+                <p class="hardness">Janka hardness <strong>1,360 lbf</strong></p>
+              </div>
+            </li>
+            <li class="wood">
+              <span class="wood-chip" style="--chip:#6f4c35;--chip-d:#4a3222" aria-hidden="true"></span>
+              <div>
+                <h3>Black walnut</h3>
+                <p>Dark and dramatic, with a softer surface that wears into a lovely patina.</p>
+                <p class="hardness">Janka hardness <strong>1,010 lbf</strong></p>
+              </div>
+            </li>
+            <li class="wood">
+              <span class="wood-chip" style="--chip:#e0c79a;--chip-d:#b99d6e" aria-hidden="true"></span>
+              <div>
+                <h3>Hard maple</h3>
+                <p>The toughest of the four. Bright and clean, ideal for busy family kitchens.</p>
+                <p class="hardness">Janka hardness <strong>1,450 lbf</strong></p>
+              </div>
+            </li>
+            <li class="wood">
+              <span class="wood-chip" style="--chip:#a8613f;--chip-d:#7e4429" aria-hidden="true"></span>
+              <div>
+                <h3>Cherry</h3>
+                <p>Starts pale pink and turns a deep amber red within a year of sunlight.</p>
+                <p class="hardness">Janka hardness <strong>950 lbf</strong></p>
+              </div>
+            </li>
+          </ul>
+
+          <aside class="care" aria-labelledby="care-title">
+            <h3 id="care-title">Caring for solid wood in a chinook city</h3>
+            <p>Calgary air is dry, and a chinook can move the humidity 30 points in an afternoon. Wood moves with it. That's normal, and our joinery allows for it.</p>
+            <ul class="care-list">
+              <li><strong>Humidity:</strong> aim for 35&ndash;45% indoors in winter. A small humidifier helps you and the table.</li>
+              <li><strong>Daily:</strong> wipe with a damp cloth, then a dry one. Skip sprays and polishes.</li>
+              <li><strong>Heat:</strong> keep hot pans on a trivet, and keep pieces a metre from baseboard heaters.</li>
+              <li><strong>Once a year:</strong> a thin coat of the hardwax oil from your care kit. It takes about twenty minutes.</li>
+              <li><strong>Accidents:</strong> rings, dents and scratches can be fixed. Bring it in and we'll refinish it for free.</li>
+            </ul>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- VISIT -->
+    <section class="section visit" id="visit" aria-labelledby="visit-title">
+      <div class="wrap visit-grid">
+        <div class="visit-copy">
+          <p class="eyebrow"><span class="num">05</span> Showroom &amp; workshop</p>
+          <h2 id="visit-title">Come sit at the tables</h2>
+          <p class="section-intro">The showroom is the front of the workshop. Sit on every chair, run your hand along the tops, and watch whatever is on the bench that day. The coffee is usually on.</p>
+
+          <div class="visit-details">
+            <div>
+              <h3>Address</h3>
+              <address>
+                Chinook Joinery<br>
+                1207 Tenon Lane SE (fictional)<br>
+                Inglewood, Calgary, AB&nbsp;&nbsp;T2G 0X0
+              </address>
+              <p class="small">Street parking, plus two spots out back for loading.</p>
+            </div>
+            <div>
+              <h3>Hours</h3>
+              <table class="hours">
+                <caption class="visually-hidden">Showroom opening hours</caption>
+                <tbody>
+                  <tr><th scope="row">Mon</th><td>Closed (we're building)</td></tr>
+                  <tr><th scope="row">Tue&ndash;Fri</th><td>10:00&ndash;6:00</td></tr>
+                  <tr><th scope="row">Sat</th><td>10:00&ndash;5:00</td></tr>
+                  <tr><th scope="row">Sun</th><td>12:00&ndash;4:00</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <div>
+              <h3>Talk to us</h3>
+              <p><a class="phone" href="tel:+14035550142">403-555-0142</a></p>
+              <p class="small">Weekday mornings are best. If we're running the planer, call back in five minutes.</p>
+            </div>
+          </div>
+        </div>
+
+        <figure class="visit-map">
+          <svg viewBox="0 0 480 420" role="img" aria-labelledby="map-title" focusable="false">
+            <title id="map-title">Stylized map: the shop sits on Tenon Lane, a short walk south of the Bow River in Inglewood.</title>
+            <rect width="480" height="420" fill="#ece3d3"/>
+            <path d="M-10 92C60 70 120 120 190 104S300 40 370 70 470 110 500 96V40H-10Z" fill="#c9d6d3"/>
+            <path d="M-10 92C60 70 120 120 190 104S300 40 370 70 470 110 500 96" fill="none" stroke="#9fb4b0" stroke-width="2"/>
+            <text x="300" y="58" class="map-label map-river">Bow River</text>
+            <g stroke="#fbf8f2" stroke-width="14" stroke-linecap="round" fill="none">
+              <path d="M40 170H450"/>
+              <path d="M40 300H450"/>
+              <path d="M120 130V400"/>
+              <path d="M260 130V400"/>
+              <path d="M390 130V400"/>
+            </g>
+            <g stroke="#fbf8f2" stroke-width="6" fill="none">
+              <path d="M40 236H450"/>
+              <path d="M190 170V300"/>
+              <path d="M330 170V300"/>
+            </g>
+            <rect x="140" y="190" width="38" height="34" rx="3" fill="#d9cab3"/>
+            <rect x="200" y="250" width="50" height="38" rx="3" fill="#d9cab3"/>
+            <rect x="340" y="180" width="40" height="44" rx="3" fill="#d9cab3"/>
+            <rect x="140" y="250" width="38" height="38" rx="3" fill="#d9cab3"/>
+            <rect x="280" y="316" width="98" height="56" rx="3" fill="#d9cab3"/>
+            <circle cx="420" cy="350" r="22" fill="#b8c7a8"/>
+            <circle cx="70" cy="360" r="26" fill="#b8c7a8"/>
+            <text x="54" y="164" class="map-label">9 Ave SE</text>
+            <text x="54" y="294" class="map-label">Tenon Lane SE</text>
+            <g transform="translate(290 262)">
+              <circle r="30" fill="#a1491f" opacity=".15"/>
+              <path d="M0 14C-10 2-16-5-16-12a16 16 0 0 1 32 0c0 7-6 14-16 26Z" fill="#a1491f" transform="translate(0 -14)"/>
+              <circle cy="-26" r="5.5" fill="#fbf8f2"/>
+            </g>
+            <text x="312" y="257" class="map-label map-shop">Chinook Joinery</text>
+            <g transform="translate(440 390)" class="map-north">
+              <path d="M0-18 7 0H-7Z" fill="#1f2a24"/>
+              <text y="14" text-anchor="middle" class="map-label">N</text>
+            </g>
+          </svg>
+          <figcaption>Stylized map, not to scale. The shop and its address are fictional.</figcaption>
+        </figure>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div class="footer-brand">
+        <svg class="brand-mark brand-mark-lg" viewBox="0 0 40 32" aria-hidden="true" focusable="false">
+          <path d="M6 22a14 14 0 0 1 28 0" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+          <rect x="2" y="25" width="36" height="3.5" rx="1" fill="currentColor"/>
+          <circle cx="20" cy="16" r="3" fill="var(--ochre)"/>
+        </svg>
+        <p class="footer-name">Chinook <em>Joinery</em></p>
+        <p class="footer-tag">Solid-wood furniture, built slowly in Calgary.</p>
+      </div>
+      <nav class="footer-nav" aria-label="Footer">
+        <h2 class="footer-h">Explore</h2>
+        <ul>
+          <li><a href="#pieces">The collection</a></li>
+          <li><a href="#build">Design a table</a></li>
+          <li><a href="#process">How we work</a></li>
+          <li><a href="#materials">Wood &amp; care</a></li>
+        </ul>
+      </nav>
+      <div class="footer-visit">
+        <h2 class="footer-h">Visit</h2>
+        <p>1207 Tenon Lane SE (fictional)<br>Calgary, AB</p>
+        <p><a href="tel:+14035550142">403-555-0142</a></p>
+      </div>
+      <div class="footer-credit">
+        <h2 class="footer-h">About this site</h2>
+        <p>A concept by <strong>One Studio</strong>. Chinook Joinery is a fictional shop. No products, prices or addresses are real, and no data is collected.</p>
+      </div>
+    </div>
+    <div class="wrap footer-base">
+      <p>&copy; <span id="year">2026</span> One Studio &middot; Concept work</p>
+      <p><a href="#top">Back to top &uarr;</a></p>
+    </div>
+  </footer>
+</body>
+</html>
