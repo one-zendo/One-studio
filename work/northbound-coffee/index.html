@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Northbound Coffee · Sunnyside, Calgary (One Studio concept)</title>
+<meta name="description" content="Northbound is a small coffee bar beside Sunnyside CTrain station in Calgary. Order for your train and pick it up from the shelf by the door. Fictional business: a One Studio portfolio concept.">
+<meta name="theme-color" content="#0d1b2e">
+<meta property="og:title" content="Northbound Coffee · Sunnyside, Calgary">
+<meta property="og:description" content="Coffee timed to your train. A One Studio portfolio concept.">
+<meta property="og:image" content="img/og.jpg">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/doto-900.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/familjengrotesk-400-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script defer src="app.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<p class="demo-bar">Concept website for a <strong>fictional</strong> coffee bar, made by One Studio. Train times and orders are simulated, and nothing you type leaves this page. <a href="#about-demo">About this demo</a></p>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="wordmark" href="#main" aria-label="Northbound Coffee, home">
+      <span class="wordmark-name">NORTHBOUND</span>
+      <span class="wordmark-sub">Coffee · Sunnyside station</span>
+    </a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#stay">Stay a while</a></li>
+        <li><a href="#find">Find us</a></li>
+      </ul>
+    </nav>
+    <a class="btn btn-amber" href="#order">Order for your train</a>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+
+  <!-- HERO: the departure board -->
+  <section class="board-hero" aria-labelledby="hero-title">
+    <div class="board-inner">
+      <div class="board-copy">
+        <p class="board-kicker"><span class="dot" aria-hidden="true"></span> Coffee bar beside Sunnyside CTrain station</p>
+        <h1 id="hero-title" class="led">Coffee before the <span data-hero-time>7<span class="lc" aria-hidden="true"></span><span class="visually-hidden">:</span>42</span><span class="lp" aria-hidden="true"></span><span class="visually-hidden">.</span></h1>
+        <p class="board-lead">Order on your way down the hill. Your cup waits on the shelf by the door, lid on, two minutes' walk from the platform.</p>
+        <p class="usual" data-usual hidden></p>
+        <div class="board-actions">
+          <a class="btn btn-amber" href="#order" data-order-next>Order for the <span data-hero-time-btn>7:42</span></a>
+          <a class="btn btn-ghost-light" href="#menu">See the menu</a>
+        </div>
+      </div>
+      <div class="departures" aria-labelledby="dep-title">
+        <div class="dep-head">
+          <h2 id="dep-title">Next trains</h2>
+          <p class="dep-clock" data-clock aria-live="off">7<span class="lc" aria-hidden="true"></span><span class="visually-hidden">:</span>30</p>
+        </div>
+        <p class="dep-note" data-dep-note hidden></p>
+        <ol class="dep-list" data-departures role="list">
+          <li><span class="dep-time">7<span class="lc" aria-hidden="true"></span><span class="visually-hidden">:</span>34</span><span class="dep-dest">Tuscany<small>Northbound</small></span><span class="dep-status">Order by 7:25</span></li>
+          <li><span class="dep-time">7<span class="lc" aria-hidden="true"></span><span class="visually-hidden">:</span>38</span><span class="dep-dest">Somerset–Bridlewood<small>Southbound · downtown</small></span><span class="dep-status">Order by 7:29</span></li>
+          <li><span class="dep-time">7<span class="lc" aria-hidden="true"></span><span class="visually-hidden">:</span>42</span><span class="dep-dest">Tuscany<small>Northbound</small></span><span class="dep-status">Order by 7:33</span></li>
+        </ol>
+        <p class="dep-fine">Illustrative times, not Calgary Transit data.</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="strip" aria-label="Photos from the coffee bar">
+    <img src="img/barista-900.webp" srcset="img/barista-480.webp 480w, img/barista-900.webp 900w" sizes="(max-width: 760px) 70vw, 34vw" width="900" height="1125" alt="A smiling barista in a mustard beanie steaming milk at the espresso machine." fetchpriority="high">
+    <img src="img/room-900.webp" srcset="img/room-480.webp 480w, img/room-900.webp 900w" sizes="(max-width: 760px) 70vw, 33vw" width="900" height="1125" alt="A coffee bar room with long wooden tables, pendant lights and a counter at the back.">
+    <img src="img/pourover-900.webp" srcset="img/pourover-480.webp 480w, img/pourover-900.webp 900w" sizes="(max-width: 760px) 70vw, 33vw" width="900" height="1125" loading="lazy" alt="Hot water poured from a gooseneck kettle into a glass pour-over brewer.">
+  </div>
+
+  <!-- MENU -->
+  <section class="menu" id="menu" aria-labelledby="menu-title">
+    <div class="wrap">
+      <div class="menu-head">
+        <h2 id="menu-title">The menu board</h2>
+        <p>Espresso from a medium roast, drip from the Sunnyside blend, and oat or almond milk for 75¢. Bring your own cup and save 25¢.</p>
+      </div>
+
+      <div class="features" role="list">
+        <figure role="listitem"><img src="img/espresso-640.webp" srcset="img/espresso-360.webp 360w, img/espresso-640.webp 640w" sizes="(max-width: 760px) 44vw, 22vw" width="640" height="640" loading="lazy" alt="A glass of espresso with crema in morning sun and leaf shadows."><figcaption><b>Espresso</b><span>$3.50</span></figcaption></figure>
+        <figure role="listitem"><img src="img/flat-white-640.webp" srcset="img/flat-white-360.webp 360w, img/flat-white-640.webp 640w" sizes="(max-width: 760px) 44vw, 22vw" width="640" height="640" loading="lazy" alt="A flat white with a heart of latte art being poured."><figcaption><b>Flat white</b><span>$5.25</span></figcaption></figure>
+        <figure role="listitem"><img src="img/iced-latte-640.webp" srcset="img/iced-latte-360.webp 360w, img/iced-latte-640.webp 640w" sizes="(max-width: 760px) 44vw, 22vw" width="640" height="640" loading="lazy" alt="An iced latte with milk swirling through the coffee."><figcaption><b>Iced latte</b><span>from $6.00</span></figcaption></figure>
+        <figure role="listitem"><img src="img/drip-640.webp" srcset="img/drip-360.webp 360w, img/drip-640.webp 640w" sizes="(max-width: 760px) 44vw, 22vw" width="640" height="640" loading="lazy" alt="A white mug of coffee with milk next to two cookies."><figcaption><b>Drip + cookie</b><span>$6.25</span></figcaption></figure>
+      </div>
+
+      <div class="price-board">
+        <table>
+          <caption class="visually-hidden">Drinks and prices by cup size</caption>
+          <thead><tr><th scope="col">Drinks</th><th scope="col">8 oz</th><th scope="col">12 oz</th><th scope="col">16 oz</th></tr></thead>
+          <tbody data-menu-body></tbody>
+        </table>
+        <div class="food">
+          <h3>To eat</h3>
+          <ul role="list" data-food-list></ul>
+          <p class="food-note">Milk: whole, 2% or skim at no charge; oat or almond +$0.75. Extra shot +$1.00. Prices include GST.</p>
+        </div>
+      </div>
+      <p class="photo-note">Photos are illustrative stock images (Unsplash Licence), not this fictional coffee bar's own drinks.</p>
+    </div>
+  </section>
+
+  <!-- ORDER FOR YOUR TRAIN -->
+  <section class="order" id="order" aria-labelledby="order-title">
+    <div class="wrap order-inner">
+      <div class="order-intro">
+        <h2 id="order-title">Pick your train. We'll time your cup.</h2>
+        <p>Choose the train you're catching and build your drink. It's ready on the shelf by the door four minutes before your train leaves: two minutes to grab it, two to reach the platform.</p>
+        <p class="demo-note">Demo: no order is placed, nothing is charged, and nothing is sent or saved except an optional "usual" drink kept only in this browser.</p>
+      </div>
+
+      <form class="ticket" id="order-form" novalidate>
+        <fieldset class="tk-part">
+          <legend><span class="tk-num">1</span> Your train</legend>
+          <div class="dir-toggle" role="radiogroup" aria-label="Direction">
+            <label class="seg"><input type="radio" name="dir" value="N" checked><span>Northbound · Tuscany</span></label>
+            <label class="seg"><input type="radio" name="dir" value="S"><span>Southbound · downtown</span></label>
+          </div>
+          <div class="trains" data-trains></div>
+          <p class="tk-hint" data-train-hint></p>
+        </fieldset>
+
+        <fieldset class="tk-part">
+          <legend><span class="tk-num">2</span> Your drink</legend>
+          <div class="builder">
+            <div class="field">
+              <label for="drink">Drink</label>
+              <select id="drink" data-drink></select>
+            </div>
+            <fieldset class="field sizes" data-sizes>
+              <legend>Size</legend>
+              <div class="seg-row" data-size-options></div>
+            </fieldset>
+            <div class="field">
+              <label for="milk">Milk</label>
+              <select id="milk" data-milk>
+                <option value="whole">Whole</option>
+                <option value="2">2%</option>
+                <option value="skim">Skim</option>
+                <option value="oat">Oat (+$0.75)</option>
+                <option value="almond">Almond (+$0.75)</option>
+                <option value="none">No milk</option>
+              </select>
+            </div>
+            <label class="check"><input type="checkbox" data-shot> Extra shot (+$1.00)</label>
+            <button type="button" class="btn btn-ink" data-add-drink>Add drink · <span data-drink-price>$0.00</span></button>
+          </div>
+          <p class="tk-sub">Something to eat?</p>
+          <div class="food-chips" data-food-chips></div>
+        </fieldset>
+
+        <fieldset class="tk-part">
+          <legend><span class="tk-num">3</span> Your order</legend>
+          <ul class="lines" data-lines role="list"></ul>
+          <p class="empty" data-empty>Nothing yet. Add a drink above.</p>
+          <p class="error" id="lines-error" hidden>Add at least one drink or snack.</p>
+          <div class="field name-field">
+            <label for="cup-name">Name for the cup</label>
+            <input id="cup-name" type="text" maxlength="24" autocomplete="off" aria-describedby="name-error">
+            <p class="error" id="name-error" hidden>Add a name so you can find your cup on the shelf.</p>
+          </div>
+          <label class="check"><input type="checkbox" data-own-cup> I'll bring my own cup (−$0.25 per drink)</label>
+        </fieldset>
+
+        <div class="tk-total">
+          <p class="tk-ready" data-ready>Pick a train to see your ready time.</p>
+          <p class="tk-sum"><span>Total</span><strong data-total>$0.00</strong></p>
+          <button type="submit" class="btn btn-amber btn-big">Place order</button>
+          <p class="tk-fine">Pay by tap at the shelf reader when you pick up.</p>
+        </div>
+      </form>
+
+      <div class="ticket receipt" data-receipt hidden tabindex="-1">
+        <p class="rc-kicker">Order received · Demo</p>
+        <p class="rc-led led" data-rc-time>7<span class="lc" aria-hidden="true"></span><span class="visually-hidden">:</span>38</p>
+        <h3 data-rc-title>On the shelf at 7:38.</h3>
+        <ul class="lines" data-rc-lines role="list"></ul>
+        <p class="tk-sum"><span>Total, pay by tap at pickup</span><strong data-rc-total></strong></p>
+        <p>This is a demo: <strong>nothing was sent, charged or saved.</strong></p>
+        <div class="rc-actions">
+          <button type="button" class="btn btn-ghost" data-save-usual>Save my drink as "my usual"</button>
+          <button type="button" class="btn btn-ink" data-restart>New order</button>
+        </div>
+        <p class="rc-status" role="status" data-rc-status></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- STAY A WHILE -->
+  <section class="stay" id="stay" aria-labelledby="stay-title">
+    <div class="wrap stay-inner">
+      <img class="stay-photo" src="img/window-seat-1000.webp" srcset="img/window-seat-560.webp 560w, img/window-seat-1000.webp 1000w" sizes="(max-width: 860px) 100vw, 36vw" width="1000" height="1250" loading="lazy" alt="A sunny window table with a coffee cup, an open notebook, sunglasses and a plant on the sill.">
+      <div>
+        <h2 id="stay-title">Not catching a train?</h2>
+        <p class="stay-lead">Stay a while. There are eighteen seats, a sunny window bar with outlets, and free Wi-Fi with no time limit. The commuter rush is over by 9.</p>
+        <div class="busy">
+          <div class="busy-head">
+            <h3>How busy it usually is</h3>
+            <div class="busy-toggle" role="radiogroup" aria-label="Day type">
+              <label class="seg small"><input type="radio" name="busyday" value="wk" checked><span>Weekdays</span></label>
+              <label class="seg small"><input type="radio" name="busyday" value="we"><span>Weekends</span></label>
+            </div>
+          </div>
+          <div class="bars" data-bars role="img" aria-label="Typical busyness by hour"></div>
+          <p class="busy-note" data-busy-note>Typical patterns, not live data.</p>
+        </div>
+        <ul class="perks" role="list">
+          <li><strong>18</strong> seats, plus a stand-up rail by the door</li>
+          <li><strong>Window bar</strong> with outlets at every stool</li>
+          <li><strong>Step-free</strong> entrance and an accessible washroom</li>
+          <li><strong>Dogs</strong> welcome on the patio, May to September</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- FIND US -->
+  <section class="find" id="find" aria-labelledby="find-title">
+    <div class="wrap find-inner">
+      <div>
+        <h2 id="find-title">Find us</h2>
+        <address>
+          Northbound Coffee<br>
+          Beside Sunnyside CTrain station<br>
+          Sunnyside, Calgary, AB <span class="fictional">(fictional address)</span>
+        </address>
+        <p class="find-text">At the bottom of the stairs on the station's south side, between the bike racks and the platform. A short walk from Kensington Road NW.</p>
+        <p class="find-links">
+          <a class="btn btn-ink" href="tel:+14035550163">Call 403-555-0163</a>
+          <a class="btn btn-ghost" href="https://www.openstreetmap.org/search?query=Sunnyside%20station%2C%20Calgary" target="_blank" rel="noopener">Map of Sunnyside station<span class="visually-hidden"> (opens in a new tab)</span></a>
+        </p>
+      </div>
+      <div>
+        <table class="hours">
+          <caption>Hours</caption>
+          <tbody>
+            <tr><th scope="row">Monday – Friday</th><td>6:30 am – 3 pm</td></tr>
+            <tr><th scope="row">Saturday – Sunday</th><td>8 am – 3 pm</td></tr>
+            <tr><th scope="row">Statutory holidays</th><td>8 am – 1 pm</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="faq">
+        <h3>Good to know</h3>
+        <details><summary>Are the train times real?</summary><p>No. This is a demo, so the times follow a made-up pattern. A real version would read Calgary Transit's open schedule data. Always check Calgary Transit before you travel.</p></details>
+        <details><summary>What if I miss my train?</summary><p>Your cup waits on the shelf for 20 minutes. After that we remake it on request.</p></details>
+        <details><summary>Do you sell beans?</summary><p>Yes, the Sunnyside blend in 340 g bags, ground to order for drip, pour-over or espresso.</p></details>
+        <details><summary>Can I work here?</summary><p>Please do, after 9 on weekdays. The window bar has outlets and the Wi-Fi password is on your receipt.</p></details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer" id="about-demo">
+  <div class="wrap footer-inner">
+    <p class="footer-mark led">NORTHBOUND</p>
+    <div>
+      <p><strong>About this demo.</strong> Northbound Coffee is a fictional business created by One Studio as a portfolio concept. The address, phone number (a reserved 555 number), prices, hours, busyness and train times are illustrative. Train times are not Calgary Transit data. Ordering is simulated: nothing is sent, charged or tracked. A saved "usual" drink stays in your browser only.</p>
+      <p>Photography: stock images from Unsplash, used under the Unsplash Licence. Type: Doto and Familjen Grotesk (SIL Open Font Licence), self-hosted.</p>
+      <p><a href="../northbound.html">← Back to the case study</a> · <a href="../../index.html">One Studio home</a></p>
+    </div>
+  </div>
+</footer>
+
+<div class="mobile-bar is-hidden">
+  <a class="btn btn-amber" href="#order">Order for your train</a>
+</div>
+</body>
+</html>
