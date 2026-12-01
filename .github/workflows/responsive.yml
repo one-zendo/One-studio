@@ -13,7 +13,7 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
-      - run: mkdir -p portfolio-preview && cp index.html style.css app.js portfolio-preview/
+      - run: mkdir -p portfolio-preview && cp index.html style.css app.js portfolio-preview/ && rsync -a --exclude review --exclude BRIEF.md projects portfolio-preview/
       - uses: actions/upload-pages-artifact@v3
         with:
           path: portfolio-preview/
