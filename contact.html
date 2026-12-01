@@ -12,7 +12,6 @@
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="preload" href="fonts/Syne.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
 <script defer src="app.js"></script>
 </head>
@@ -35,12 +34,12 @@
 <p class="eyebrow">Contact</p>
 <h1>Tell us about your business.</h1>
 </section>
-<section class="wrap section tight" style="padding-top:0">
+<section class="wrap section tight flush-top">
 <div class="contact">
 <div>
 <p class="lead">The quickest way to reach One Studio is email. We’ll reply by email, usually with a few questions about your business.</p>
 <p><a class="mail" href="mailto:onestudio.page@gmail.com?subject=Website%20inquiry">onestudio.page@gmail.com</a></p>
-<h2 style="font-size:26px;margin-top:1.6em">Helpful to include</h2>
+<h2>Helpful to include</h2>
 <ul>
 <li>Your business name and what you do</li>
 <li>Who your customers are</li>
@@ -51,7 +50,7 @@
 <p class="fine">Please don’t send passwords or payment details by email. See our <a href="privacy.html">privacy note</a>.</p>
 </div>
 <form id="brief" novalidate>
-<p class="fine" style="margin-top:0">This form doesn’t send anything by itself. It opens a ready-to-send email in your own email app.</p>
+<p class="fine form-note">This form doesn’t send anything by itself. It opens a ready-to-send email in your own email app.</p>
 <label for="name">Your name or business name</label>
 <input id="name" name="name" required maxlength="100" autocomplete="organization">
 <label for="goal">What should the site do first?</label>
@@ -64,7 +63,7 @@
 <label for="details">Tell us a little more <span class="hint">A few sentences is plenty.</span></label>
 <textarea id="details" name="details" required rows="6" maxlength="1500"></textarea>
 <button class="button" type="submit">Open my email app</button>
-<p id="status" role="status" class="fine" style="margin:14px 0 0"></p>
+<p id="status" role="status" class="fine"></p>
 </form>
 </div>
 </section>

@@ -116,3 +116,15 @@ input,select,textarea{width:100%;min-height:48px;border:2px solid var(--ink);bor
 .tablewrap{overflow-x:auto}
 .tablewrap:focus-visible{outline:3px solid var(--hot);outline-offset:2px}
 @media(max-width:760px){.tablewrap table{display:table}}
+/* 390px: stack the price table into labelled rows so nothing scrolls sideways */
+@media(max-width:760px){
+  .tablewrap{overflow:visible}
+  .tablewrap table,.tablewrap tbody,.tablewrap tr,.tablewrap td{display:block;width:100%}
+  .tablewrap thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+  .tablewrap tr{border-top:2px solid var(--ink);padding:10px 0}
+  .tablewrap td{border:0;padding:3px 0}
+  .tablewrap td:first-child{font-weight:800;font-size:17px}
+  .tablewrap td:nth-child(2)::before{content:"Typical range: ";font-weight:700}
+  .tablewrap td:nth-child(3)::before{content:"Included: ";font-weight:700}
+  .tablewrap td:nth-child(4)::before{content:"Permit: ";font-weight:700}
+}
