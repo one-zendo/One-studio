@@ -3,6 +3,8 @@
 Standardize quality, not appearance. Create an authored experience for each business, not a reskinned template. Originality must improve recognition, relevance or the customer experience.
 
 ## Identity and composition
+Match the design ambition to the business's actual positioning, scale, pricing, personality and customers. Elevate its presentation without misrepresenting it. Professional quality does not require luxury aesthetics, elaborate branding or visual complexity. Prioritize authenticity, relevance and customer confidence over artistic spectacle.
+
 Express a specific idea rooted in the business, audience, offering and place. Let it influence architecture, copy, imagery, typography and interactions. Respect existing branding. A palette, typeface or illustration style alone is not an identity. Let positioning and the customer's main task determine the visual language, not the studio's previous output. Establish a distinctive compositional idea that is evident in real content, not just a mood board.
 
 Give the first screen a clear visual point of view and an immediate understanding of the offer. Design the relationship between image, text, whitespace, scale and action as one composition. Carry that idea through the rest of the site with purposeful changes of rhythm and density. Avoid interchangeable hero layouts, repeated card grids and decorative motifs unless they genuinely serve the concept or usability. Familiar conventions are welcome where they help customers. The personality of the site can emerge through type, imagery, graphic systems, spatial organization, interaction or content structure; no single device is a studio signature.
