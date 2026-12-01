@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <title>Good Turn Bakery — Bowness, Calgary (concept)</title>
+  <meta name="description" content="Neighbourhood bakery concept on Bowness Road NW. Popular trays are usually gone by noon; we close at 2. Hold a box — this is a demo, nothing is charged.">
+  <meta property="og:title" content="Good Turn Bakery — Bowness, Calgary (concept)">
+  <meta property="og:description" content="Neighbourhood bakery concept on Bowness Road NW. Hold a box — this is a demo, nothing is charged.">
+  <meta property="og:image" content="portfolio-preview.webp">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Good Turn Bakery — Bowness, Calgary (concept)">
+  <meta name="twitter:description" content="Neighbourhood bakery concept on Bowness Road NW. This is a demo, nothing is charged.">
+  <meta name="twitter:image" content="portfolio-preview.webp">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <aside class="demo" aria-label="Concept notice">Concept website for a <strong>fictional</strong> bakery by One Studio. Pre-orders are simulated — nothing is charged or sent. <a href="#about-demo">About this demo</a></aside>
+  <header>
+    <a class="mark" href="#main"><i aria-hidden="true"></i>Good Turn</a>
+    <nav aria-label="Main">
+      <a href="#trays">Today's bake</a>
+      <a href="#weekend">Weekend</a>
+      <a href="#find">Find us</a>
+      <button class="pill js-open" type="button">Pre-order</button>
+    </nav>
+  </header>
+  <main id="main" tabindex="-1">
+    <section class="hero">
+      <div>
+        <p class="where">Neighbourhood bakery on Bowness Road NW · <b>open Wed–Sun from 7:30</b></p>
+        <h1>Warm at seven.<br>Gone by <span>noon.</span></h1>
+        <p class="lede">First trays come out at 7:00. Popular ones are usually gone by noon; we close at 2 pm.</p>
+        <div class="cta">
+          <button class="pill js-open" type="button">Hold my order →</button>
+          <a class="pill ghost" href="#trays">What's baking when</a>
+        </div>
+        <p class="cut" id="cutoff"></p>
+      </div>
+      <div class="wheel" id="wheel" aria-hidden="true">
+        <div class="ring" id="ring"></div>
+        <div class="hand" id="hand"></div>
+        <div class="hub">
+          <small id="hub-kicker">Sample Saturday morning</small>
+          <div class="t" id="hub-time">9:30</div>
+          <p id="hub-copy">Next out: second croissant batch</p>
+        </div>
+        <p class="gap">Doors close at 2.</p>
+      </div>
+    </section>
+
+    <section class="sheet" id="trays">
+      <h2>Today's trays</h2>
+      <p class="sub">What comes out of the oven, in order. Sample prices, batch times and counts for this concept. Photos are illustrative stock, not this bakery's bakes.</p>
+      <div class="days" id="days" role="group" aria-label="Pick a day"></div>
+      <p class="fine" id="day-note"></p>
+      <div class="trays" id="tray-grid"></div>
+    </section>
+
+    <section class="sheet" id="story" style="background:var(--peach);margin-top:0;border-radius:0">
+      <h2>Why we only pre-sell half the tray</h2>
+      <p class="sub">Half of every tray stays at the counter. Pre-order if you want a box with your name on it; walk in if you don't. You shouldn't have to gamble on the line, and the person who just happens by should still find something warm on an enamel plate.</p>
+      <p class="fine" style="margin-bottom:20px">A croissant is built by folding butter into dough. Each fold is a turn.</p>
+      <div class="turns">
+        <article class="turn"><b>First turn</b><p>The butter is locked in.</p></article>
+        <article class="turn"><b>Second turn</b><p>The layers start to stack.</p></article>
+        <article class="turn"><b>Third turn</b><p>It goes into the oven. When the crust is set and the oven still has a little glow, it comes out on the tray.</p></article>
+      </div>
+    </section>
+
+    <section class="sheet" id="weekend">
+      <h2>Weekend</h2>
+      <p class="sub">Cardamom-cinnamon knots come out at 8:15 Saturday and Sunday. Usually gone by half ten. The Friday 4 pm cut-off covers both weekend days, because the dough is made Friday night. Sample prices and sample batch sizes.</p>
+      <ul class="weekend-list">
+        <li><span>Cardamom-cinnamon knots, out 8:15, Sat–Sun</span><strong>$5.25</strong></li>
+        <li><span>Country sourdough, out 11:00, Thu–Sun</span><strong>$9.00</strong></li>
+        <li><span>Seeded rye, out 11:00, Fri–Sun</span><strong>$9.50</strong></li>
+        <li><span>Weekend box: two croissants, two knots, two pain au chocolat</span><strong>$29.00</strong></li>
+      </ul>
+      <p class="fine">Weekend knots for Saturday and Sunday close Friday 4 pm.</p>
+      <p><button class="pill js-open" type="button">Hold a weekend box</button></p>
+    </section>
+
+    <section class="sheet" id="find">
+      <div class="find">
+        <div>
+          <h2>Find us</h2>
+          <p class="sub">Bowness Road NW, Mainstreet Bowness, Calgary. Fictional address — no street number.</p>
+          <ul class="hours">
+            <li><strong>Wednesday–Sunday:</strong> 7:30 am–2 pm, or until the trays are empty</li>
+            <li><strong>Monday–Tuesday:</strong> closed (bake-prep)</li>
+          </ul>
+          <p>The shop closes at 2 pm. “Gone by noon” is about the popular trays, not the door. Late? We hold your box till 2.</p>
+          <p class="fine">There is a sample bike rack out front in this concept. (Fictional — not a real rack.)</p>
+          <p><button type="button" class="pill ghost js-phone">403-555-0163 (sample)</button></p>
+        </div>
+        <div class="map" aria-hidden="true">
+          <svg viewBox="0 0 400 280" role="img">
+            <title>Simple diagram of Mainstreet Bowness. Not a street map and not a real pin.</title>
+            <rect width="400" height="280" rx="20" fill="#FFD9BF"/>
+            <path d="M0 200 C 80 170 160 220 400 150" fill="none" stroke="#6E2A12" stroke-width="18" opacity=".25"/>
+            <text x="24" y="36" font-family="Instrument,sans-serif" font-size="14" font-weight="700" fill="#3B1609">Mainstreet Bowness</text>
+            <text x="24" y="56" font-family="Instrument,sans-serif" font-size="12" fill="#6E2A12">Bowness Road NW · fictional, no street number</text>
+            <rect x="40" y="100" width="320" height="16" rx="8" fill="#3B1609" opacity=".2"/>
+            <circle cx="200" cy="108" r="14" fill="#9E1446"/>
+            <circle cx="200" cy="108" r="6" fill="#FFF3E2"/>
+            <text x="200" y="150" text-anchor="middle" font-family="Unbounded,sans-serif" font-size="16" fill="#3B1609">Good Turn</text>
+            <text x="200" y="172" text-anchor="middle" font-family="Instrument,sans-serif" font-size="12" fill="#6E2A12">A simple picture, not a real map pin</text>
+            <text x="24" y="250" font-family="Instrument,sans-serif" font-size="12" fill="#6E2A12">Bow River, downhill · Bowness Park is nearby</text>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <section class="sheet faq" id="questions" style="margin-top:0;border-radius:0;padding-top:24px">
+      <h2>Questions</h2>
+      <details><summary>Can I just walk in?</summary><p>Yes. We only pre-sell half of every tray, so the counter is for walk-ins. Popular trays are usually gone by noon; we close at 2 pm.</p></details>
+      <details><summary>When do I have to order by?</summary><p>4 pm the day before pickup, America/Edmonton time. Knots and other weekend trays for Saturday and Sunday close Friday 4 pm.</p></details>
+      <details><summary>How do I change or cancel?</summary><p>Until the 4 pm cut-off, in this demo use Start over on the pickup card. Nothing was sent, so there is nothing to cancel in real life.</p></details>
+      <details><summary>Do you take large orders?</summary><p>For more than a demo box of 12 of one item, call 403-555-0163 (sample). In this concept, no one will answer; the number is not in service.</p></details>
+      <details><summary>What about allergens?</summary><p>This is a fictional kitchen. In the concept it is a shared bakery with wheat, butter (dairy), egg, sesame and nuts, including almonds in the twice-baked croissant. Treat this as sample wording only, not a real allergen program.</p></details>
+      <details><summary>Do I pay online?</summary><p>No. Pay at the counter when you pick up. In this demo, nothing is charged and no payment is taken.</p></details>
+    </section>
+  </main>
+
+  <footer id="about-demo">
+    <a class="mark" href="#main"><i aria-hidden="true"></i>Good Turn</a>
+    <p><strong>About this demo.</strong> Concept website for a fictional bakery by One Studio. Pre-orders are simulated — nothing is charged or sent. Not a real business. Prices, batch times and tray counts are sample figures for this concept. The address has no street number. 403-555-0163 is a sample number and is not in service. Photos are illustrative stock, not this bakery's bakes.</p>
+    <p>Hours: Wed–Sun 7:30 am–2 pm, or until the trays are empty. Closed Mon–Tue. Address: Bowness Road NW, Mainstreet Bowness (fictional).</p>
+    <p>Photo credits (Pexels Licence; attribution not required, included for provenance): Polina Tankilevitch — Pexels 4828317, 4828316; Christina Polupanova — Pexels 10281101; “Lara” — Pexels 30546464 (cinnamon-knot stand-in for the cardamom-cinnamon knot); Judy Lai — Pexels 31272699 (country-loaf stand-in).</p>
+    <p>Fonts: Unbounded and Instrument Sans, SIL Open Font Licence, self-hosted. © One Studio concept. <a href="../../work.html">Back to One Studio’s work</a></p>
+  </footer>
+
+  <div class="mbar" id="mbar"><button class="pill js-open" type="button">Hold my order</button></div>
+
+  <dialog class="dialog" id="sheet" aria-labelledby="sheet-title">
+    <div class="inner">
+      <h2 id="sheet-title">Hold my order</h2>
+      <p class="note">This is a concept site: no order is placed and nothing is charged. Demo — nothing you type leaves this page.</p>
+      <p class="steps" id="sheet-steps"></p>
+      <p class="boxbar" id="boxbar">Your box · 0 items · $0.00</p>
+      <div id="sheet-body"></div>
+      <div class="actions" id="sheet-actions"></div>
+    </div>
+  </dialog>
+
+  <dialog class="dialog" id="phone" aria-labelledby="phone-title">
+    <div class="inner">
+      <h2 id="phone-title">This is a demo</h2>
+      <p>403-555-0163 is a sample number and is not in service. This is a concept site for a fictional bakery.</p>
+      <p class="actions"><button class="pill" type="button" id="phone-ok">OK</button></p>
+    </div>
+  </dialog>
+</body>
+</html>

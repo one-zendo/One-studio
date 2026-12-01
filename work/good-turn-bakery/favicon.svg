@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="Good Turn Bakery">
+  <circle cx="16" cy="16" r="13" fill="#FFF3E2" stroke="#3B1609" stroke-width="2.4"/>
+  <path d="M16 16 L16 3 A13 13 0 0 1 28.2 20.5 Z" fill="#9E1446"/>
+  <circle cx="16" cy="16" r="6" fill="#FFF3E2" stroke="#3B1609" stroke-width="1.6"/>
+</svg>

@@ -1,30 +1,40 @@
 <!doctype html>
 <html lang="en-CA">
 <head>
+<!--
+  BUSINESS DETAILS (fictional salon — change these when reusing the layout)
+  Name:     Spruce Dog Grooming, Bridgeland, Calgary
+  Phone:    403-555-0142  (tel:+14035550142, reserved 555 number)
+  Address:  1st Avenue NE, Bridgeland (labelled fictional)
+  Hours:    Tuesday–Saturday, 8 am – 5 pm; closed Sunday–Monday
+            Walk-in nails: Tuesday and Saturday, 8–10 am
+            Quiet 8 am grooms: Wednesday–Friday
+  Prices:   also listed in app.js (PRICES, ADDONS, DOODLE_FEE, MINUTES)
+-->
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
 <title>Spruce Dog Grooming · Bridgeland, Calgary (One Studio concept)</title>
 <meta name="description" content="Spruce is a small, appointment-only dog grooming shop in Bridgeland, Calgary. Full grooms from $75, baths, nail trims and puppy first grooms, one dog at a time. Fictional business: a One Studio portfolio concept.">
-<meta name="theme-color" content="#ffd737">
+<meta name="theme-color" content="#f8b502">
 <meta property="og:title" content="Spruce Dog Grooming · Bridgeland, Calgary">
 <meta property="og:description" content="Small neighbourhood dog grooming, one dog at a time. A One Studio portfolio concept.">
 <meta property="og:image" content="img/og.jpg">
 <meta property="og:type" content="website">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preload" href="fonts/bricolage.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="img/schnauzer-1100.webp" as="image" type="image/webp" imagesrcset="img/schnauzer-640.webp 640w, img/schnauzer-1100.webp 1100w" imagesizes="(max-width: 760px) 100vw, 46vw" fetchpriority="high">
+<link rel="preload" href="img/hero-1100.webp" as="image" type="image/webp" imagesrcset="img/hero-640.webp 640w, img/hero-1100.webp 1100w" imagesizes="(max-width: 760px) 100vw, 46vw" fetchpriority="high">
 <link rel="stylesheet" href="style.css">
 <script defer src="app.js"></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 
-<p class="demo-bar">Concept website for a <strong>fictional</strong> salon, made by One Studio. Bookings are simulated, and nothing you type leaves this page. <a href="#about-demo">About this demo</a></p>
+<aside class="demo-bar" aria-label="Concept preview notice">Concept website for a <strong>fictional</strong> salon, made by One Studio. Bookings are simulated, and nothing you type leaves this page. <a href="#about-demo">About this demo</a></aside>
 
 <header class="site-header">
   <div class="header-inner">
-    <a class="wordmark" href="#main" aria-label="Spruce Dog Grooming, home">
+    <a class="wordmark" href="#main" aria-label="Spruce Dog Grooming · Bridgeland, home">
       <span class="wordmark-name">Spruce</span>
       <span class="wordmark-sub">Dog Grooming · Bridgeland</span>
     </a>
@@ -37,6 +47,7 @@
     </nav>
     <div class="header-actions">
       <a class="phone-link" href="tel:+14035550142"><span class="visually-hidden">Call </span>403-555-0142</a>
+      <a class="find-link" href="#find-us">Find us</a>
       <a class="btn btn-primary" href="#book">Book a groom</a>
     </div>
   </div>
@@ -66,7 +77,7 @@
         </ul>
       </div>
       <div class="hero-photo">
-        <img src="img/schnauzer-1100.webp" srcset="img/schnauzer-640.webp 640w, img/schnauzer-1100.webp 1100w" sizes="(max-width: 760px) 100vw, 46vw" width="1100" height="1375" alt="A grey and white miniature schnauzer with a fresh trim and fluffy ears, licking its nose in front of a yellow wall." fetchpriority="high">
+        <img src="img/hero-1100.webp" srcset="img/hero-640.webp 640w, img/hero-1100.webp 1100w" sizes="(max-width: 760px) 100vw, 46vw" width="1100" height="1375" alt="A small black dog with a grey muzzle and bright eyes, photographed against a yellow wall." fetchpriority="high">
       </div>
     </div>
   </section>
@@ -77,39 +88,51 @@
       <h2 id="wall-title">Fresh off the table.</h2>
       <p>Every dog gets a photo against the painted wall before going home. Pick the look and we'll work out the rest at drop-off.</p>
     </div>
-    <ul class="wall-list" role="list">
+    <div class="wall-scroller" role="region" aria-label="Finished looks. On smaller screens, scroll sideways to see each one." tabindex="0">
+    <ul class="wall-list">
       <li class="wall-item" style="--tile:#8dc276">
-        <img src="img/teddy-760.webp" srcset="img/teddy-480.webp 480w, img/teddy-760.webp 760w" sizes="(max-width: 760px) 70vw, 19vw" width="760" height="950" loading="lazy" alt="A small fluffy tan dog with a rounded teddy-bear face standing on a green backdrop.">
+        <img src="img/teddy-760.webp" srcset="img/teddy-480.webp 480w, img/teddy-760.webp 760w" sizes="(max-width: 760px) 100vw, 19vw" width="760" height="950" loading="lazy" alt="A small fluffy tan dog with a rounded teddy-bear face standing on a green backdrop.">
+        <div class="wall-cap">
         <h3>Teddy trim</h3>
         <p>Round face, even coat all over. Easy to brush between visits.</p>
         <p class="wall-price">Full groom · from $75</p>
+        </div>
       </li>
-      <li class="wall-item" style="--tile:#e8b232">
-        <img src="img/afghan-760.webp" srcset="img/afghan-480.webp 480w, img/afghan-760.webp 760w" sizes="(max-width: 760px) 70vw, 19vw" width="760" height="950" loading="lazy" alt="An Afghan hound with long, brushed-out silver coat sitting on a mustard-yellow backdrop.">
+      <li class="wall-item" style="--tile:#55aade">
+        <img src="img/longcoat-760.webp" srcset="img/longcoat-480.webp 480w, img/longcoat-760.webp 760w" sizes="(max-width: 760px) 100vw, 19vw" width="760" height="950" loading="lazy" alt="A reddish-brown long-coated dog sitting on a bright blue studio backdrop, tongue out.">
+        <div class="wall-cap">
         <h3>Long-coat brush-out</h3>
         <p>Bath, conditioner and a full line-brush. Length stays, tangles go.</p>
         <p class="wall-price">Bath &amp; tidy · from $85</p>
+        </div>
       </li>
-      <li class="wall-item" style="--tile:#b01c2e">
-        <img src="img/shihtzu-red-760.webp" srcset="img/shihtzu-red-480.webp 480w, img/shihtzu-red-760.webp 760w" sizes="(max-width: 760px) 70vw, 19vw" width="760" height="950" loading="lazy" alt="A small shaggy shih tzu mix in a red sweater sitting on a red backdrop.">
-        <h3>Face, feet &amp; tidy</h3>
-        <p>Clear eyes, neat paws and a trimmed sanitary area between full grooms.</p>
-        <p class="wall-price">Bath &amp; tidy · from $60</p>
+      <li class="wall-item wall-item-blend-start" style="--tile:#d08a18">
+        <img src="img/doodle-760.webp" srcset="img/doodle-480.webp 480w, img/doodle-760.webp 760w" sizes="(max-width: 760px) 100vw, 19vw" width="760" height="950" loading="lazy" alt="A curly-coated doodle with a rounded face and dark coat, photographed against a marigold wall.">
+        <div class="wall-cap">
+        <h3>Doodle clip</h3>
+        <p>A curly teddy all over, kept up so the coat doesn't felt between visits.</p>
+        <p class="wall-price">Full groom + doodle coat · from $90</p>
+        </div>
       </li>
       <li class="wall-item" style="--tile:#d8848f">
-        <img src="img/samoyed-760.webp" srcset="img/samoyed-480.webp 480w, img/samoyed-760.webp 760w" sizes="(max-width: 760px) 70vw, 19vw" width="760" height="950" loading="lazy" alt="A white Samoyed with a thick, freshly blown-out coat sitting on a pink backdrop.">
+        <img src="img/samoyed-760.webp" srcset="img/samoyed-480.webp 480w, img/samoyed-760.webp 760w" sizes="(max-width: 760px) 100vw, 19vw" width="760" height="950" loading="lazy" alt="A white Samoyed with a thick, freshly blown-out coat sitting on a pink backdrop.">
+        <div class="wall-cap">
         <h3>Deshed bath</h3>
         <p>For huskies, Samoyeds and shepherds. We blow out the undercoat; we never shave double coats.</p>
         <p class="wall-price">Bath &amp; tidy + deshed · from $105</p>
+        </div>
       </li>
-      <li class="wall-item" style="--tile:#e6e4ee">
-        <img src="img/shihtzu-bow-760.webp" srcset="img/shihtzu-bow-480.webp 480w, img/shihtzu-bow-760.webp 760w" sizes="(max-width: 760px) 70vw, 19vw" width="760" height="950" loading="lazy" alt="A black and white shih tzu with a red bow in its topknot and a red bandana, tongue out, on a pale backdrop.">
-        <h3>Topknot &amp; bow</h3>
+      <li class="wall-item" style="--tile:#f2e6d6">
+        <img src="img/topknot-760.webp" srcset="img/topknot-480.webp 480w, img/topknot-760.webp 760w" sizes="(max-width: 760px) 100vw, 19vw" width="760" height="950" loading="lazy" alt="A Yorkshire terrier in profile with a tidy topknot and a long, brushed silky coat, against a beige studio backdrop.">
+        <div class="wall-cap">
+        <h3>Topknot</h3>
         <p>Longer face hair tied up, with a bow or bandana if you'd like one.</p>
         <p class="wall-price">Full groom · from $75</p>
+        </div>
       </li>
     </ul>
-    <p class="photo-note">The photos are illustrative stock images (Unsplash Licence), not dogs groomed by this fictional salon.</p>
+    </div>
+    <p class="photo-note">The photos are illustrative stock images (Unsplash Licence and Pexels License), not dogs groomed by this fictional salon.</p>
   </section>
 
   <!-- PRICES -->
@@ -175,8 +198,8 @@
   <section class="visit" id="visit" aria-labelledby="visit-title">
     <div class="visit-inner">
       <div class="visit-photos">
-        <img class="visit-photo-a" src="img/bath-1200.webp" srcset="img/bath-700.webp 700w, img/bath-1200.webp 1200w" sizes="(max-width: 760px) 92vw, 44vw" width="1200" height="800" loading="lazy" alt="A groomer's hands working shampoo into the coat of a happy golden retriever standing in a bath.">
-        <img class="visit-photo-b" src="img/towel-1200.webp" srcset="img/towel-700.webp 700w, img/towel-1200.webp 1200w" sizes="(max-width: 760px) 60vw, 26vw" width="1200" height="800" loading="lazy" alt="A Pomeranian with a pink towel wrapped around its head while someone combs its chest.">
+        <img class="visit-photo-a" src="img/visit-nails-1200.webp" srcset="img/visit-nails-700.webp 525w, img/visit-nails-1200.webp 900w" sizes="(max-width: 760px) 92vw, 44vw" width="900" height="1200" loading="lazy" alt="A spaniel standing on a grooming table while a groomer trims its nails, in a bright salon.">
+        <img class="visit-photo-b" src="img/visit-table-1200.webp" srcset="img/visit-table-700.webp 700w, img/visit-table-1200.webp 1200w" sizes="(max-width: 760px) 92vw, 44vw" width="1200" height="800" loading="lazy" alt="A groomer scissoring a Yorkshire terrier on a grooming table, with a grooming loop and a blue stand dryer in a bright salon.">
       </div>
       <div class="visit-copy">
         <h2 id="visit-title">What happens after you hand over the leash.</h2>
@@ -200,7 +223,7 @@
         </ol>
         <aside class="gentle">
           <h3>Nervous, senior or first time?</h3>
-          <p>Ask for the 8 am slot. The shop is at its quietest, we take breaks when your dog needs them, and if a groom is too stressful we stop and call you. You won't pay for work we didn't do.</p>
+          <p>Ask for the 8 am slot Wednesday to Friday. The shop is at its quietest, we take breaks when your dog needs them, and if a groom is too stressful we stop and call you. You won't pay for work we didn't do.</p>
         </aside>
       </div>
     </div>
@@ -360,8 +383,8 @@
 
   <!-- FIND US -->
   <section class="find" id="find-us" aria-labelledby="find-title">
-    <div class="find-photo">
-      <img src="img/park-1600.webp" srcset="img/park-800.webp 800w, img/park-1600.webp 1600w" sizes="100vw" width="1600" height="1067" loading="lazy" alt="A freshly groomed white curly-coated dog running across grass towards the camera, ears flying.">
+    <div class="find-photo" style="--tile:#d8848f">
+      <img src="img/samoyed-760.webp" srcset="img/samoyed-480.webp 480w, img/samoyed-760.webp 760w" sizes="(max-width: 760px) 70vw, 50vw" width="760" height="950" loading="lazy" alt="A white Samoyed with a thick, freshly blown-out coat sitting in a pink colour field.">
       <p class="find-caption">Back to the river path by lunch.</p>
     </div>
     <div class="find-inner">
@@ -386,7 +409,7 @@
             <tr><th scope="row">Sunday – Monday</th><td>Closed</td></tr>
             <tr><th scope="row">Tuesday</th><td>8 am – 5 pm<small>Walk-in nails 8–10 am</small></td></tr>
             <tr><th scope="row">Wednesday – Friday</th><td>8 am – 5 pm</td></tr>
-            <tr><th scope="row">Saturday</th><td>8 am – 4 pm<small>Walk-in nails 8–10 am</small></td></tr>
+            <tr><th scope="row">Saturday</th><td>8 am – 5 pm<small>Walk-in nails 8–10 am</small></td></tr>
           </tbody>
         </table>
       </div>
@@ -419,14 +442,15 @@
     <p class="footer-mark">Spruce</p>
     <div>
       <p><strong>About this demo.</strong> Spruce Dog Grooming is a fictional business created by One Studio as a portfolio concept. The address, phone number (a reserved 555 number), prices, hours and availability are illustrative. The booking flow is simulated: no data is sent, stored or tracked.</p>
-      <p>Photography: stock images from Unsplash, used under the Unsplash Licence. Type: Bricolage Grotesque and Figtree (SIL Open Font Licence), self-hosted.</p>
-      <p><a href="../../index.html">← Back to One Studio</a></p>
+      <p>Photography: stock images from Unsplash and Pexels, used under the Unsplash Licence and the Pexels License. Photographers: Anya Juárez Tenorio; Andy Chasteen; RDNE Stock project; Viridiana Rivera; Peri Stojnic; Erwin Bosman; Erda Estremera; Goochie Poochie Grooming. Type: Bricolage Grotesque and Figtree (SIL Open Font Licence), self-hosted.</p>
+      <p><a href="../../work.html">← Back to One Studio’s work</a></p>
     </div>
   </div>
 </footer>
 
 <div class="mobile-bar">
   <a class="btn btn-ghost" href="tel:+14035550142">Call</a>
+  <a class="btn btn-ghost" href="#find-us">Find us</a>
   <a class="btn btn-primary" href="#book">Book a groom</a>
 </div>
 </body>

@@ -13,7 +13,10 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
-      - run: mkdir -p portfolio-preview && cp index.html style.css app.js portfolio-preview/
+      - name: Package the static site (no Markdown notes, no review files)
+        run: |
+          mkdir -p portfolio-preview
+          rsync -a --exclude '.git*' --exclude '.github' --exclude '*.md' --exclude 'review/' --exclude 'studies/' --exclude 'portfolio-preview/' ./ portfolio-preview/
       - uses: actions/upload-pages-artifact@v3
         with:
           path: portfolio-preview/

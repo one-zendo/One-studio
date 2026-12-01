@@ -1,6 +1,11 @@
 'use strict';
-/* Spruce Dog Grooming: simulated booking. Nothing is sent, stored or tracked. */
-
+/* Spruce Dog Grooming: simulated booking. Nothing is sent, stored or tracked.
+ *
+ * BUSINESS DETAILS — change these when reusing the layout (also listed in index.html):
+ *   Hours: Tuesday–Saturday, 8:00 am – 5:00 pm (see START_TIMES, openDays, closingMinutes).
+ *   Closed Sunday–Monday. Walk-in nails are copy-only (Tue & Sat 8–10 am).
+ *   Prices in CAD, illustrative; GST added at the till in the copy, not calculated here.
+ */
 const PRICES = {
   full: { small: 75, medium: 90, large: 110, giant: 135 },
   bath: { small: 60, medium: 70, large: 85, giant: 105 },
@@ -56,11 +61,11 @@ function openDays(count = 12) {
   while (days.length < count) {
     d.setDate(d.getDate() + 1);
     const wd = d.getDay();
-    if (wd >= 2 && wd <= 6) days.push(new Date(d));
+    if (wd >= 2 && wd <= 6) days.push(new Date(d)); // Tuesday=2 through Saturday=6
   }
   return days;
 }
-function closingMinutes(date) { return date.getDay() === 6 ? 16 * 60 : 17 * 60; }
+function closingMinutes(date) { return 17 * 60; } // 5:00 pm every open day, including Saturday
 function visitMinutes(s) {
   if (!s.service) return 0;
   let m = typeof MINUTES[s.service] === 'number' ? MINUTES[s.service] : MINUTES[s.service][s.size || 'small'];
