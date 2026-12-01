@@ -111,3 +111,36 @@ Earlier cross-project checks compared colour, type and the first screen, not pag
 **One fix from review:** focused openings were hidden under the sticky header, so the page now sets scroll padding.
 
 **Not checked:** Safari, screen readers, real devices. No independent review.
+
+## Rework (v3), 2026-12-01: "a mirror and a book"
+**Why:** the founder said v2 was "too simple", and that every concept still opened with big text on the left. They asked for something more original.
+
+**Idea:** build the page from two objects every salon has.
+- **The mirror.** An arched, brass-framed salon mirror holds a real photo of long hair (Unsplash `photo-1522337360788-8b13dee7a37e`). The browser recolours the hair live on a canvas as you pick:
+  - one of ten shades from a hanging swatch ring;
+  - one of four techniques: balayage (painted through the lengths), all over (with a soft root for light shades), highlights (lifts strands that are already light) or gloss (a sheer tint).
+  - A draggable line compares before and after.
+- **The ticket** beside the mirror turns the look into a service, time, price by length, and who does it. Pastels and very light all-over blonde route to a free consultation.
+- **The book.** The salon's day, one column per stylist who does that service, with other clients, lunch and gaps. Your appointment is a block painted from your current colour to your new one, dropped into any gap that fits. First colours can't be booked within 48 hours and get a patch-test date.
+- **The salon.** A drawn floor plan (three chairs, wash basins, beauty room, desk, window on 33rd Ave), the team, hours, and drawers for prices and small print.
+- **Type** stays small and signage-like. There is no large left-aligned headline anywhere.
+
+**How the hair mask was made:** in Python, by classifying pixels on hue, saturation and lightness, then excluding the wall, sweater and hands, with manual exclusions for one hand and stray specks. It is softened and saved as `img/mirror-mask.png` (42 KB).
+
+**Known limit:** very light all-over blonde shows the mask's edges at full size, so it is offered as a consultation and drawn with a soft root.
+
+**Studies:** I prototyped recolouring offline (Python, three iterations) before committing to the concept, because the concept fails if the try-on is unconvincing. The alternative "appointment book as the homepage" was folded in as the second half.
+
+**Verified (Chromium):**
+- On a 1440×900 screen, the mirror, ticket and whole swatch ring fit the first screen.
+- Picking soft black measurably darkens the hair (sampled pixel 235,173,99 → 78,66,61).
+- Look-to-service mapping works, lilac goes to a free consultation, and length changes the price.
+- The compare slider works with the mouse and arrow keys.
+- The look carries into the book, and only the right stylists get columns.
+- Tomorrow is blocked for a first colour, and regulars can book it.
+- Tapping or pressing Enter on a gap places the block. No free slot overlaps a booked block.
+- Errors, confirmation, the `.ics` file, a beauty service (Dani only) and the price drawer all work.
+- No overflow from 320 to 1440 px. No external requests or console errors.
+- **Performance** (throttled): LCP 0.87–0.96 s, CLS 0.000 after preloading fonts and reserving the mobile ring's height, and recolour interaction about 80–110 ms at 4× CPU slowdown.
+
+**Not checked:** Safari, screen readers, real devices. No independent review.
