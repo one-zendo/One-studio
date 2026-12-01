@@ -1,5 +1,9 @@
 # One Studio
 
-Single flagship static portfolio. Open `index.html` locally to preview. GitHub Actions packages the three website files and deploys the preview. Commercial release remains subject to founder approval and suitable hosting.
+Static portfolio site for One Studio ("Your ideas. Beautifully online.").
 
-Concept projects live in `projects/<name>/`, each with its own `BRIEF.md` handoff. Showcases: `projects/spruce-dog-grooming/` and `projects/first-batch-bakery/` (fictional businesses; preview only).
+Pages: `index.html` (home), `work.html` (portfolio), `work/spruce.html`, `work/first-batch.html`, `work/lugboard.html` (case studies), `services.html`, `about.html`, `contact.html`, `privacy.html`.
+
+Demos (fictional concept businesses, labelled on every page): `work/spruce/`, `work/first-batch-bakery/`, `work/lugboard-electric/`.
+
+Preview locally: run `python3 -m http.server 8000` in this folder and open http://localhost:8000/. No build step. Fonts are self-hosted (SIL OFL, licences in `fonts/`).

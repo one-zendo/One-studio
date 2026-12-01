@@ -1,7 +1,16 @@
 'use strict';
-const form=document.querySelector('#brief'),output=document.querySelector('#output'),status=document.querySelector('#status'),result=document.querySelector('#result');
-form.addEventListener('input',e=>{if(e.target.setCustomValidity)e.target.setCustomValidity('');result.hidden=true;status.textContent='';});
-form.addEventListener('submit',e=>{e.preventDefault();for(const field of [form.elements.name,form.elements.details]){if(!field.value.trim()){field.setCustomValidity('Please enter meaningful text.');field.reportValidity();return;}}const data=new FormData(form);output.value=`Project inquiry\nName/business: ${data.get('name').trim()}\nPackage: CA$149 website (up to three standard pages, two revision rounds)\nPrimary goal: ${data.get('goal')}\nProject details: ${data.get('details').trim()}`;result.hidden=false;status.textContent='Brief prepared locally. Nothing has been sent.';output.focus();});
-document.querySelector('#copy').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(output.value);status.textContent='Brief copied.';}catch{output.select();status.textContent='Select and copy the brief manually.';}});
-
-document.querySelector('#download').addEventListener('click',()=>{if(result.hidden||!output.value)return;const url=URL.createObjectURL(new Blob([output.value],{type:'text/plain;charset=utf-8'}));const link=document.createElement('a');link.href=url;link.download='one-studio-project-brief.txt';document.body.append(link);link.click();link.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);status.textContent='Download requested. Nothing has been sent.';});
+const form=document.querySelector('#brief'),status=document.querySelector('#status');
+if(form){
+form.addEventListener('input',e=>{if(e.target.setCustomValidity)e.target.setCustomValidity('');if(status)status.textContent='';});
+form.addEventListener('submit',e=>{
+e.preventDefault();
+const name=form.elements.name,details=form.elements.details;
+for(const field of [name,details]){
+if(!field.value.trim()){field.setCustomValidity('Please enter meaningful text.');field.reportValidity();return;}
+}
+const body=['Name/business: '+name.value.trim(),'Primary goal: '+form.elements.goal.value,'','Project details: '+details.value.trim()].join('\n');
+const url='mailto:onestudio.page@gmail.com?subject='+encodeURIComponent('Website inquiry')+'&body='+encodeURIComponent(body);
+if(status)status.textContent='Your email app should open with a message to One Studio. If it does not, email onestudio.page@gmail.com.';
+window.location.href=url;
+});
+}
