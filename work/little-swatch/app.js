@@ -1,5 +1,5 @@
 'use strict';
-/* Little Swatch: shade finder and simulated appointment request. Nothing is sent, stored or tracked. */
+/* Little Swatch v2: the page is the consultation. Simulated booking; nothing is sent, stored or tracked. */
 
 const NOW = [
   { id: 'blonde', name: 'Blonde', c: 'plat' },
@@ -104,228 +104,266 @@ function suggest(now, goal) {
   }
 }
 
-const finder = $('#finder');
-function buildFinder() {
-  $('[data-now]').replaceChildren(...NOW.map((n, i) => {
-    const l = document.createElement('label'); l.className = 'sw';
-    l.innerHTML = `<input type="radio" name="now" value="${n.id}"${i === 2 ? ' checked' : ''}><span class="chip" style="background:${SWATCH[n.c]}"></span><span class="name"></span>`;
-    l.querySelector('.name').textContent = n.name;
-    return l;
-  }));
-  $('[data-goals]').replaceChildren(...GOALS.map((g, i) => {
-    const l = document.createElement('label'); l.className = 'goal';
-    l.innerHTML = `<input type="radio" name="goal" value="${g.id}"${i === 1 ? ' checked' : ''}><span><i class="split"></i><span></span></span>`;
-    l.querySelector('span span').textContent = g.name;
-    return l;
-  }));
-  $('[data-lengths]').replaceChildren(...LENGTHS.map((L, i) => {
-    const l = document.createElement('label'); l.className = 'len';
-    l.innerHTML = `<input type="radio" name="flen" value="${L.id}"${i === 1 ? ' checked' : ''}><span>${L.name}</span>`;
-    return l;
-  }));
-  finder.addEventListener('change', renderResult);
-  renderResult();
-}
+/* ================= v2: the page is the consultation ================= */
+const PHOTO = {
+  hair: ['blowdry-1100', 'A stylist blow-drying a client’s hair with a paddle brush in a bright salon.'],
+  colour: ['waves-700', 'Long, soft honey-brown waves seen from behind against a pink wall.'],
+  curly: ['curls-700', 'A young woman with full, defined natural curls.'],
+  face: ['facial-700', 'A client relaxing in a headband while a clay mask is brushed on during a facial.'],
+  nails: ['nails-700', 'Gel nails in lilac, white and silver glitter resting on a white knit sweater.']
+};
+const photoFor = s => (['gel', 'pedi'].includes(s) ? PHOTO.nails : ['brows', 'lash', 'facial'].includes(s) ? PHOTO.face : s === 'curly' ? PHOTO.curly : SERVICES[s].colour ? PHOTO.colour : PHOTO.hair);
+const SHORTCUTS = ['cut', 'curly', 'blowout', 'shortcut', 'brows', 'lash', 'gel', 'pedi', 'facial'];
+const SC_LABEL = { cut: 'Cut & blow-dry', curly: 'Curly cut', blowout: 'Blowout', shortcut: 'Short or clipper cut', brows: 'Brows', lash: 'Lash lift', gel: 'Gel nails', pedi: 'Pedicure', facial: 'Facial' };
+const LEN_H = { short: 34, shoulder: 56, long: 80, xl: 100 };
 
-let lastSuggestion = null;
-function renderResult() {
-  const fd = new FormData(finder);
-  const now = fd.get('now'), goal = fd.get('goal'), len = fd.get('flen');
-  const nowSw = SWATCH[NOW.find(n => n.id === now).c];
-  // goal chips show "from → to"
-  $$('.goal').forEach(g => {
-    const G = GOALS.find(x => x.id === g.querySelector('input').value);
-    const i = g.querySelector('i');
-    i.style.setProperty('--from', nowSw);
-    i.style.setProperty('--to', G.to ? SWATCH[G.to] : nowSw);
+function textOn(hex) {
+  const n = parseInt(hex.slice(1), 16), r = n >> 16 & 255, g = n >> 8 & 255, b = n & 255;
+  const L = [r, g, b].map(v => { v /= 255; return v <= .03928 ? v / 12.92 : ((v + .055) / 1.055) ** 2.4; });
+  const lum = .2126 * L[0] + .7152 * L[1] + .0722 * L[2];
+  return lum > .28 ? '#1c1a1a' : '#ffffff';
+}
+const reduce = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
+function reveal(section, focusEl) {
+  section.hidden = false;
+  requestAnimationFrame(() => {
+    section.scrollIntoView({ behavior: reduce() ? 'auto' : 'smooth', block: 'start' });
+    if (focusEl) setTimeout(() => focusEl.focus({ preventScroll: true }), reduce() ? 0 : 450);
   });
-  const { s, note } = suggest(now, goal);
-  const svc = SERVICES[s];
-  const q = quote(s, len);
-  lastSuggestion = { s, len };
-  $('[data-r-name]').textContent = svc.name;
-  $('[data-r-desc]').textContent = svc.desc;
-  $('[data-r-time]').textContent = timeText(q);
-  $('[data-r-price]').textContent = priceText(q);
-  const notes = [];
-  if (note) notes.push(note);
-  if (svc.colour && s !== 'consult') notes.push('New colour clients: a free five-minute patch test at least 48 hours before.');
-  if (s !== 'consult' && svc.price) notes.push('Price includes a wash and blow-dry; add a cut for $45.');
-  $('[data-r-note]').textContent = notes.join(' ');
-  const to = GOALS.find(x => x.id === goal).to;
-  $('[data-result-chips]').innerHTML = `<i style="background:${nowSw}"></i><i style="background:${to ? SWATCH[to] : nowSw}"></i>`;
 }
 
-$('[data-use-result]').addEventListener('click', () => {
-  if (!lastSuggestion) return;
-  svcSel.value = lastSuggestion.s;
-  lenSel.value = lastSuggestion.len;
-  onServiceChange();
-  $('#book').scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
-  setTimeout(() => svcSel.focus({ preventScroll: true }), 400);
+const consult = $('#consult');
+const qGoal = $('#q-goal'), qLen = $('#q-len'), answer = $('#answer');
+const state = { now: null, goal: null, len: null, service: null, direct: false, shown: 0 };
+
+function strand(name, value, label, colour, extra = '') {
+  const l = document.createElement('label');
+  l.className = 'strand';
+  l.style.setProperty('--c', colour);
+  l.style.setProperty('--t', textOn(colour));
+  l.innerHTML = `<input type="radio" name="${name}" value="${value}"><span class="fill"></span><span class="tick" aria-hidden="true">✓</span><span class="name"></span>${extra}`;
+  l.querySelector('.name').textContent = label;
+  return l;
+}
+
+function setColours() {
+  const from = state.now ? SWATCH[NOW.find(n => n.id === state.now).c] : (state.service && !SERVICES[state.service].hair ? SWATCH.rose : SWATCH.esp);
+  const goal = state.goal && GOALS.find(g => g.id === state.goal);
+  const to = goal && goal.to ? SWATCH[goal.to] : (state.direct ? (SERVICES[state.service]?.hair ? SWATCH.honey : SWATCH.plat) : from);
+  document.documentElement.style.setProperty('--from', from);
+  document.documentElement.style.setProperty('--to', to);
+  return { from, to };
+}
+
+function buildQuestions() {
+  $('[data-now]').replaceChildren(...NOW.map(n => strand('now', n.id, n.name, SWATCH[n.c])));
+  $('[data-goals]').replaceChildren(...GOALS.map(g => {
+    const c = g.to ? SWATCH[g.to] : SWATCH.esp;
+    const el = strand('goal', g.id, g.name, c);
+    el.dataset.keep = g.to ? '' : '1';
+    return el;
+  }));
+  $('[data-lengths]').replaceChildren(...LENGTHS.map(L => { const el = strand('len', L.id, L.name, '#000'); el.style.setProperty('--h', LEN_H[L.id] + '%'); return el; }));
+  $('[data-shortcuts]').replaceChildren(...SHORTCUTS.map(s => {
+    const b = document.createElement('button'); b.type = 'button'; b.textContent = SC_LABEL[s];
+    b.addEventListener('click', () => chooseDirect(s));
+    return b;
+  }));
+}
+
+function paintGoalStrands() {
+  // "keep my colour" goals are drawn in your current colour
+  const from = getComputedStyle(document.documentElement).getPropertyValue('--from').trim();
+  $$('[data-goals] .strand').forEach(el => { el.style.setProperty('--tf', textOn(from)); if (el.dataset.keep) { el.style.setProperty('--c', from); el.style.setProperty('--t', textOn(from)); } });
+}
+
+consult.addEventListener('change', e => {
+  const { name, value } = e.target;
+  if (name === 'now') {
+    state.now = value; state.direct = false;
+    setColours(); paintGoalStrands(); renderTracker();
+    if (qGoal.hidden) reveal(qGoal, $('#q-goal-title')); else if (!answer.hidden) renderAnswer();
+  }
+  if (name === 'goal') {
+    state.goal = value; setColours(); renderTracker();
+    if (qLen.hidden) { $('#q-len .q-step').textContent = '3 of 3'; reveal(qLen, $('#q-len-title')); } else if (!answer.hidden) renderAnswer();
+  }
+  if (name === 'len') {
+    state.len = value; renderTracker();
+    const firstTime = answer.hidden;
+    renderAnswer();
+    if (firstTime) reveal(answer, $('#a-title'));
+  }
 });
 
-/* ---------- booking ---------- */
-const booking = $('#booking');
-const confirmBox = $('[data-confirm]');
-const svcSel = $('[data-b-service]'), lenSel = $('[data-b-length]');
-const state = { who: 'any', day: null, time: null };
-
-function buildServiceSelect() {
-  const groups = [['Hair', s => SERVICES[s].hair && !SERVICES[s].colour], ['Colour', s => SERVICES[s].colour], ['Beauty', s => !SERVICES[s].hair]];
-  svcSel.replaceChildren(...groups.map(([label, f]) => {
-    const og = document.createElement('optgroup'); og.label = label;
-    Object.keys(SERVICES).filter(f).forEach(id => { const o = document.createElement('option'); o.value = id; o.textContent = SERVICES[id].name; og.append(o); });
-    return og;
-  }));
-  svcSel.value = 'cut';
-}
-
-function svcMinutes() { return quote(svcSel.value, lenSel.value).maxMin; }
-function isFirstColour() { return SERVICES[svcSel.value].colour && svcSel.value !== 'consult' && $('input[name="firstcolour"]:checked').value === 'yes'; }
-
-function renderWho() {
-  const s = svcSel.value;
-  const people = STAFF.filter(p => p.id === 'any' || p.does(s));
-  if (!people.some(p => p.id === state.who)) state.who = 'any';
-  $('[data-b-who]').replaceChildren(...people.map(p => {
-    const l = document.createElement('label'); l.className = 'pill';
-    l.innerHTML = `<input type="radio" name="who" value="${p.id}"><span>${p.name}</span>`;
-    const i = l.firstElementChild; i.checked = p.id === state.who;
-    i.addEventListener('change', () => { state.who = p.id; renderTimes(); });
-    return l;
-  }));
-}
-
-function openDays() {
-  const out = []; const d = new Date(); d.setHours(0, 0, 0, 0);
-  while (out.length < 12) { d.setDate(d.getDate() + 1); if (HOURS[d.getDay()]) out.push(new Date(d)); }
-  return out;
-}
-function minDayOffset() { return isFirstColour() ? 2 : 1; }
-function slotsFor(day) {
-  const [open, close] = HOURS[day.getDay()];
-  const need = svcMinutes();
-  const out = [];
-  for (let t = open; t + need <= close; t += 30) {
-    const key = iso(day) + t + svcSel.value.slice(0, 2);
-    const free = state.who === 'any' ? hash(key) % 10 >= 4 : hash(key + state.who) % 10 >= 6;
-    out.push({ t, free });
+function chooseDirect(s) {
+  state.direct = true; state.service = s; state.now = null; state.goal = null;
+  $$('input[name="now"], input[name="goal"]').forEach(i => { i.checked = false; });
+  qGoal.hidden = true;
+  setColours(); renderTracker();
+  if (SERVICES[s].hair && !SERVICES[s].fixed) {
+    $('#q-len .q-step').textContent = 'One question';
+    if (state.len) { renderAnswer(); reveal(answer, $('#a-title')); }
+    else { answer.hidden = true; reveal(qLen, $('#q-len-title')); }
+  } else {
+    qLen.hidden = true; renderAnswer(); reveal(answer, $('#a-title'));
   }
+}
+
+function renderTracker() {
+  const el = $('[data-tracker]');
+  const bits = [];
+  const add = (label, colour, href) => { const a = document.createElement('a'); a.className = 'tk'; a.href = href; a.innerHTML = '<i></i><span></span>'; a.querySelector('i').style.background = colour; a.querySelector('span').textContent = label; bits.push(a); };
+  if (state.direct) add(SC_LABEL[state.service], getComputedStyle(document.documentElement).getPropertyValue('--to'), '#q-now');
+  if (state.now) add(NOW.find(n => n.id === state.now).name, SWATCH[NOW.find(n => n.id === state.now).c], '#q-now');
+  if (state.goal) { const g = GOALS.find(x => x.id === state.goal); add(g.name, g.to ? SWATCH[g.to] : SWATCH[NOW.find(n => n.id === state.now).c], '#q-goal'); }
+  if (state.len && (!state.direct || (SERVICES[state.service].hair && !SERVICES[state.service].fixed))) add(LENGTHS.find(l => l.id === state.len).name, '#1c1a1a', '#q-len');
+  if (!bits.length) { el.textContent = 'not started'; return; }
+  el.replaceChildren(...bits);
+}
+
+/* ---------- the answer ---------- */
+function staffFor(s) { return STAFF.filter(p => p.id !== 'any' && p.does(s)); }
+function whoText(s) {
+  const n = staffFor(s).map(p => p.name);
+  return n.length === 1 ? `with ${n[0]}` : `with ${n.slice(0, -1).join(', ')} or ${n[n.length - 1]}`;
+}
+function isFirstColour() { const s = SERVICES[state.service]; return s.colour && state.service !== 'consult' && $('input[name="first"]:checked').value === 'yes'; }
+
+function renderAnswer() {
+  let note = null;
+  if (!state.direct) { const r = suggest(state.now, state.goal); state.service = r.s; note = r.note; }
+  const s = state.service, svc = SERVICES[s];
+  const q = quote(s, svc.fixed ? 'short' : (state.len || 'shoulder'));
+  const { from, to } = setColours();
+  document.documentElement.style.setProperty('--tt', textOn(to));
+  $('[data-a-kicker]').textContent = state.direct ? 'You picked' : 'Your swatch says';
+  $('[data-a-name]').textContent = svc.name;
+  $('[data-a-time]').textContent = timeText(q);
+  $('[data-a-price]').textContent = priceText(q);
+  $('[data-a-who]').textContent = whoText(s);
+  $('[data-a-desc]').textContent = svc.desc;
+  const notes = [];
+  if (note) notes.push(note);
+  if (svc.hair && svc.price && !svc.fixed) notes.push('Includes a wash and blow-dry.' + (svc.colour ? ' Add a cut for $45.' : ''));
+  if (svc.colour && s !== 'consult') notes.push('This is general guidance; your colourist confirms the plan and price in a free ten-minute chat before starting.');
+  const n = $('[data-a-note]'); n.hidden = !notes.length; n.textContent = notes.join(' ');
+  const [img, alt] = photoFor(s);
+  const ph = $('[data-a-photo]'); ph.src = `img/${img}.webp`; ph.alt = alt;
+  $('[data-from-label]').textContent = state.now ? NOW.find(x => x.id === state.now).name : '';
+  const g = state.goal && GOALS.find(x => x.id === state.goal);
+  $('[data-to-label]').textContent = g ? g.name : '';
+  $('[data-first]').hidden = !(svc.colour && s !== 'consult');
+  $('#book').hidden = false; $('[data-done]').hidden = true;
+  state.shown = 3; state.slot = null;
+  renderOpenings();
+}
+
+function openDays(n = 21) {
+  const out = []; const d = new Date(); d.setHours(0, 0, 0, 0);
+  while (out.length < n) { d.setDate(d.getDate() + 1); if (HOURS[d.getDay()]) out.push(new Date(d)); }
   return out;
 }
-
-function renderDays() {
-  const wrap = $('[data-b-days]');
+function openings() {
+  const s = state.service, svc = SERVICES[s];
+  const need = quote(s, svc.fixed ? 'short' : (state.len || 'shoulder')).maxMin;
   const today = new Date(); today.setHours(0, 0, 0, 0);
-  const minOff = minDayOffset();
-  const days = openDays();
-  const usable = d => Math.round((d - today) / 86400000) >= minOff && slotsFor(d).some(s => s.free);
-  if (!state.day || !days.some(d => iso(d) === state.day && usable(d))) { const f = days.find(usable); state.day = f ? iso(f) : null; state.time = null; }
-  wrap.replaceChildren(...days.map(d => {
-    const l = document.createElement('label'); l.className = 'day';
-    const ok = usable(d);
-    l.innerHTML = `<input type="radio" name="bday" value="${iso(d)}"${ok ? '' : ' disabled'}><span><small>${wd.format(d)}</small><b>${d.getDate()}</b><small>${mon.format(d)}</small></span>`;
+  const minOff = isFirstColour() ? 2 : 1;
+  const people = staffFor(s);
+  const out = [];
+  for (const day of openDays()) {
+    if (Math.round((day - today) / 86400000) < minOff) continue;
+    const [open, close] = HOURS[day.getDay()];
+    let found = 0;
+    for (let t = open; t + need <= close && found < 2; t += 30) {
+      for (const p of people) {
+        if (hash(iso(day) + t + p.id + s) % 10 >= 7) { out.push({ day: iso(day), t, who: p.name }); found++; break; }
+      }
+      if (found) t += 150; // spread the two openings across the day
+    }
+    if (out.length >= 9) break;
+  }
+  return out.slice(0, 9);
+}
+function renderOpenings() {
+  const list = openings();
+  const wrap = $('[data-openings]');
+  const shown = list.slice(0, state.shown);
+  if (!shown.length) { wrap.innerHTML = '<p class="fine">No openings in the next three weeks for this. Please call us.</p>'; $('[data-more]').hidden = true; renderPatch(); return; }
+  wrap.replaceChildren(...shown.map(o => {
+    const l = document.createElement('label'); l.className = 'ticket';
+    const d = fromIso(o.day);
+    const val = `${o.day}|${o.t}|${o.who}`;
+    l.innerHTML = `<input type="radio" name="slot" value="${val}"><span><span></span><span></span><small></small><em aria-hidden="true">✓</em></span>`;
+    const parts = l.querySelectorAll('span > span, span > small');
+    parts[0].textContent = `${wd.format(d)} ${d.getDate()} ${mon.format(d)}`;
+    parts[1].textContent = hm(o.t);
+    parts[2].textContent = `with ${o.who}`;
     const i = l.firstElementChild;
-    i.setAttribute('aria-label', `${longDate.format(d)}${ok ? '' : Math.round((d - today) / 86400000) < minOff ? ', too soon for a first colour (patch test needs 48 hours)' : ', fully booked'}`);
-    i.checked = iso(d) === state.day;
-    i.addEventListener('change', () => { state.day = i.value; state.time = null; renderTimes(); });
+    i.setAttribute('aria-label', `${longDate.format(d)} at ${hm(o.t)} with ${o.who}`);
+    i.checked = val === state.slot;
+    i.addEventListener('change', () => { state.slot = val; $('#slot-error').hidden = true; renderPatch(); });
     return l;
   }));
-  renderTimes();
+  $('[data-more]').hidden = state.shown >= list.length;
+  renderPatch();
 }
-
-function renderTimes() {
-  const wrap = $('[data-b-times]');
-  if (!state.day) { wrap.innerHTML = '<p class="no-times">No openings in the next two weeks for this service. Please call us.</p>'; renderSummary(); return; }
-  const slots = slotsFor(fromIso(state.day));
-  if (!slots.some(s => s.free && s.t === state.time)) state.time = null;
-  wrap.replaceChildren(...slots.map(s => {
-    const l = document.createElement('label'); l.className = 'slot';
-    l.innerHTML = `<input type="radio" name="btime" value="${s.t}"${s.free ? '' : ' disabled'}><span>${hm(s.t).replace(' ', ' ')}</span>`;
-    const i = l.firstElementChild;
-    i.setAttribute('aria-label', `${hm(s.t)}${s.free ? '' : ', taken'}`);
-    i.checked = s.t === state.time;
-    i.addEventListener('change', () => { state.time = s.t; $('#time-error').hidden = true; renderSummary(); });
-    return l;
-  }));
-  renderSummary();
-}
+$('[data-more]').addEventListener('click', () => {
+  state.shown += 3; renderOpenings();
+  const items = $$('[data-openings] input'); (items[state.shown - 3] || items[items.length - 1]).focus();
+});
+$$('input[name="first"]').forEach(r => r.addEventListener('change', () => { state.slot = null; renderOpenings(); }));
 
 function patchBy(dayIso) {
   const appt = fromIso(dayIso);
   const last = new Date(appt); last.setDate(last.getDate() - 2);
   const today = new Date(); today.setHours(0, 0, 0, 0);
-  if (last.getTime() === today.getTime()) {
-    const close = HOURS[today.getDay()];
-    return { short: `today, before ${close ? hm(close[1]) : 'close'}`, long: `today, before we close at ${close ? hm(close[1]) : 'closing time'}` };
-  }
+  if (last.getTime() === today.getTime()) { const c = HOURS[today.getDay()]; return { short: `today, before ${c ? hm(c[1]) : 'close'}`, long: `today, before we close at ${c ? hm(c[1]) : 'closing time'}` }; }
   return { short: `by ${longDate.format(last)}`, long: `any time we're open, up to ${longDate.format(last)}` };
 }
-function renderSummary() {
-  const s = svcSel.value, q = quote(s, lenSel.value);
-  $('[data-b-price]').textContent = priceText(q);
-  const who = STAFF.find(p => p.id === state.who).name;
-  const sum = $('[data-b-summary]');
-  sum.textContent = state.day && state.time != null
-    ? `${SERVICES[s].name} with ${who === 'First available' ? 'the first available stylist' : who}, ${longDate.format(fromIso(state.day))} at ${hm(state.time)}. About ${timeText(q)}.`
-    : `${SERVICES[s].name}: about ${timeText(q)}. Pick a day and time.`;
-  const patch = $('[data-patch]');
-  if (isFirstColour() && state.day) {
-    patch.hidden = false;
-    patch.textContent = `Patch test: pop in ${patchBy(state.day).long}. It takes five minutes, it's free, and you don't need an appointment.`;
-  } else patch.hidden = true;
+function renderPatch() {
+  const p = $('[data-patch]');
+  if (isFirstColour()) {
+    p.hidden = false;
+    p.textContent = state.slot
+      ? `Patch test: pop in ${patchBy(state.slot.split('|')[0]).long}. It takes five minutes, it's free, and you don't need an appointment.`
+      : 'First colour with us: openings start two days out, so there’s time for a free five-minute patch test first.';
+  } else p.hidden = true;
 }
 
-function onServiceChange() {
-  const s = SERVICES[svcSel.value];
-  $('[data-length-field]').hidden = !s.hair || s.fixed;
-  $('[data-first-colour]').hidden = !(s.colour && svcSel.value !== 'consult');
-  renderWho(); renderDays();
-}
-svcSel.addEventListener('change', onServiceChange);
-lenSel.addEventListener('change', () => renderDays());
-$$('input[name="firstcolour"]').forEach(r => r.addEventListener('change', () => renderDays()));
+/* ---------- request ---------- */
+let last = null;
 $('#b-name').addEventListener('input', e => { $('#b-name-error').hidden = true; e.target.removeAttribute('aria-invalid'); });
 $('#b-phone').addEventListener('input', e => { $('#b-phone-error').hidden = true; e.target.removeAttribute('aria-invalid'); });
-
-let last = null;
-booking.addEventListener('submit', e => {
+$('#book').addEventListener('submit', e => {
   e.preventDefault();
-  const name = $('#b-name'), phone = $('#b-phone');
-  const problems = [];
-  if (state.time == null) { $('#time-error').hidden = false; problems.push($('input[name="btime"]:not(:disabled)') || svcSel); }
+  const name = $('#b-name'), phone = $('#b-phone'), problems = [];
+  if (!state.slot) { $('#slot-error').hidden = false; problems.push($('[data-openings] input') || $('[data-more]')); }
   if (!name.value.trim()) { $('#b-name-error').hidden = false; name.setAttribute('aria-invalid', 'true'); problems.push(name); }
   const digits = phone.value.replace(/\D/g, '').replace(/^1(?=\d{10}$)/, '');
   if (digits.length !== 10) { $('#b-phone-error').hidden = false; phone.setAttribute('aria-invalid', 'true'); problems.push(phone); }
   if (problems.length) { problems[0].focus(); return; }
-  const s = svcSel.value, q = quote(s, lenSel.value), day = fromIso(state.day);
-  const who = STAFF.find(p => p.id === state.who).name;
-  last = { s, day: state.day, t: state.time, min: q.maxMin, name: name.value.trim() };
-  $('[data-c-title]').textContent = `${name.value.trim()}, you're pencilled in for ${longDate.format(day)}.`;
-  const rows = [
-    ['Service', SERVICES[s].name],
-    ['With', who],
-    ['When', `${hm(state.time)}, about ${timeText(q)}`],
-    ['Estimate', `${priceText(q)}, confirmed at your consult`],
-    ['Text to', phone.value.trim()]
-  ];
-  if (isFirstColour()) rows.push(['Patch test', `Drop in ${patchBy(state.day).short}`]);
-  $('[data-c-list]').replaceChildren(...rows.flatMap(([k, v]) => { const dt = document.createElement('dt'); dt.textContent = k; const dd = document.createElement('dd'); dd.textContent = v; return [dt, dd]; }));
-  booking.hidden = true; confirmBox.hidden = false;
-  confirmBox.focus({ preventScroll: true });
-  confirmBox.scrollIntoView({ block: 'start' });
+  const [day, t, who] = state.slot.split('|');
+  const s = state.service, q = quote(s, SERVICES[s].fixed ? 'short' : (state.len || 'shoulder'));
+  last = { s, day, t: Number(t), min: q.maxMin };
+  $('[data-done-title]').textContent = `Pencilled in, ${name.value.trim()}.`;
+  let txt = `${SERVICES[s].name} with ${who}, ${longDate.format(fromIso(day))} at ${hm(Number(t))}. About ${timeText(q)}, ${priceText(q)}. We'd text ${phone.value.trim()} to confirm.`;
+  if (isFirstColour()) txt += ` Drop in for your patch test ${patchBy(day).short}.`;
+  $('[data-done-text]').textContent = txt;
+  $('#book').hidden = true;
+  const d = $('[data-done]'); d.hidden = false; d.focus({ preventScroll: true });
+  d.scrollIntoView({ behavior: reduce() ? 'auto' : 'smooth', block: 'center' });
 });
-
-$('[data-restart]').addEventListener('click', () => {
-  booking.reset(); state.who = 'any'; state.day = null; state.time = null;
-  $$('.error', booking).forEach(e => { e.hidden = true; });
-  $$('[aria-invalid]', booking).forEach(e => e.removeAttribute('aria-invalid'));
-  svcSel.value = 'cut'; lenSel.value = 'shoulder';
-  confirmBox.hidden = true; booking.hidden = false;
-  onServiceChange(); svcSel.focus();
+$('[data-again]').addEventListener('click', () => {
+  Object.assign(state, { now: null, goal: null, len: null, service: null, direct: false, slot: null });
+  consult.reset(); $('#book').reset();
+  $$('.error').forEach(x => { x.hidden = true; });
+  $$('[aria-invalid]').forEach(x => x.removeAttribute('aria-invalid'));
+  qGoal.hidden = true; qLen.hidden = true; answer.hidden = true;
+  setColours(); renderTracker();
+  $('#q-now').scrollIntoView({ behavior: reduce() ? 'auto' : 'smooth' });
+  setTimeout(() => $('input[name="now"]').focus({ preventScroll: true }), 300);
 });
-
 $('[data-ics]').addEventListener('click', () => {
   if (!last) return;
   const stamp = m => `${last.day.replace(/-/g, '')}T${String(Math.floor(m / 60)).padStart(2, '0')}${String(m % 60).padStart(2, '0')}00`;
@@ -342,15 +380,24 @@ $('[data-ics]').addEventListener('click', () => {
   setTimeout(() => URL.revokeObjectURL(url), 1000);
 });
 
-/* ---------- mobile bar ---------- */
-(function () {
-  const bar = $('.mobile-bar');
-  if (!bar || !('IntersectionObserver' in window)) { if (bar) bar.classList.remove('is-hidden'); return; }
-  const vis = new Set();
-  const io = new IntersectionObserver(es => { es.forEach(e => (e.isIntersecting ? vis.add(e.target) : vis.delete(e.target))); bar.classList.toggle('is-hidden', vis.size > 0); }, { threshold: .02 });
-  io.observe($('.hero')); io.observe($('#book'));
-})();
+/* ---------- price book ---------- */
+function buildPriceBook() {
+  const groups = [['Cut & style', 'honey', s => SERVICES[s].hair && !SERVICES[s].colour], ['Colour', 'copper', s => SERVICES[s].colour && s !== 'consult'], ['Beauty', 'rose', s => !SERVICES[s].hair]];
+  $('[data-price-book]').replaceChildren(...groups.map(([label, c, f]) => {
+    const div = document.createElement('div');
+    div.innerHTML = `<h3><i style="background:${SWATCH[c]}"></i><span></span></h3><ul role="list"></ul>`;
+    div.querySelector('h3 span').textContent = label;
+    div.querySelector('ul').replaceChildren(...Object.keys(SERVICES).filter(f).map(s => {
+      const li = document.createElement('li'); const v = SERVICES[s];
+      li.innerHTML = '<span></span><span></span>';
+      li.children[0].textContent = v.name;
+      li.children[1].textContent = `${v.fixed ? '' : 'from '}$${v.price}`;
+      return li;
+    }));
+    return div;
+  }));
+}
 
-buildFinder();
-buildServiceSelect();
-onServiceChange();
+buildQuestions();
+buildPriceBook();
+setColours();

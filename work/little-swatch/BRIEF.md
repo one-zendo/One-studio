@@ -74,3 +74,40 @@ All checks passed.
 1. Booking is simulated. A real salon would link its existing booking system (for example Fresha, Square or Vagaro) and pass a real test booking.
 2. Shade logic is simplified guidance. A real salon's colourists should review the rules and prices.
 3. Photographer credits are missing.
+
+## Rework (v2), 2026-12-01: "the page is the consultation"
+**Why:** the founder pointed out that all of Claude's concepts shared one template under different skins:
+- the same section order (demo bar, header with nav and button, split hero, prices, a tool in a card, a dark band, booking, three-column find-us, footer, mobile bar);
+- the same day-chip and time-grid booking.
+
+Earlier cross-project checks compared colour, type and the first screen, not page structure, so they missed it.
+
+**What changed:**
+- **No template sections.** The first screen is the first question, "Start with your hair as it is today", with six tall hair-colour strands beside it.
+- **Every answer is a strand.** Each one opens the next question:
+  - goals are strands fading from your colour to the target;
+  - lengths are strands hanging from a rail.
+  - Cuts, brows, nails and facials skip straight to the answer.
+- **Your swatch so far** stays in the header, and each answer chip jumps back to its question. Changing an answer updates the result.
+- **The answer is painted** from your colour to your goal. It shows the service, time, price, who does it, and **three real openings as tickets**. Tap one, add name and phone, done. There is no day or time grid. The 48-hour patch-test rule still applies.
+- **The salon** (photo reel, team, hours, address) is written as sentences, with the price list and small print in drawers.
+
+**What was kept:** the name, hair-tone palette, Anybody and Hanken Grotesk, the photos, and the tested pricing, suggestion, staff and patch-test logic.
+
+**Verified (Chromium):**
+- Only question 1 shows at first; on desktop all six strands fit the first screen.
+- Each answer reveals the next, and the tracker follows.
+- Balayage comes out at $220–265 with Mel, Jo or Sasha.
+- A first colour's three openings are all at least 48 hours out, and regulars see sooner ones.
+- "Later times" adds three more.
+- Changing the goal updates the answer (to a consultation when the goal is dark to bright blonde).
+- Errors, the patch-test date, confirmation, the `.ics` file and "Start again" all work.
+- The Gel nails and Curly cut shortcuts work, and the price drawer lists all services.
+- Keyboard works: arrow keys choose a colour, and choosing reveals the next question.
+- No overflow at 320–1440 px with the answer open.
+- No external requests or console errors.
+- LCP about 0.65–0.7 s and CLS 0.001 (throttled).
+
+**One fix from review:** focused openings were hidden under the sticky header, so the page now sets scroll padding.
+
+**Not checked:** Safari, screen readers, real devices. No independent review.
