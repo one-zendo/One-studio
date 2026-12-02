@@ -10,7 +10,7 @@ Run before the founder approves launch. Every box must be ticked, or the gap nam
 - [ ] Spelling checked; the client's own words kept where they asked
 
 ## Booking and contact
-- [ ] Every Book now button opens the client's booking page
+- [ ] Every Book now button opens the client's booking page, and says "Request a booking" if the app sends requests the owner confirms
 - [ ] A test booking was made and the owner received it, then it was cancelled
 - [ ] Phone link dials, email link opens, directions open the right place
 - [ ] Contact form (if any) delivers to the owner's inbox and shows the thanks page
