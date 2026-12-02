@@ -7,8 +7,7 @@ The founder asked for "a bakery shop website". I interpreted that, in line with 
 
 ## Roles and review status
 - **Creative lead, builder and self-critic:** Claude (session of 2026-12-01).
-- **ChatGPT was not available in this session, so there has been no independent cross-model review.** The screenshots in `review/` are prepared for ChatGPT to act as the critic.
-- **Lead rotation:** Spruce was also Claude-led because ChatGPT was unavailable. The next project should be ChatGPT-led.
+- **No independent review has happened.** The screenshots in `review/` are kept for an optional second opinion.
 
 ## Business as defined
 - **Name:** First Batch Bakery, the "first batch" out of the oven. Name check (web search, 2026-12-01): no "First Batch" bakery found in Calgary. This is not a trademark search.
