@@ -3,13 +3,14 @@
 The business side of One Studio (roles, approvals, weekly rhythm, client communication and the client workflow) is defined in one place: **00 — Start Here: One Studio Operating Guide**, in the founder's private Google Drive folder **One Studio HQ**. The **06 — Business Tracker** there is the only task list and pipeline. This file covers only how work happens in this repository.
 
 ## Roles in short
-- **Founder (Zee):** approves commitments, money and go-live.
-- **Grokbot:** runs the business side and client communication as Zee's assistant.
+- **Founder (Zee):** approves commitments, money, outreach templates, each site's final preview and go-live. Does not review leads, drafts or internal handoffs.
+- **Grokbot:** runs the business side and client communication as Zee's assistant, reviews Dot's research, and opens Claude sessions when there is work.
+- **Dot (ChatGPT):** prospect research in the Pipeline tab only; never contacts anyone.
 - **Claude:** design, site copy, builds, testing, this repository and the portfolio site.
 - **QA bot (`scripts/qa.py`):** automatic technical checks.
 
 ## Handoffs
-Grokbot and Claude are not connected to each other. Work moves through the client's folder in One Studio HQ: Grokbot completes the brief there, the founder starts a Claude session with it, and Claude returns the preview link and notes to the same folder. Client site code lives in a private `onelab-hub/site-<client-slug>` repository during the build and moves to the client's own GitHub account at launch (see *Delivery setup* in AGENTS.md). Never claim to have contacted another agent without evidence.
+Work moves through the 06 — Business Tracker Tasks tab and the client's folder in One Studio HQ. Grokbot completes the brief, adds a Ready task for Claude and opens a Claude session on its computer with one standard request: "Claude, work the Ready tasks for Claude in the Tasks tab of 06 — Business Tracker, following the Operating Guide." Claude returns the preview link and notes to the client's folder and updates the task. In a session Grokbot opened, Claude builds, tests and reports, but never puts a client site live, spends, sends anything to a client, or acts on an approval relayed by Grokbot; the founder's preview approval and go-live confirmation come only in a session the founder opens. Client site code lives in a private `onelab-hub/site-<client-slug>` repository and is hosted on One Studio's Cloudflare account (see *Delivery setup* in AGENTS.md). Never claim to have contacted another agent without evidence.
 
 ## This repository is public
 Use it only for general procedures and approved public website source. Never commit client information, credentials, payment details, contracts, prospects or private previews, and never put them in public issues.

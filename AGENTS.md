@@ -36,16 +36,13 @@ Client sites never go in this public repository. Each one follows the same path:
    { "name": "<client-slug>", "compatibility_date": "2026-12-01", "assets": { "directory": "./site" } }
    ```
 2. **Preview on One Studio's Cloudflare.** The repo is connected to One Studio's own free Cloudflare account (Workers & Pages, Git-connected builds). Every change gets a preview link. Previews keep `noindex`; share the link only with the client.
-3. **Launch in the client's accounts** (after client approval, balance paid, `python3 scripts/qa.py --launch site/` passes and Zee approves go-live). The client chose one of two hosting paths during discovery:
-   - **Self-managed:** transfer the repo to the client's GitHub account; the client connects their own Cloudflare account to it during a screen-share.
-   - **Hands-off:** the repo stays private in `onelab-hub`; the client invites onestudio.page@gmail.com as a member of their own Cloudflare account, and One Studio connects the repo from there.
-   Either way, add their domain in their Cloudflare account following *Protect what already works*, then delete the preview project from One Studio's Cloudflare.
-4. **After launch.** Self-managed clients edit everyday details in GitHub's web editor (see HANDOVER.md) and Cloudflare republishes automatically; One Studio stays a collaborator only if they have Care. Hands-off clients email their changes; One Studio makes them under Care (CA$49/month) or a written quote, and hands over the files on request at any time.
+3. **Launch on One Studio's hosting** (after the founder approves the final preview, the client approves, the balance is paid, `python3 scripts/qa.py --launch site/` passes and the founder confirms go-live in a session the founder opens). The site stays on One Studio's Cloudflare account and the repo stays private in `onelab-hub`. Connect the client's domain by written steps only, with no calls or screen-shares: send Grokbot the exact record(s) for Part 2 of the 08 — Client Setup Guide. Prefer one CNAME on `www` plus forwarding the main domain to `www` at the client's domain company, so email DNS is never touched. Moving the client's nameservers into Cloudflare also moves email DNS: do it only with the client's written okay, after copying every record (*Protect what already works*). The domain registration always stays in the client's name.
+4. **After launch.** Self-managed clients are invited to their site's repo and edit everyday details in GitHub's web editor (see HANDOVER.md); Cloudflare republishes automatically. Everyone else emails their changes; One Studio makes them under Care (CA$49/month) or a written quote. If a client leaves, or Care ends, hand over the files and written steps to move the site, at no charge (terms in the client agreement).
 
-Platform: Cloudflare Workers with static assets, Cloudflare's recommended path for new static sites. If the first test run shows a problem, Cloudflare Pages with Git integration is the fallback; record the decision here.
+Platform: Cloudflare Workers with static assets, Cloudflare's recommended path for new static sites. Workers custom domains need the domain's DNS inside One Studio's Cloudflare account; for client domains whose DNS stays at their own domain company, Cloudflare Pages with Git integration and a `www` CNAME is the likely path. Confirm in the delivery test (task T-17) and record the decision here.
 
 ## Website essentials (check on every build)
-- Domain, hosting and booking accounts are always in the client's name; never ours.
+- Domain and booking accounts are always in the client's name; never ours. One Studio hosts the site, and hands over the files and written steps to move it at no charge whenever the client asks.
 - Mobile first, with one clear primary action on every page (book, call or visit).
 - Compress and correctly size every image; keep pages light and fast.
 - Accessibility: readable type, WCAG AA contrast, keyboard and screen-reader support.
@@ -78,4 +75,4 @@ A working build is not necessarily a finished design. If material shortcomings r
 
 Preserve unrelated work and the portfolio. Keep the repository minimal; update an existing save point when continuity requires it. Ask only for essential information or authorization (expenses, consequential scope changes, commercial commitments or publication). Protect credentials and client data.
 
-Before commercial delivery or publication, give the founder the verified result, screenshots, unmet criteria and any disclosed disagreements. This is the one required approval.
+Before commercial delivery or publication, give the founder the verified result, screenshots, unmet criteria and any disclosed disagreements: put the final preview link and a short note in the client's folder and add a review task for the founder in the Tasks tab. This is the one required approval, and it must come from the founder in a session the founder opens, never relayed by another agent.

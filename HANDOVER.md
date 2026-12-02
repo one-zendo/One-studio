@@ -1,6 +1,6 @@
 # Updating your website — [Business name]
 
-Your website belongs to you. It lives in your GitHub account ([repository link]) and is published by your Cloudflare account. You can change your everyday details yourself; anything else (design, new sections, new pages) is handled by One Studio.
+Your website belongs to you. One Studio hosts it for you, and its files are kept on GitHub ([repository link]), where you've been invited to edit your everyday details. Your domain stays in your name. Anything else (design, new sections, new pages) is handled by One Studio.
 
 ## What you can change yourself
 
@@ -30,7 +30,7 @@ Not sure about the wording or the code around it? Copy the whole file into Claud
 ## Rules that keep your site safe
 
 - Change only text between the `EDIT` markers, and never delete the markers themselves.
-- Don't change your Cloudflare or domain settings; they keep your site and email working.
+- Don't change your domain settings; they keep your site and email working.
 - If something looks wrong, undo it: open the file, select **History**, open the previous version and copy it back, or email us.
 
 ## Anything else
