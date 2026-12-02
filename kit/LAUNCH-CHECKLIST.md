@@ -3,6 +3,7 @@
 Run before the founder approves launch. Every box must be ticked, or the gap named in the handover.
 
 ## Content
+- [ ] `python3 check.py SITE_FOLDER` shows 0 failures and 0 warnings
 - [ ] No `{{` placeholders left anywhere (search all files)
 - [ ] Business name, address, phone, email, hours and prices match the brief exactly, on the page and in the search details block
 - [ ] Every price and claim came from the client; nothing invented
@@ -30,4 +31,6 @@ Run before the founder approves launch. Every box must be ticked, or the gap nam
 - [ ] Share preview (link pasted in a message) shows the right title and image
 - [ ] Privacy page matches what the site actually uses
 - [ ] Filled-in handover guide sent to the client
+- [ ] One test edit made with the guide's prompt; `check.py --edit` confirmed only the EDIT spot changed; then undone
+- [ ] Site is in a client-owned GitHub repository, and a dated zip is in the private workspace
 - [ ] Founder approved the screenshots before launch

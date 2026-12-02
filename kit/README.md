@@ -9,6 +9,9 @@ The shared base for every client site. It holds the technical quality rules, nev
 | `index.html` | One-page site: announcement, hero, services and prices, about, visit (address, hours, directions), contact, footer. Book now in the header, hero and prices. Optional booking embed, gallery and contact form are commented out. Search details (`application/ld+json`) and share tags included. |
 | `privacy.html` | Short privacy page. Keep only the paragraphs that match what the site uses. |
 | `thanks.html` | Page shown after the contact form is sent. |
+| `page.html` | Template for extra pages (Services & prices, About, Gallery). |
+| `check.py` | Launch checks, and a check that a self-edit only changed EDIT spots. |
+| `FEATURES.md` | Scope and acceptance criteria for every feature; the agreement points to it. |
 | `css/base.css` | Layout, accessibility, 48px touch targets, focus states, reduced motion. Same for every client. |
 | `css/theme.css` | The client's colours, fonts and corner radius. Different for every client. |
 
@@ -22,7 +25,9 @@ No JavaScript and no build step. Facts (hours, prices, contact, address, announc
 4. Add the client's logo as `img/logo.svg` (recreated if needed), `img/favicon.svg`, `img/hero.jpg` and `img/share.jpg` (1200×630).
 5. Uncomment only the extras the client paid for: booking embed, gallery, contact form.
 6. Fill in a copy of `../HANDOVER.md` for the client.
-7. Run `LAUNCH-CHECKLIST.md`.
+7. Run `python3 check.py SITE_FOLDER` until it shows 0 failures, then the rest of `LAUNCH-CHECKLIST.md`.
+
+**More than one page:** copy `page.html` for each extra page. Each fact still lives in one place: hours, address and contact stay on `index.html`, and other pages link to `index.html#visit`. If a Services page takes over prices, move the whole `EDIT: prices` block there; `check.py` fails if a fact appears on two pages.
 
 ## Hosting and launch (client-owned)
 
@@ -34,6 +39,13 @@ The client owns every account. One Studio is invited in, never given passwords.
 4. **Contact form (if bought):** create a free Web3Forms access key with the owner's email address, then paste it into the form. The free plan allows 250 messages a month.
 5. **Booking:** paste the client's public booking link into every `{{BOOKING_URL}}`. Use the app's embed code only if it offers one.
 6. Delete the `noindex` line in `index.html` when the site goes live.
+
+## Backup and recovery
+
+- Every client site lives in a GitHub repository the client owns, connected to their Cloudflare Pages project, so every change is saved as a version.
+- To undo a bad change: revert that change on GitHub (the site redeploys), or roll back to an earlier deployment in Cloudflare Pages.
+- Before and after every Care edit, run `python3 check.py --edit OLD NEW`; it fails if anything outside an EDIT spot changed.
+- At handover, keep a dated zip of the launched site in the founder's private workspace, never in this public repository.
 
 ## What Care reports each month
 

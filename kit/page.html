@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- KIT: template for extra pages (Services & prices, About, Gallery). Copy, rename, and add it to every page's menu.
+     Rule: each fact lives in one place. Hours, address and contact stay on index.html; link to index.html#visit.
+     If this page takes over prices, move the whole EDIT: prices block here and remove it from index.html. -->
+<!-- KIT: delete the next line when the client's site launches -->
+<meta name="robots" content="noindex,nofollow">
+<title>{{PAGE_TITLE}} — {{BUSINESS_NAME}}</title>
+<meta name="description" content="{{ONE_SENTENCE_ABOUT_THIS_PAGE}}">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/theme.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head">
+<div class="wrap">
+<a class="brand" href="index.html" aria-label="{{BUSINESS_NAME}} home"><img src="img/logo.svg" alt="{{BUSINESS_NAME}}" width="160" height="40"></a>
+<nav class="nav" aria-label="Main">
+<a href="{{PAGE_FILE}}" aria-current="page">{{PAGE_TITLE}}</a>
+<a href="index.html#visit">Visit</a>
+<a href="index.html#contact">Contact</a>
+<a class="button" href="{{BOOKING_URL}}" rel="noopener">Book now</a>
+</nav>
+</div>
+</header>
+<main id="main" tabindex="-1" class="section wrap">
+<h1>{{PAGE_TITLE}}</h1>
+<p class="lead">{{INTRO}}</p>
+<p><a class="button" href="{{BOOKING_URL}}" rel="noopener">Book now</a></p>
+</main>
+<footer class="site-foot">
+<div class="wrap">
+<p><strong>{{BUSINESS_NAME}}</strong> · <a href="index.html#visit">Hours and directions</a></p>
+<p><a href="privacy.html">Privacy</a> · Website by <a href="https://onelab-hub.github.io/one-studio/" rel="noopener">One Studio</a></p>
+</div>
+</footer>
+</body>
+</html>

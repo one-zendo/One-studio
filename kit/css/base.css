@@ -22,6 +22,7 @@ p{margin:0 0 1em}
 /* header */
 .site-head{position:sticky;top:0;z-index:10;background:var(--paper);border-bottom:1px solid var(--line)}
 .site-head .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:72px}
+.brand{display:inline-flex;align-items:center;min-height:48px}
 .brand img{height:40px;width:auto}
 .nav{display:flex;align-items:center;gap:18px}
 .nav a:not(.button){text-decoration:none;font-weight:600;padding-block:12px}
@@ -32,6 +33,7 @@ p{margin:0 0 1em}
 .button.ghost{background:transparent;color:var(--ink);border-color:var(--line)}
 .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
 .textlink{font-weight:700;color:var(--accent-ink)}
+p > .textlink:only-child{display:inline-flex;align-items:center;min-height:44px}
 /* announcement */
 .announce{margin:0;padding:12px 20px;text-align:center;background:var(--accent);color:var(--on-accent);font-weight:600}
 /* hero (placeholder layout: replace per concept) */
