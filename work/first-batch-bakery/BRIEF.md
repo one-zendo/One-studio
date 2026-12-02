@@ -101,3 +101,9 @@ The founder asked for "a bakery shop website". I interpreted that, in line with 
 
 ## Run locally
 From the repository root, run `python3 -m http.server 8000` and open http://localhost:8000/work/first-batch-bakery/.
+
+## Colour change, 2026-12-02
+- **What:** at the founder's request, the single ink changed from cobalt `#1f3fae` to brick-oven red `#a8361b`. Hover and dark states use `#7e2612`, and tints use `#f7e6dd`.
+- **Knock-on changes:** body text and muted text moved from navy to warm browns (`#2b1d17` and `#5e4a40`), so no blue remains. The ticking stripes, stamp, borders, focus rings and favicon follow the new ink.
+- **Unchanged:** layout, type and behaviour.
+- **Contrast:** about 6:1 for red on white and about 13:1 for text on paper.
