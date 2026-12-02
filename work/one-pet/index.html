@@ -1,0 +1,290 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>One Pet · Dog grooming sample website in three styles (One Studio)</title>
+<meta name="description" content="One Pet is a made-up dog grooming business, shown as one website in three styles: Warm, Calm and Playful. A One Studio sample of the CA$149 Starter website.">
+<meta name="theme-color" content="#fbf4ec">
+<meta property="og:title" content="One Pet · A dog grooming website in three styles">
+<meta property="og:description" content="One business, three website styles. A One Studio sample.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://onelab-hub.github.io/one-studio/img/work/one-pet-phones-1200.webp">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<script src="details.js"></script>
+<script defer src="app.js"></script>
+</head>
+<body data-style="warm">
+<a class="skip" href="#site">Skip to the website</a>
+
+<!-- One Studio controls: sample notice, portfolio link and style switch. Not part of the business's site. -->
+<p class="os-note"><strong>Sample website.</strong> <span data-f="notice">One Pet is a made-up business. Prices and reviews are examples, and the Book buttons are pretend.</span></p>
+<div class="os-bar" role="region" aria-label="One Studio sample controls">
+  <a class="os-home" href="../../index.html">← <span class="os-long">One Studio </span>portfolio</a>
+  <div class="os-switch" role="group" aria-label="Website style">
+    <button type="button" data-pick="warm" aria-pressed="true">Warm</button>
+    <button type="button" data-pick="calm" aria-pressed="false">Calm</button>
+    <button type="button" data-pick="playful" aria-pressed="false">Playful</button>
+  </div>
+</div>
+
+<div id="site" tabindex="-1">
+
+<!-- ============ WARM: minimal and friendly ============ -->
+<div class="style s-warm is-on" id="s-warm" aria-label="Warm style">
+  <header class="w-head w-wrap">
+    <a class="w-logo" href="#s-warm">
+      <svg class="w-mark" viewBox="0 0 32 32" width="34" height="34" aria-hidden="true"><ellipse cx="8.5" cy="13" rx="4.6" ry="8.2" transform="rotate(22 8.5 13)" fill="#8a3219"/><ellipse cx="23.5" cy="13" rx="4.6" ry="8.2" transform="rotate(-22 23.5 13)" fill="#8a3219"/><circle cx="16" cy="17.5" r="10.5" fill="#c4532f"/><circle cx="12.6" cy="16.2" r="1.4" fill="#fff6ec"/><circle cx="19.4" cy="16.2" r="1.4" fill="#fff6ec"/><ellipse cx="16" cy="21" rx="2.3" ry="1.7" fill="#3b2116"/></svg>
+      <span data-f="name">One Pet</span>
+    </a>
+    <div class="w-head-act">
+      <a class="w-tel" data-href="tel">Call <span data-f="phone">403-555-0142</span></a>
+      <a class="w-btn w-btn-sm" href="#book" data-book>Book</a>
+    </div>
+  </header>
+
+  <section class="w-hero w-wrap" aria-labelledby="w-h1">
+    <div class="w-hero-copy">
+      <p class="w-kicker"><span data-f="kind"></span> · <span data-f="area"></span></p>
+      <h1 id="w-h1" data-f="headlines.warm"></h1>
+      <p class="w-lead" data-f="intro"></p>
+      <div class="w-actions">
+        <a class="w-btn" href="#book" data-book>Book a groom</a>
+        <a class="w-textlink" data-href="tel">or call <span data-f="phone"></span></a>
+      </div>
+      <p class="w-news" data-if="announcement"><span data-f="announcement"></span></p>
+    </div>
+    <figure class="w-hero-photo">
+      <img src="img/towel-1200.webp" srcset="img/towel-700.webp 700w, img/towel-1200.webp 1200w" sizes="(max-width: 760px) 92vw, 44vw" width="1200" height="800" fetchpriority="high" alt="A Pomeranian with a pink towel wrapped around its head while a groomer gently combs its chest.">
+    </figure>
+  </section>
+
+  <section class="w-sec w-wrap" aria-labelledby="w-prices">
+    <div class="w-sec-head">
+      <h2 id="w-prices">Services and prices</h2>
+      <p data-f="priceNote"></p>
+    </div>
+    <ul class="w-services" data-list="services" data-v="warm"></ul>
+  </section>
+
+  <section class="w-sec w-about w-wrap" aria-labelledby="w-about">
+    <img class="w-about-photo" src="img/samoyed-760.webp" srcset="img/samoyed-480.webp 480w, img/samoyed-760.webp 760w" sizes="(max-width: 760px) 70vw, 30vw" width="760" height="950" loading="lazy" alt="A white Samoyed with a freshly blown-out coat smiling against a pink wall.">
+    <div>
+      <h2 id="w-about">How we look after your dog</h2>
+      <ul class="w-promises" data-list="promises" data-v="warm"></ul>
+    </div>
+  </section>
+
+  <section class="w-sec w-wrap" aria-labelledby="w-reviews">
+    <div class="w-sec-head">
+      <h2 id="w-reviews">What owners say</h2>
+      <p><span class="w-stars" aria-hidden="true">★★★★★</span> <span data-f="rating"></span> from <span data-f="reviewCount"></span> <span class="lc" data-f="reviewLabel"></span></p>
+    </div>
+    <div class="w-reviews" data-list="reviews" data-v="warm"></div>
+  </section>
+
+  <section class="w-sec w-visit w-wrap" aria-labelledby="w-visit">
+    <h2 id="w-visit" class="sr">Visit</h2>
+    <div>
+      <h3>Hours</h3>
+      <table class="hours"><tbody data-list="hours"></tbody></table>
+    </div>
+    <div>
+      <h3>Find us</h3>
+      <p class="w-addr" data-f="address"></p>
+      <p data-f="directions"></p>
+      <p><a class="w-textlink" data-href="map" target="_blank" rel="noopener">Open the map<span class="sr"> (opens in a new tab)</span></a></p>
+    </div>
+    <div>
+      <h3>Good to know</h3>
+      <div class="faq" data-list="policies"></div>
+    </div>
+  </section>
+
+  <section class="w-cta" aria-labelledby="w-cta">
+    <div class="w-wrap">
+      <h2 id="w-cta">Ready for a fresh groom?</h2>
+      <div class="w-actions">
+        <a class="w-btn w-btn-light" href="#book" data-book>Book a groom</a>
+        <a class="w-textlink" data-href="tel">or call <span data-f="phone"></span></a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="w-foot w-wrap"><span data-f="name"></span> · <span data-f="kind"></span> in <span data-f="area"></span> · <a data-href="tel"><span data-f="phone"></span></a></footer>
+</div>
+
+<!-- ============ CALM: quiet and premium ============ -->
+<div class="style s-calm" id="s-calm" aria-label="Calm style">
+  <header class="c-head">
+    <a class="c-tel" data-href="tel"><span data-f="phone"></span></a>
+    <a class="c-logo" href="#s-calm">
+      <span class="c-mono" aria-hidden="true"><span data-f="initials"></span></span>
+      <span class="c-name" data-f="name">One Pet</span>
+      <span class="c-sub"><span data-f="kind"></span> · <span data-f="area"></span></span>
+    </a>
+    <a class="c-book-sm" href="#book" data-book>Book</a>
+  </header>
+
+  <section class="c-hero c-wrap" aria-labelledby="c-h1">
+    <h1 id="c-h1" class="c-serif" data-f="headlines.calm"></h1>
+    <p class="c-lead" data-f="intro"></p>
+    <div class="c-actions">
+      <a class="c-btn c-btn-solid" href="#book" data-book>Book an appointment</a>
+      <a class="c-textlink" data-href="tel">Call <span data-f="phone"></span></a>
+    </div>
+    <p class="c-news" data-if="announcement"><span data-f="announcement"></span></p>
+  </section>
+  <figure class="c-photo">
+    <img src="img/bath-1200.webp" srcset="img/bath-700.webp 700w, img/bath-1200.webp 1200w" sizes="(max-width: 1180px) 100vw, 1180px" width="1200" height="800" loading="lazy" alt="A groomer gently working through the coat of a happy golden retriever in soft window light.">
+  </figure>
+
+  <section class="c-sec c-wrap" aria-label="Our approach">
+    <ol class="c-promises" data-list="promises" data-v="calm"></ol>
+  </section>
+
+  <section class="c-sec c-wrap" aria-labelledby="c-prices">
+    <h2 id="c-prices" class="c-serif">Services</h2>
+    <ul class="c-services" data-list="services" data-v="calm"></ul>
+    <p class="c-small" data-f="priceNote"></p>
+  </section>
+
+  <section class="c-sec c-wrap" aria-labelledby="c-reviews">
+    <h2 id="c-reviews" class="sr">Reviews</h2>
+    <div data-list="reviews" data-v="calm"></div>
+  </section>
+
+  <section class="c-sec c-split c-wrap" aria-labelledby="c-know">
+    <img src="img/bundle-900.webp" srcset="img/bundle-560.webp 560w, img/bundle-900.webp 900w" sizes="(max-width: 760px) 80vw, 36vw" width="900" height="1125" loading="lazy" alt="A small dachshund peeking out of a white towel bundle after a bath.">
+    <div>
+      <h2 id="c-know" class="c-serif">Before your visit</h2>
+      <div class="faq" data-list="policies"></div>
+    </div>
+  </section>
+
+  <section class="c-sec c-info c-wrap" aria-label="Visit">
+    <div><h3>Hours</h3><table class="hours"><tbody data-list="hours"></tbody></table></div>
+    <div><h3>Visit</h3><p data-f="address"></p><p class="c-small" data-f="directions"></p><p><a class="c-textlink" data-href="map" target="_blank" rel="noopener">Map<span class="sr"> (opens in a new tab)</span></a></p></div>
+    <div><h3>Contact</h3><p><a data-href="tel"><span data-f="phone"></span></a></p><p><a class="c-btn" href="#book" data-book>Book an appointment</a></p></div>
+  </section>
+
+  <footer class="c-foot"><span data-f="name"></span> · <span data-f="area"></span></footer>
+</div>
+
+<!-- ============ PLAYFUL: from the Spruce sample, at Starter scope ============ -->
+<div class="style s-play" id="s-playful" aria-label="Playful style">
+  <header class="p-head">
+    <div class="p-head-in">
+      <a class="p-logo" href="#s-playful">
+        <svg class="p-mark" viewBox="0 0 40 24" width="40" height="24" aria-hidden="true"><g fill="#17221b" transform="rotate(-18 20 12)"><rect x="8" y="9" width="24" height="6" rx="2"/><circle cx="8" cy="8.5" r="4"/><circle cx="8" cy="15.5" r="4"/><circle cx="32" cy="8.5" r="4"/><circle cx="32" cy="15.5" r="4"/></g></svg>
+        <span><span class="p-name" data-f="name">One Pet</span><span class="p-sub"><span data-f="kind"></span> · <span data-f="area"></span></span></span>
+      </a>
+      <nav class="p-nav" aria-label="Playful style sections">
+        <a href="#p-prices">Prices</a><a href="#p-visit">Your visit</a><a href="#p-find">Find us</a>
+      </nav>
+      <a class="p-tel" data-href="tel"><span data-f="phone"></span></a>
+      <a class="p-btn" href="#book" data-book>Book a groom</a>
+    </div>
+  </header>
+
+  <section class="p-hero" aria-labelledby="p-h1">
+    <div class="p-hero-in">
+      <div class="p-hero-copy">
+        <p class="p-kicker"><span data-f="kind"></span> in <span data-f="area"></span></p>
+        <h1 id="p-h1" data-f="headlines.playful"></h1>
+        <p class="p-lead" data-f="intro"></p>
+        <div class="p-actions">
+          <a class="p-btn p-btn-lg" href="#book" data-book>Book a groom</a>
+          <a class="p-btn p-btn-ghost" data-href="tel">Call <span data-f="phone"></span></a>
+        </div>
+        <p class="p-news" data-if="announcement"><span data-f="announcement"></span></p>
+      </div>
+      <div class="p-hero-photo">
+        <img src="img/schnauzer-1100.webp" srcset="img/schnauzer-640.webp 640w, img/schnauzer-1100.webp 1100w" sizes="(max-width: 760px) 100vw, 46vw" width="1100" height="1375" loading="lazy" alt="A grey and white miniature schnauzer with a fresh trim and fluffy ears, in front of a yellow wall.">
+      </div>
+    </div>
+  </section>
+
+  <section class="p-wall" aria-labelledby="p-wall">
+    <div class="p-wall-head">
+      <h2 id="p-wall">Fresh off the table.</h2>
+      <p>Bring a photo of the look you like, or pick one of these. We'll agree on it together at drop-off.</p>
+    </div>
+    <ul class="p-wall-list" role="list">
+      <li style="--tile:#8dc276"><img src="img/teddy-760.webp" srcset="img/teddy-480.webp 480w, img/teddy-760.webp 760w" sizes="(max-width: 760px) 66vw, 19vw" width="760" height="950" loading="lazy" alt="A small fluffy tan dog with a rounded teddy-bear face on a green backdrop."><h3>Teddy trim</h3><p>Round face, even coat all over.</p></li>
+      <li style="--tile:#e8b232"><img src="img/afghan-760.webp" srcset="img/afghan-480.webp 480w, img/afghan-760.webp 760w" sizes="(max-width: 760px) 66vw, 19vw" width="760" height="950" loading="lazy" alt="An Afghan hound with a long, brushed-out silver coat on a mustard backdrop."><h3>Long-coat brush-out</h3><p>Length stays, tangles go.</p></li>
+      <li style="--tile:#b01c2e"><img src="img/shihtzu-red-760.webp" srcset="img/shihtzu-red-480.webp 480w, img/shihtzu-red-760.webp 760w" sizes="(max-width: 760px) 66vw, 19vw" width="760" height="950" loading="lazy" alt="A small shaggy shih tzu mix in a red sweater on a red backdrop."><h3>Face, feet &amp; tidy</h3><p>Neat between full grooms.</p></li>
+      <li style="--tile:#d8848f"><img src="img/samoyed-760.webp" srcset="img/samoyed-480.webp 480w, img/samoyed-760.webp 760w" sizes="(max-width: 760px) 66vw, 19vw" width="760" height="950" loading="lazy" alt="A white Samoyed with a thick, freshly blown-out coat on a pink backdrop."><h3>Deshed bath</h3><p>Undercoat out, never shaved.</p></li>
+      <li style="--tile:#e6e4ee"><img src="img/shihtzu-bow-760.webp" srcset="img/shihtzu-bow-480.webp 480w, img/shihtzu-bow-760.webp 760w" sizes="(max-width: 760px) 66vw, 19vw" width="760" height="950" loading="lazy" alt="A black and white shih tzu with a red bow in its topknot, tongue out, on a pale backdrop."><h3>Topknot &amp; bow</h3><p>Face hair up, bow optional.</p></li>
+    </ul>
+  </section>
+
+  <section class="p-prices" id="p-prices" aria-labelledby="p-prices-h">
+    <div class="p-prices-in">
+      <div class="p-prices-head">
+        <h2 id="p-prices-h">Prices, plain and simple.</h2>
+        <p data-f="priceNote"></p>
+        <a class="p-btn" href="#book" data-book>Book a groom</a>
+      </div>
+      <div class="p-price-list" data-list="services" data-v="play"></div>
+    </div>
+  </section>
+
+  <section class="p-visit" id="p-visit" aria-labelledby="p-visit-h">
+    <div class="p-visit-in">
+      <div class="p-visit-photos">
+        <img class="a" src="img/bath-1200.webp" srcset="img/bath-700.webp 700w, img/bath-1200.webp 1200w" sizes="(max-width: 860px) 88vw, 40vw" width="1200" height="800" loading="lazy" alt="A groomer brushing a happy golden retriever.">
+        <img class="b" src="img/towel-1200.webp" srcset="img/towel-700.webp 700w, img/towel-1200.webp 1200w" sizes="(max-width: 860px) 56vw, 24vw" width="1200" height="800" loading="lazy" alt="A Pomeranian with a pink towel on its head being combed.">
+      </div>
+      <div>
+        <h2 id="p-visit-h">What happens after you hand over the leash.</h2>
+        <ol class="p-steps" data-list="promises" data-v="play"></ol>
+      </div>
+    </div>
+  </section>
+
+  <section class="p-reviews" aria-labelledby="p-reviews-h">
+    <div class="p-reviews-in">
+      <h2 id="p-reviews-h">Happy dogs. Happy humans.</h2>
+      <p class="p-rating"><span aria-hidden="true">★★★★★</span> <span data-f="rating"></span> from <span data-f="reviewCount"></span> <span class="lc" data-f="reviewLabel"></span></p>
+      <div class="p-bubbles" data-list="reviews" data-v="play"></div>
+    </div>
+  </section>
+
+  <section class="p-find" id="p-find" aria-labelledby="p-find-h">
+    <div class="p-find-photo">
+      <img src="img/park-1600.webp" srcset="img/park-800.webp 800w, img/park-1600.webp 1600w" sizes="100vw" width="1600" height="1067" loading="lazy" alt="A freshly groomed white curly-coated dog running across grass towards the camera, ears flying.">
+      <p class="p-caption" aria-hidden="true">Back to the park by lunch.</p>
+    </div>
+    <div class="p-find-in">
+      <div>
+        <h2 id="p-find-h">Find us</h2>
+        <p class="p-addr" data-f="address"></p>
+        <p data-f="directions"></p>
+        <p class="p-actions"><a class="p-btn" href="#book" data-book>Book a groom</a><a class="p-btn p-btn-ghost" data-href="map" target="_blank" rel="noopener">Map<span class="sr"> (opens in a new tab)</span></a></p>
+      </div>
+      <div><h3>Hours</h3><table class="hours"><tbody data-list="hours"></tbody></table></div>
+      <div><h3>Good to know</h3><div class="faq" data-list="policies"></div></div>
+    </div>
+  </section>
+
+  <footer class="p-foot"><span class="p-foot-mark" data-f="name"></span><span><span data-f="kind"></span> · <span data-f="area"></span> · <a data-href="tel"><span data-f="phone"></span></a></span></footer>
+</div>
+
+</div>
+
+<footer class="os-foot">
+  <p><strong>A One Studio sample website.</strong> <span data-f="notice"></span> Photos are stock images used under the Unsplash Licence, not dogs groomed here. Type is self-hosted under the SIL Open Font Licence.</p>
+  <p><a href="../../index.html">← Back to the One Studio portfolio</a></p>
+</footer>
+
+<div class="dock" aria-label="Quick actions">
+  <a class="dock-call" data-href="tel">Call</a>
+  <a class="dock-book" href="#book" data-book>Book a groom</a>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<noscript><p class="os-noscript">Please turn on JavaScript to see the three styles of this sample.</p></noscript>
+</body>
+</html>
