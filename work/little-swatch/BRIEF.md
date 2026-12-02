@@ -144,3 +144,56 @@ Earlier cross-project checks compared colour, type and the first screen, not pag
 - **Performance** (throttled): LCP 0.87–0.96 s, CLS 0.000 after preloading fonts and reserving the mobile ring's height, and recolour interaction about 80–110 ms at 4× CPU slowdown.
 
 **Not checked:** Safari, screen readers, real devices. No independent review.
+
+---
+
+## v4 — "Two rooms, one visit" (2026-12-02)
+
+**Founder feedback on v3 and earlier:** v2 was "too simple", every concept had a big block of text on the left, and the work should be more original. The new brief was "Remake Salon and Beauty Website".
+
+**Insight:** a hair-and-beauty salon's real advantage over a hair-only salon is that colour clients sit for 20–45 minutes while it processes. The beauty room can do their hands or feet in that time. No booking flow I know of shows this, so the website does.
+
+**Direction:**
+- **The page is the salon floor:** the hair chair's menu on one side, the beauty room's on the other, and a narrow "Your visit" spine between them. There's no headline block; the first screen is the services.
+- **The spine draws a two-lane timeline** (hair chair, beauty room).
+  - Colour is split into application, a hatched processing gap, and rinse and finish.
+  - Manicures and pedicures are placed during the colour; facials and brows (you need to lie back or keep still) are placed before or after the hair.
+  - Totals show when you leave, the time saved by doing both together, and the estimate.
+- **Rules:**
+  - first-colour clients aren't offered days less than 48 hours away (patch test), and the confirmation gives the patch-test date;
+  - visits that run past closing are blocked.
+- **Room colours:** copper `#b4532a` for hair and berry `#a8466a` for beauty, carried through to the timeline lanes.
+- **Layout:** three columns on desktop; at ≤1180 px the rooms stack beside the spine; at ≤760 px the spine becomes a bottom sheet with a one-line summary.
+- **Removed:** the v3 mirror, the book, the floor plan and their images (mirror, mask, swatch ring, team photo).
+
+**Photos** (Unsplash Licence, `images.unsplash.com`, cropped to 4:3 at 480/860 px; the room photo is 21:9):
+- balayage `photo-1522337360788-8b13dee7a37e`
+- root `photo-1595476108010-b4d1f102b1b1`
+- gloss `photo-1634449571010-02389ed0f9b0`
+- cut `photo-1580618672591-eb180b1a973f`
+- short `photo-1599351431202-1e0f0137899a`
+- updo `photo-1626954079979-ec4f7b05e032`
+- gel `photo-1632345031435-8727f6897d53`
+- nailart `photo-1604654894610-df63bc536371`
+- pedicure `photo-1519415510236-718bdfcd89c8`
+- facial `photo-1616394584738-fc6e612e71b9`
+- brows `photo-1487412947147-5cebf100ffc2`
+- room `photo-1633681926022-84c23e8cb2d6`
+
+Photographer names are not recorded (unsplash.com is behind a bot check from this environment).
+
+**Verified (Chromium, 2026-12-02), all 38 checks passed:**
+- Balayage plus gel leaves at 1:00 pm and saves 50 min; balayage, cut, pedicure and gel leaves at 2:00 pm and saves 1 h 45 min.
+- The manicure is placed during the colour and the facial outside it.
+- No colour means no overlap and no patch-test box.
+- The first-colour 48 h rule works, and regular clients can book the next day.
+- A late start is blocked.
+- Form errors, the confirmation (with the patch-test date) and reset all work.
+- The mobile sheet opens.
+- Keyboard: skip link, and Enter adds a service.
+- No overflow from 320 to 1440 px; no external requests or console errors.
+- **Performance** (throttled): LCP 0.8 s on a 390 px phone and 1.0 s at 1440 px, CLS 0.
+
+**Not checked:** Safari, screen readers, real devices. No independent review.
+
+**Open item:** the planner assumes the beauty room is free. A real build would read both rooms' diaries from the salon's booking app.

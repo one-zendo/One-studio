@@ -5,184 +5,128 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
 <title>Little Swatch Hair &amp; Beauty · Marda Loop, Calgary (One Studio concept)</title>
-<meta name="description" content="Little Swatch is a four-chair hair and beauty salon in Marda Loop, Calgary. Try a colour on in the mirror, then drop your appointment into the salon's book. Fictional business: a One Studio portfolio concept.">
-<meta name="theme-color" content="#ecdde0">
+<meta name="description" content="Little Swatch is a hair and beauty salon in Marda Loop, Calgary, with a hair chair and a beauty room. Plan a visit and we fit your nails or pedicure into your colour's processing time. Fictional business: a One Studio portfolio concept.">
+<meta name="theme-color" content="#f7f1ec">
 <meta property="og:title" content="Little Swatch Hair &amp; Beauty · Marda Loop, Calgary">
-<meta property="og:description" content="Try it on before you book it. A One Studio portfolio concept.">
+<meta property="og:description" content="Two rooms, one visit. A One Studio portfolio concept.">
 <meta property="og:image" content="img/og.jpg">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preload" href="fonts/anybody.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/hankengrotesk.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="img/mirror.webp" as="image" type="image/webp" fetchpriority="high">
 <link rel="stylesheet" href="style.css">
 <script defer src="app.js"></script>
 </head>
 <body>
-<a class="skip" href="#mirror">Skip to the mirror</a>
+<a class="skip" href="#hair">Skip to the hair menu</a>
 
-<header class="bar">
-  <p class="bar-left">Hair &amp; beauty · Marda Loop</p>
-  <a class="wordmark" href="#mirror">Little Swatch</a>
-  <nav class="bar-right" aria-label="Sections">
-    <a href="#book">The book</a>
-    <a href="#salon">The salon</a>
-    <a href="tel:+14035550127">403-555-0127</a>
-  </nav>
+<header class="top">
+  <a class="wordmark" href="#main">Little Swatch</a>
+  <p class="top-meta">Hair &amp; beauty · 33rd Ave SW, Marda Loop · Tue–Sat</p>
+  <a class="top-call" href="tel:+14035550127">403-555-0127</a>
 </header>
+<p class="demo">Concept site for a <strong>fictional</strong> salon by One Studio. Booking is simulated; nothing you enter leaves this page. <a href="#about">About</a></p>
 
-<main>
-  <!-- ============ THE MIRROR ============ -->
-  <section class="stage" id="mirror" aria-labelledby="mirror-title">
-    <h1 id="mirror-title" class="stage-line">Try it on <em>before</em> you book it.</h1>
+<main id="main">
+  <div class="salon-floor">
 
-    <div class="stage-grid">
-      <fieldset class="technique" aria-describedby="tech-help">
-        <legend>Technique</legend>
-        <p id="tech-help" class="visually-hidden">Changes how the colour is applied in the mirror and which service we suggest.</p>
-        <div data-techniques></div>
-      </fieldset>
+    <!-- ========== HAIR CHAIR ========== -->
+    <section class="room room-hair" id="hair" aria-labelledby="hair-title">
+      <header class="room-head">
+        <p class="room-kicker"><span class="dot hair" aria-hidden="true"></span>Room one</p>
+        <h1 id="hair-title" class="room-title">The hair chair</h1>
+        <p class="room-sub">Cut, colour and styling with Mel, Jo or Sasha. While you sit for colour, the beauty room can do your hands and feet at the same time.</p>
+      </header>
+      <ul class="menu" role="list" data-menu="hair"></ul>
+    </section>
 
-      <figure class="glass" aria-labelledby="glass-cap">
-        <div class="frame" data-frame>
-          <img class="before" src="img/mirror.webp" srcset="img/mirror-600.webp 600w, img/mirror.webp 900w" sizes="(max-width: 700px) 82vw, 460px" width="900" height="1125" alt="" fetchpriority="high">
-          <canvas class="after" width="900" height="1125" data-canvas role="img" aria-label="The same hair, recoloured with your chosen shade."></canvas>
-          <div class="divider" data-divider aria-hidden="true"><span>Before</span><span>After</span></div>
-          <input class="compare" type="range" min="0" max="100" value="38" data-compare aria-label="Compare before and after: drag to reveal more of the original hair">
+    <!-- ========== YOUR VISIT (the spine) ========== -->
+    <aside class="visit" id="visit" aria-labelledby="visit-title">
+      <div class="visit-inner">
+        <button type="button" class="visit-toggle" data-visit-toggle aria-expanded="false" aria-controls="visit-body">
+          <span class="vt-label">Your visit</span>
+          <span class="vt-sum" data-vt-sum>Add a service</span>
+          <span class="vt-arrow" aria-hidden="true">▲</span>
+        </button>
+        <div class="visit-body" id="visit-body">
+          <h2 id="visit-title" class="visit-title">Your visit</h2>
+          <p class="visit-sub">Pick from both rooms. We do your hands and feet while you sit for colour, so you leave sooner.</p>
+
+          <div class="when">
+            <label class="when-f">Day
+              <select data-day></select>
+            </label>
+            <label class="when-f">Arrive
+              <select data-start></select>
+            </label>
+          </div>
+          <label class="first" data-first-wrap hidden><input type="checkbox" data-first checked> First colour with us, or more than six months since your last <span>(needs a patch test 48 h before)</span></label>
+
+          <div class="timeline-wrap">
+            <div class="lanes-head" aria-hidden="true"><span>Hair chair</span><span>Beauty room</span></div>
+            <div class="timeline" data-timeline role="img" aria-label="Your visit timeline"></div>
+            <p class="empty" data-empty>Tap <b>Add</b> on anything in either room. Try a colour and a manicure together.</p>
+          </div>
+
+          <dl class="totals" data-totals>
+            <div><dt>Leave at</dt><dd data-leave>–</dd></div>
+            <div><dt>Time saved</dt><dd data-saved>–</dd></div>
+            <div><dt>Estimate</dt><dd data-total>–</dd></div>
+          </dl>
+          <p class="warn" data-warn hidden></p>
+
+          <form class="book" id="book" novalidate hidden>
+            <label class="bf">Name<input id="b-name" type="text" maxlength="50" autocomplete="off" aria-describedby="b-name-err"></label>
+            <p class="error" id="b-name-err" hidden>Please add your name.</p>
+            <label class="bf">Mobile<input id="b-phone" type="tel" inputmode="tel" maxlength="20" autocomplete="off" placeholder="403-555-0100" aria-describedby="b-phone-err"></label>
+            <p class="error" id="b-phone-err" hidden>Please enter a 10-digit number.</p>
+            <button type="submit" class="go">Request this visit</button>
+            <p class="fine">Demo: nothing is booked, sent or saved.</p>
+          </form>
+          <button type="button" class="go" data-open-book disabled>Book this visit</button>
+
+          <div class="done" data-done hidden tabindex="-1">
+            <p class="kicker">Request received · demo</p>
+            <h3 data-done-title>See you soon.</h3>
+            <p data-done-text></p>
+            <p class="fine">In a real booking the salon would text to confirm. Nothing was sent or saved.</p>
+            <button type="button" class="txt" data-again>Plan another visit</button>
+          </div>
         </div>
-        <figcaption id="glass-cap" class="glass-cap">Preview on a stock photo. A guide to the shade, not a promise for your hair.</figcaption>
-      </figure>
+      </div>
+    </aside>
 
-      <aside class="ticket" aria-live="polite" aria-labelledby="look-name">
-        <p class="t-kicker">Your look</p>
-        <h2 id="look-name" data-look-name>Honey balayage</h2>
-        <dl class="t-facts">
-          <div><dt>Service</dt><dd data-look-service>Balayage</dd></div>
-          <div><dt>In the chair</dt><dd data-look-time>3¼–3¾ hours</dd></div>
-          <div><dt>From</dt><dd data-look-price>$220–265</dd></div>
-          <div><dt>With</dt><dd data-look-who>Mel, Jo or Sasha</dd></div>
+    <!-- ========== BEAUTY ROOM ========== -->
+    <section class="room room-beauty" id="beauty" aria-labelledby="beauty-title">
+      <header class="room-head">
+        <p class="room-kicker"><span class="dot beauty" aria-hidden="true"></span>Room two</p>
+        <h2 id="beauty-title" class="room-title">The beauty room</h2>
+        <p class="room-sub">Nails, pedicures, brows and skin with Dani, in the quiet room at the back. Manicures and pedicures can happen while you sit for colour.</p>
+      </header>
+      <ul class="menu" role="list" data-menu="beauty"></ul>
+    </section>
+  </div>
+
+  <!-- ========== THE SALON ========== -->
+  <section class="about" id="about" aria-labelledby="about-title">
+    <img class="about-photo" src="img/s-room-1800.webp" srcset="img/s-room-900.webp 900w, img/s-room-1800.webp 1800w" sizes="100vw" width="1800" height="771" loading="lazy" alt="A bright salon with round mirrors, black styling chairs, a brick wall and a central aisle.">
+    <div class="about-grid">
+      <h2 id="about-title" class="about-title">Little Swatch</h2>
+      <div>
+        <p class="about-lead">Four people, two rooms, one street in Marda Loop. Mel does colour, Jo does cuts and grey blending, Sasha does cuts and event hair, and Dani runs the beauty room. <span class="fine">(Fictional team.)</span></p>
+        <dl class="facts">
+          <div><dt>Open</dt><dd>Tue–Wed 9–6 · Thu–Fri 9–8 · Sat 9–4</dd></div>
+          <div><dt>Find us</dt><dd>33rd Avenue SW, Marda Loop <span class="fine">(fictional address)</span> · street level, step-free</dd></div>
+          <div><dt>Call</dt><dd><a href="tel:+14035550127">403-555-0127</a></dd></div>
+          <div><dt>Patch tests</dt><dd>New colour clients: a free five-minute test at least 48 hours before. The planner won't offer anything sooner.</dd></div>
+          <div><dt>Cancelling</dt><dd>Text 24 hours ahead and there's no charge.</dd></div>
         </dl>
-        <p class="t-note" data-look-note></p>
-        <label class="t-len">Your hair length
-          <select data-length>
-            <option value="short">Short</option>
-            <option value="shoulder">Shoulder</option>
-            <option value="long" selected>Long</option>
-            <option value="xl">Extra long</option>
-          </select>
-        </label>
-        <a class="t-go" href="#book" data-take-look>Put it in the book ↓</a>
-      </aside>
-    </div>
-
-    <fieldset class="fan" aria-label="Shade">
-      <legend class="visually-hidden">Shade</legend>
-      <div class="fan-ring" data-shades></div>
-    </fieldset>
-    <p class="fan-hint">Pick a shade from the ring. Drag the line across the mirror to compare.</p>
-  </section>
-
-  <!-- ============ THE BOOK ============ -->
-  <section class="book" id="book" aria-labelledby="book-title">
-    <div class="book-head">
-      <h2 id="book-title" class="book-title">The book</h2>
-      <p class="book-sub">This is the salon's real week, one column per chair. Grey is taken. Your appointment is the coloured block: drop it into a gap.</p>
-    </div>
-
-    <div class="book-controls">
-      <label class="ctl">Service
-        <select data-service></select>
-      </label>
-      <fieldset class="ctl first" data-first hidden>
-        <legend>First colour with us (or more than six months)?</legend>
-        <label class="yn"><input type="radio" name="first" value="yes" checked><span>Yes</span></label>
-        <label class="yn"><input type="radio" name="first" value="no"><span>No</span></label>
-      </fieldset>
-      <p class="your-block" aria-live="polite"><i data-swatch-chip></i><span data-block-label>Balayage · 3¾ hours</span></p>
-    </div>
-
-    <div class="days" role="tablist" aria-label="Day" data-days></div>
-    <p class="patch-rule" data-patch-rule hidden></p>
-
-    <div class="sheet-wrap">
-      <div class="sheet" data-sheet role="group" aria-label="Appointment book"></div>
-    </div>
-
-    <form class="pencil" id="pencil" novalidate hidden>
-      <p class="pencil-line" data-pencil-line></p>
-      <p class="patch" data-patch hidden></p>
-      <div class="pencil-fields">
-        <label class="ctl">Name<input id="p-name" type="text" maxlength="50" autocomplete="off" aria-describedby="p-name-err"></label>
-        <label class="ctl">Mobile<input id="p-phone" type="tel" inputmode="tel" maxlength="20" autocomplete="off" placeholder="403-555-0100" aria-describedby="p-phone-err"></label>
-        <button type="submit" class="pencil-go">Pencil it in</button>
-      </div>
-      <p class="error" id="p-name-err" hidden>Please add your name.</p>
-      <p class="error" id="p-phone-err" hidden>Please enter a 10-digit mobile number.</p>
-      <p class="fine">Demo: nothing is booked, sent or saved. Use a made-up name and number.</p>
-    </form>
-
-    <div class="inked" data-inked hidden tabindex="-1">
-      <p class="t-kicker">Request received · demo</p>
-      <h3 data-inked-title>Pencilled in.</h3>
-      <p data-inked-text></p>
-      <p>In a real booking the salon would text to confirm. <strong>This is a demo: nothing was sent or saved.</strong></p>
-      <p class="inked-actions"><button type="button" class="txt" data-ics>Add to calendar</button><button type="button" class="txt" data-again>Book something else</button></p>
-    </div>
-  </section>
-
-  <!-- ============ THE SALON ============ -->
-  <section class="salon" id="salon" aria-labelledby="salon-title">
-    <h2 id="salon-title" class="salon-title">The salon</h2>
-    <div class="salon-grid">
-      <figure class="plan">
-        <svg viewBox="0 0 600 420" role="img" aria-labelledby="plan-t plan-d">
-          <title id="plan-t">Floor plan of Little Swatch</title>
-          <desc id="plan-d">A long room with the front window on 33rd Avenue. Three styling chairs line the left wall, two wash basins sit at the back, the beauty room is at the back right, and the front desk is by the door.</desc>
-          <rect x="20" y="20" width="560" height="360" rx="6" class="wall"/>
-          <line x1="140" y1="380" x2="460" y2="380" class="window"/>
-          <text x="300" y="404" class="street">33rd Avenue SW · window</text>
-          <path d="M470 380 A40 40 0 0 1 510 340" class="door"/><text x="520" y="372" class="lbl">Door</text>
-          <rect x="400" y="300" width="70" height="34" rx="4" class="desk"/><text x="435" y="322" class="lbl c">Desk</text>
-          <g class="station" data-station="mel"><rect x="20" y="60" width="16" height="64" class="mirror"/><circle cx="70" cy="92" r="20" class="chair"/><text x="70" y="97" class="num">1</text><text x="102" y="97" class="lbl">Mel</text></g>
-          <g class="station" data-station="jo"><rect x="20" y="150" width="16" height="64" class="mirror"/><circle cx="70" cy="182" r="20" class="chair"/><text x="70" y="187" class="num">2</text><text x="102" y="187" class="lbl">Jo</text></g>
-          <g class="station" data-station="sasha"><rect x="20" y="240" width="16" height="64" class="mirror"/><circle cx="70" cy="272" r="20" class="chair"/><text x="70" y="277" class="num">3</text><text x="102" y="277" class="lbl">Sasha</text></g>
-          <rect x="220" y="20" width="60" height="36" rx="18" class="basin"/><rect x="300" y="20" width="60" height="36" rx="18" class="basin"/><text x="290" y="78" class="lbl c">Wash basins</text>
-          <rect x="420" y="20" width="160" height="150" class="room"/><text x="500" y="90" class="lbl c">Beauty room</text>
-          <g class="station" data-station="dani"><circle cx="500" cy="124" r="20" class="chair"/><text x="500" y="129" class="num">4</text><text x="500" y="160" class="lbl c">Dani</text></g>
-          <rect x="230" y="200" width="140" height="18" rx="3" class="shelf"/><text x="300" y="240" class="lbl c">Products &amp; coffee</text>
-        </svg>
-        <figcaption class="fine">Drawn for this concept; the salon is fictional.</figcaption>
-      </figure>
-
-      <div class="salon-text">
-        <ol class="people" role="list">
-          <li><b>1 · Mel</b> Colour, balayage and colour correction.</li>
-          <li><b>2 · Jo</b> Cuts, curly cuts and grey blending.</li>
-          <li><b>3 · Sasha</b> Cuts, blowouts and event hair.</li>
-          <li><b>4 · Dani</b> Brows, lashes, nails and facials, in the quiet room at the back.</li>
-        </ol>
-        <p class="fine">Fictional names and roles.</p>
-        <p class="hours"><b>Open</b> Tue–Wed 9–6 · Thu–Fri 9–8 · Sat 9–4. Closed Sun &amp; Mon.</p>
-        <p class="hours"><b>Find us</b> on 33rd Avenue SW in Marda Loop <span class="fine">(fictional address)</span>. Street level, step-free, two-hour parking on the avenue. <a href="tel:+14035550127">403-555-0127</a> · <a href="https://www.openstreetmap.org/search?query=Marda%20Loop%2C%20Calgary" target="_blank" rel="noopener">Map<span class="visually-hidden"> of Marda Loop (opens in a new tab)</span></a></p>
-        <details class="drawer"><summary>Price list</summary><div class="price-book" data-price-book></div><p class="fine">Hair prices are for short hair and include a wash and blow-dry.</p></details>
-        <details class="drawer"><summary>Patch tests and cancelling</summary>
-          <p>Some people react to hair dye, and a reaction can take up to 48 hours to show. New colour clients, or anyone whose last colour was more than six months ago, drop in for a free five-minute patch test at least 48 hours before. The book won't offer you anything sooner.</p>
-          <p>Text us 24 hours ahead to cancel and there's no charge. Late cancellations for colour are charged 50%.</p>
-        </details>
       </div>
     </div>
-
-    <ul class="reel" role="list" aria-label="Photos">
-      <li><img src="img/team-800.webp" width="800" height="450" loading="lazy" alt="Three smiling stylists posing with scissors and round brushes."></li>
-      <li><img src="img/wash-480.webp" width="480" height="600" loading="lazy" alt="A stylist washing a client's hair at a basin."></li>
-      <li><img src="img/curls-400.webp" width="400" height="400" loading="lazy" alt="Full, defined natural curls."></li>
-      <li><img src="img/updo-400.webp" width="400" height="400" loading="lazy" alt="A stylist pinning an updo."></li>
-      <li><img src="img/nails-400.webp" width="400" height="400" loading="lazy" alt="Gel nails in lilac, white and silver."></li>
-    </ul>
   </section>
 </main>
 
 <footer class="foot">
-  <p><b>Concept site.</b> Little Swatch is a fictional business created by One Studio for its portfolio. Address, 555 phone number, team, prices, hours and the appointment book are illustrative. The mirror recolours a stock photo; it is a guide, not a consultation. Booking is simulated: nothing is sent, stored or tracked. Photos: Unsplash Licence. Type: Anybody and Hanken Grotesk (SIL OFL).</p>
+  <p><b>Concept site.</b> Little Swatch is a fictional business created by One Studio for its portfolio. Address, 555 phone number, team, prices, timings and availability are illustrative; processing times vary by hair. Booking is simulated: nothing is sent, stored or tracked. Photos: Unsplash Licence. Type: Anybody and Hanken Grotesk (SIL OFL).</p>
   <p><a href="../little-swatch.html">← Case study</a> · <a href="../../index.html">One Studio home</a></p>
 </footer>
 </body>
