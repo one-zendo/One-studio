@@ -1,0 +1,295 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Zendo Grooming · Three website ideas (One Studio sample)</title>
+<meta name="description" content="One business, three website styles: warm and playful, calm and premium, bold and modern. Zendo Grooming is a made-up business used as a One Studio sample.">
+<meta name="theme-color" content="#ffffff">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+:focus-visible{outline:3px solid #2f6fdb;outline-offset:2px}
+
+/* One Studio switcher bar */
+.os-bar{position:sticky;top:0;z-index:20;background:#fff;color:#191919;border-bottom:1px solid #e6e4de;padding:10px 14px;display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;justify-content:space-between;font-size:14px}
+.os-bar p{margin:0;line-height:1.35}
+.os-bar small{display:block;color:#5f5e5a;font-size:12px}
+.os-switch{display:flex;gap:4px;background:#f1efe8;border-radius:999px;padding:4px}
+.os-switch button{font:inherit;font-size:13px;border:0;background:transparent;color:#191919;padding:8px 14px;border-radius:999px;cursor:pointer;min-height:36px}
+.os-switch button[aria-pressed="true"]{background:#191919;color:#fff}
+.style{display:none}
+.style.on{display:block}
+.note{font-size:12px;opacity:.75}
+
+/* ---------- Warm and playful ---------- */
+.warm{background:#fff6ec;color:#4a1b0c;font-family:ui-rounded,"SF Pro Rounded","Nunito","Trebuchet MS",system-ui,sans-serif}
+.warm .w-wrap{max-width:1040px;margin:0 auto;padding:0 18px}
+.warm header{display:flex;justify-content:space-between;align-items:center;padding:16px 0}
+.warm .w-logo{font-size:22px;font-weight:800;letter-spacing:-.5px}
+.warm .w-logo span{color:#d85a30}
+.warm .w-call{font-size:14px;text-decoration:none;background:#fff;border-radius:999px;padding:8px 14px;border:2px solid #f5c4b3}
+.warm .w-hero{display:grid;gap:22px;align-items:center;padding:10px 0 34px}
+.warm .w-hero h1{font-size:clamp(38px,9vw,64px);line-height:1;margin:0 0 14px;letter-spacing:-1.5px}
+.warm .w-hero p{font-size:18px;line-height:1.5;margin:0 0 22px;max-width:30ch}
+.warm .w-photo{border-radius:999px 999px 28px 28px;overflow:hidden;background:#f5c4b3;aspect-ratio:4/5;max-width:420px;justify-self:center;width:100%}
+.warm .w-photo img{width:100%;height:100%;object-fit:cover}
+.warm .w-btn{display:inline-block;background:#d85a30;color:#fff;text-decoration:none;font-weight:700;font-size:18px;padding:15px 26px;border-radius:999px}
+.warm .w-chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.warm .w-chips span{background:#fff;border-radius:999px;padding:6px 12px;font-size:14px}
+.warm section{padding:30px 0}
+.warm h2{font-size:30px;margin:0 0 18px;letter-spacing:-.5px}
+.warm .w-services{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.warm .w-card{background:#fff;border-radius:24px;padding:18px 20px;border:2px solid #fae0d4}
+.warm .w-card h3{margin:0 0 4px;font-size:19px}
+.warm .w-card p{margin:0;font-size:15px;line-height:1.45;color:#712b13}
+.warm .w-price{display:inline-block;margin-top:10px;background:#fff6ec;border-radius:999px;padding:4px 12px;font-weight:700}
+.warm .w-reviews{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.warm blockquote{margin:0;background:#f5c4b3;border-radius:24px 24px 24px 6px;padding:18px 20px;font-size:17px;line-height:1.45}
+.warm cite{display:block;margin-top:8px;font-style:normal;font-size:14px;color:#712b13}
+.warm .w-info{background:#4a1b0c;color:#fff6ec;border-radius:28px;padding:26px 22px;display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+.warm .w-info h3{margin:0 0 6px;font-size:16px;color:#f5c4b3}
+.warm .w-info p{margin:0;line-height:1.55}
+.warm footer{padding:30px 0 90px;font-size:14px;text-align:center}
+
+/* ---------- Calm and premium ---------- */
+.calm{background:#f4f2ec;color:#2c2c2a;font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
+.calm .c-serif{font-family:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;font-weight:400}
+.calm .c-wrap{max-width:980px;margin:0 auto;padding:0 22px}
+.calm header{text-align:center;padding:26px 0 18px;border-bottom:1px solid #d3d1c7}
+.calm .c-logo{font-size:20px;letter-spacing:6px;text-transform:uppercase}
+.calm .c-logo small{display:block;font-family:system-ui,sans-serif;letter-spacing:2px;font-size:11px;color:#5f5e5a;margin-top:6px}
+.calm .c-hero{text-align:center;padding:46px 0 30px}
+.calm .c-hero h1{font-size:clamp(34px,7vw,56px);line-height:1.12;margin:0 auto 16px;max-width:16ch}
+.calm .c-hero p{font-size:17px;line-height:1.65;color:#5f5e5a;margin:0 auto 26px;max-width:38ch}
+.calm .c-btn{display:inline-block;border:1px solid #085041;color:#085041;text-decoration:none;padding:14px 28px;font-size:16px;letter-spacing:.5px;background:transparent}
+.calm .c-btn.solid{background:#085041;color:#f4f2ec}
+.calm .c-photo{margin:0 auto;max-width:980px}
+.calm .c-photo img{width:100%;aspect-ratio:3/2;object-fit:cover}
+.calm section{padding:46px 0;border-bottom:1px solid #d3d1c7}
+.calm h2{font-size:30px;text-align:center;margin:0 0 26px}
+.calm .c-list{max-width:620px;margin:0 auto;padding:0;list-style:none}
+.calm .c-list li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;align-items:baseline;padding:14px 0;border-top:1px solid #d3d1c7}
+.calm .c-list .dots{display:none}
+.calm .c-list li>span:last-child{white-space:nowrap}
+.calm .c-list small{display:block;color:#5f5e5a;font-size:14px;margin-top:2px}
+.calm .c-quote{text-align:center;max-width:34ch;margin:0 auto}
+.calm .c-quote p{font-size:clamp(24px,5vw,32px);line-height:1.35;margin:0 0 12px}
+.calm .c-quote cite{font-style:normal;font-size:14px;color:#5f5e5a}
+.calm .c-info{display:grid;gap:26px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));text-align:center}
+.calm .c-info h3{font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#0f6e56;margin:0 0 8px;font-weight:500}
+.calm .c-info p{margin:0;line-height:1.7}
+.calm footer{text-align:center;padding:40px 0 90px;font-size:14px;color:#5f5e5a}
+
+/* ---------- Bold and modern ---------- */
+.bold{overflow-x:hidden;background:#111;color:#fff;font-family:"Helvetica Neue",Arial,system-ui,sans-serif}
+.bold .b-wrap{max-width:1080px;margin:0 auto;padding:0 16px}
+.bold header{display:flex;justify-content:space-between;align-items:center;padding:14px 0;border-bottom:2px solid #fff}
+.bold .b-logo{font-weight:900;font-size:22px;letter-spacing:-1px;text-transform:uppercase}
+.bold .b-book-sm{background:#fac775;color:#111;text-decoration:none;font-weight:800;padding:9px 14px;text-transform:uppercase;font-size:13px}
+.bold .b-hero{display:grid;gap:24px;padding:28px 0 36px;align-items:end}
+.bold .b-hero h1{font-size:clamp(56px,16vw,128px);line-height:.88;margin:0;letter-spacing:-3px;text-transform:uppercase;font-weight:900}
+.bold .b-hero h1 em{font-style:normal;color:#fac775}
+.bold .b-hero p{font-size:18px;line-height:1.45;color:#d3d1c7;margin:16px 0 22px;max-width:30ch}
+.bold .b-btn{display:block;text-align:center;background:#fac775;color:#111;text-decoration:none;font-weight:900;font-size:18px;padding:18px;text-transform:uppercase;letter-spacing:.5px}
+.bold .b-photo{position:relative;margin:0 10px 10px 0}
+.bold .b-photo::after{content:"";position:absolute;inset:10px -10px -10px 10px;border:3px solid #fac775;z-index:0}
+.bold .b-photo img{position:relative;z-index:1;width:100%;aspect-ratio:4/5;object-fit:cover}
+.bold .b-strip{background:#fac775;color:#111;font-weight:900;text-transform:uppercase;letter-spacing:1px;padding:12px 0;overflow:hidden;white-space:nowrap;font-size:15px}
+.bold section{padding:38px 0}
+.bold .b-label{font-size:12px;letter-spacing:3px;text-transform:uppercase;color:#fac775;margin:0 0 10px;font-weight:700}
+.bold h2{font-size:clamp(34px,8vw,56px);line-height:.95;margin:0 0 22px;text-transform:uppercase;letter-spacing:-1.5px;font-weight:900}
+.bold .b-grid{display:grid;gap:0;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));border-top:1px solid #444441;border-left:1px solid #444441}
+.bold .b-tile{border-right:1px solid #444441;border-bottom:1px solid #444441;background:#111;padding:18px 16px;min-height:120px;display:flex;flex-direction:column;justify-content:space-between}
+.bold .b-tile h3{margin:0;font-size:16px;text-transform:uppercase;letter-spacing:.5px}
+.bold .b-tile p{margin:6px 0 0;color:#b4b2a9;font-size:14px;line-height:1.4}
+.bold .b-tile strong{font-size:30px;font-weight:900;margin-top:14px}
+.bold .b-rev{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.bold .b-rev figure{margin:0;border-left:4px solid #fac775;padding:4px 0 4px 16px}
+.bold .b-rev blockquote{margin:0;font-size:20px;line-height:1.35;font-weight:700}
+.bold .b-rev figcaption{margin-top:8px;color:#b4b2a9;font-size:14px}
+.bold .b-info{display:grid;gap:2px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));background:#444441;border:2px solid #444441}
+.bold .b-info div{background:#111;padding:18px 16px}
+.bold .b-info h3{margin:0 0 8px;font-size:12px;letter-spacing:3px;text-transform:uppercase;color:#fac775}
+.bold .b-info p{margin:0;line-height:1.6}
+.bold footer{padding:30px 0 90px;color:#888780;font-size:14px}
+
+/* Sticky book button on phones (all styles) */
+.dock{position:fixed;left:12px;right:12px;bottom:12px;z-index:15;display:none}
+.dock a{display:block;text-align:center;text-decoration:none;font-weight:700;padding:15px;font-size:17px}
+body[data-style="warm"] .dock a{background:#d85a30;color:#fff;border-radius:999px}
+body[data-style="calm"] .dock a{background:#085041;color:#f4f2ec}
+body[data-style="bold"] .dock a{background:#fac775;color:#111;text-transform:uppercase;font-weight:900}
+
+/* Sample booking notice */
+.toast{position:fixed;left:50%;bottom:84px;transform:translateX(-50%);z-index:30;background:#191919;color:#fff;padding:12px 16px;border-radius:12px;font-size:14px;max-width:min(92vw,420px);line-height:1.4;display:none}
+.toast.show{display:block}
+
+@media (min-width:760px){
+  .warm .w-hero{grid-template-columns:1.1fr .9fr}
+  .bold .b-hero{grid-template-columns:1.2fr .8fr}
+}
+@media (max-width:759px){.dock{display:block}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body data-style="warm">
+<a class="sr" href="#site">Skip to the website</a>
+
+<div class="os-bar" role="region" aria-label="One Studio preview controls">
+  <p><strong>Three website ideas for <span data-f="name"></span></strong><small>A One Studio sample. Zendo is a made-up business; reviews and prices are samples.</small></p>
+  <div class="os-switch" role="group" aria-label="Choose a style">
+    <button type="button" data-style="warm" aria-pressed="true">Warm</button>
+    <button type="button" data-style="calm" aria-pressed="false">Calm</button>
+    <button type="button" data-style="bold" aria-pressed="false">Bold</button>
+  </div>
+</div>
+
+<!-- Business details: personalizing a preview means changing only this block. -->
+<script type="application/json" id="details">
+{
+  "name": "Zendo Grooming",
+  "short": "Zendo",
+  "area": "Northwest Calgary",
+  "address": "123 Sample Street NW, Calgary",
+  "phone": "403-555-0142",
+  "phoneLink": "tel:+14035550142",
+  "hours": ["Tuesday to Saturday, 9 am to 5 pm", "Closed Sunday and Monday"],
+  "booking": "Book online in under a minute, or call us.",
+  "services": [
+    {"name": "Full groom, small dogs", "desc": "Bath, haircut, nails, ears and a fluffy dry.", "price": "from $75"},
+    {"name": "Full groom, large dogs", "desc": "Everything in a full groom, with extra time and care.", "price": "from $95"},
+    {"name": "Bath and tidy", "desc": "Bath, blow-dry, nails and a light face and paw tidy.", "price": "from $55"},
+    {"name": "Nail trim", "desc": "Quick, calm and walk-in friendly.", "price": "$15"},
+    {"name": "Puppy's first groom", "desc": "A short, gentle visit to make grooming feel normal.", "price": "$45"}
+  ],
+  "reviews": [
+    {"text": "Our nervous rescue came home calm and looking amazing.", "who": "Sample review, Maya"},
+    {"text": "Patient, kind and thorough. You can tell they love dogs.", "who": "Sample review, Daniel"},
+    {"text": "Booking took seconds and the cut was exactly what we asked for.", "who": "Sample review, Priya"}
+  ],
+  "rating": "5.0"
+}
+</script>
+
+<div id="site">
+
+<!-- Warm and playful -->
+<div class="style warm on" id="style-warm" aria-label="Warm and playful style">
+  <div class="w-wrap">
+    <header>
+      <div class="w-logo" data-f="short"></div>
+      <a class="w-call" data-href="phoneLink">Call <span data-f="phone"></span></a>
+    </header>
+    <div class="w-hero">
+      <div>
+        <h1>Happy dogs, fresh cuts.</h1>
+        <p>Gentle, unhurried grooming in <span data-f="area"></span>. Your dog gets our full attention, every visit.</p>
+        <a class="w-btn" href="#book" data-book>Book a groom</a>
+        <div class="w-chips"><span>★ <span data-f="rating"></span> sample rating</span><span>One dog at a time</span><span>Puppy friendly</span></div>
+      </div>
+      <div class="w-photo"><img src="img/samoyed-760.webp" width="760" height="950" alt="A fluffy white Samoyed smiling against a pink wall"></div>
+    </div>
+  </div>
+  <section><div class="w-wrap"><h2>Services and prices</h2><div class="w-services" data-list="services-warm"></div></div></section>
+  <section><div class="w-wrap"><h2>What owners say</h2><div class="w-reviews" data-list="reviews-warm"></div></div></section>
+  <section><div class="w-wrap"><div class="w-info">
+    <div><h3>Hours</h3><p data-f="hours"></p></div>
+    <div><h3>Find us</h3><p><span data-f="address"></span><br><span data-f="area"></span></p></div>
+    <div><h3>Booking</h3><p data-f="booking"></p></div>
+  </div></div></section>
+  <footer><div class="w-wrap"><span data-f="name"></span> · <a data-href="phoneLink"><span data-f="phone"></span></a><p class="note">Sample website by One Studio.</p></div></footer>
+</div>
+
+<!-- Calm and premium -->
+<div class="style calm" id="style-calm" aria-label="Calm and premium style">
+  <header><div class="c-logo c-serif"><span data-f="short"></span><small>Grooming · <span data-f="area"></span></small></div></header>
+  <div class="c-wrap c-hero">
+    <h1 class="c-serif">Quiet, careful grooming, one dog at a time.</h1>
+    <p>A calm room, no rush and no crates. Just a groomer who takes the time your dog deserves.</p>
+    <a class="c-btn solid" href="#book" data-book>Book an appointment</a>
+  </div>
+  <figure class="c-photo" style="margin-top:0"><img src="img/bath-1200.webp" width="1200" height="800" loading="lazy" alt="A golden retriever being gently brushed after a bath"></figure>
+  <section><div class="c-wrap"><h2 class="c-serif">Services</h2><ul class="c-list" data-list="services-calm"></ul></div></section>
+  <section><div class="c-wrap" data-list="reviews-calm"></div></section>
+  <section><div class="c-wrap c-info">
+    <div><h3>Hours</h3><p data-f="hours"></p></div>
+    <div><h3>Visit</h3><p><span data-f="address"></span></p></div>
+    <div><h3>Contact</h3><p><a data-href="phoneLink"><span data-f="phone"></span></a></p></div>
+  </div></section>
+  <footer><div class="c-wrap"><a class="c-btn" href="#book" data-book>Book an appointment</a><p class="note">Sample website by One Studio.</p></div></footer>
+</div>
+
+<!-- Bold and modern -->
+<div class="style bold" id="style-bold" aria-label="Bold and modern style">
+  <div class="b-wrap">
+    <header><div class="b-logo" data-f="short"></div><a class="b-book-sm" href="#book" data-book>Book</a></header>
+    <div class="b-hero">
+      <div>
+        <h1>Fresh.<br>Clean.<br><em>Done.</em></h1>
+        <p>Sharp cuts and happy dogs in <span data-f="area"></span>. Book your spot in seconds.</p>
+        <a class="b-btn" href="#book" data-book>Book your groom →</a>
+      </div>
+      <div class="b-photo"><img src="img/schnauzer-1100.webp" width="1100" height="1375" alt="A schnauzer with a fresh cut against a bright yellow wall"></div>
+    </div>
+  </div>
+  <div class="b-strip" aria-hidden="true">Full grooms · Baths · Nails · Puppy grooms · Full grooms · Baths · Nails · Puppy grooms</div>
+  <section><div class="b-wrap"><p class="b-label">Prices</p><h2>Pick your groom</h2><div class="b-grid" data-list="services-bold"></div></div></section>
+  <section><div class="b-wrap"><p class="b-label">★ <span data-f="rating"></span> sample rating</p><h2>Dogs love it</h2><div class="b-rev" data-list="reviews-bold"></div></div></section>
+  <section><div class="b-wrap"><div class="b-info">
+    <div><h3>Hours</h3><p data-f="hours"></p></div>
+    <div><h3>Where</h3><p data-f="address"></p></div>
+    <div><h3>Call</h3><p><a data-href="phoneLink"><span data-f="phone"></span></a></p></div>
+  </div></div></section>
+  <footer><div class="b-wrap"><span data-f="name"></span><p class="note">Sample website by One Studio.</p></div></footer>
+</div>
+
+</div>
+
+<div class="dock"><a href="#book" data-book>Book now</a></div>
+<div class="toast" id="toast" role="status" aria-live="polite">On your real site, this button opens your own booking app (or calls you).</div>
+
+<script>
+(function(){
+  var d = JSON.parse(document.getElementById('details').textContent);
+  function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+  document.querySelectorAll('[data-f]').forEach(function(el){
+    var v = d[el.getAttribute('data-f')];
+    el.innerHTML = Array.isArray(v) ? v.map(esc).join('<br>') : esc(v);
+  });
+  document.querySelectorAll('[data-href]').forEach(function(el){ el.setAttribute('href', d[el.getAttribute('data-href')]); });
+  var S = d.services, R = d.reviews, out = {};
+  out['services-warm'] = S.map(function(s){return '<div class="w-card"><h3>'+esc(s.name)+'</h3><p>'+esc(s.desc)+'</p><span class="w-price">'+esc(s.price)+'</span></div>';}).join('');
+  out['services-calm'] = S.map(function(s){return '<li><span>'+esc(s.name)+'<small>'+esc(s.desc)+'</small></span><span class="dots"></span><span>'+esc(s.price)+'</span></li>';}).join('');
+  out['services-bold'] = S.map(function(s){return '<div class="b-tile"><div><h3>'+esc(s.name)+'</h3><p>'+esc(s.desc)+'</p></div><strong>'+esc(s.price)+'</strong></div>';}).join('');
+  out['reviews-warm'] = R.map(function(r){return '<blockquote>“'+esc(r.text)+'”<cite>'+esc(r.who)+'</cite></blockquote>';}).join('');
+  out['reviews-calm'] = '<div class="c-quote"><p class="c-serif">“'+esc(R[1].text)+'”</p><cite>'+esc(R[1].who)+' · ★ '+esc(d.rating)+'</cite></div>';
+  out['reviews-bold'] = R.map(function(r){return '<figure><blockquote>“'+esc(r.text)+'”</blockquote><figcaption>'+esc(r.who)+'</figcaption></figure>';}).join('');
+  document.querySelectorAll('[data-list]').forEach(function(el){ el.innerHTML = out[el.getAttribute('data-list')] || ''; });
+
+  var buttons = document.querySelectorAll('.os-switch button');
+  function show(name){
+    if(!document.getElementById('style-'+name)) name = 'warm';
+    document.body.setAttribute('data-style', name);
+    document.querySelectorAll('.style').forEach(function(s){ s.classList.toggle('on', s.id === 'style-'+name); });
+    buttons.forEach(function(b){ b.setAttribute('aria-pressed', String(b.getAttribute('data-style') === name)); });
+    if(history.replaceState) history.replaceState(null, '', '#'+name);
+  }
+  buttons.forEach(function(b){ b.addEventListener('click', function(){ show(b.getAttribute('data-style')); window.scrollTo(0,0); }); });
+  show((location.hash || '#warm').slice(1));
+  window.addEventListener('hashchange', function(){ show(location.hash.slice(1)); });
+
+  var toast = document.getElementById('toast'), t;
+  document.querySelectorAll('[data-book]').forEach(function(a){
+    a.addEventListener('click', function(e){ e.preventDefault(); toast.classList.add('show'); clearTimeout(t); t = setTimeout(function(){ toast.classList.remove('show'); }, 3500); });
+  });
+})();
+</script>
+<noscript><p style="padding:20px">This preview needs JavaScript to show the three styles.</p></noscript>
+</body>
+</html>
