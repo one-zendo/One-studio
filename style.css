@@ -183,3 +183,4 @@ form .button{width:100%}
 .work-links a{min-height:44px;display:inline-flex;align-items:center}
 .work-note{padding-block:28px 56px;margin-top:0}
 @media (max-width:760px){.work-grid{grid-template-columns:1fr}}
+.pricecard.alt{background:#fff;border-color:var(--line)}
