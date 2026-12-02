@@ -164,3 +164,22 @@ form .button{width:100%}
 .contact h2{font-size:clamp(24px,3vw,32px);margin-top:1.6em}
 .contact .form-note{margin-top:0}
 #status{margin:14px 0 0}
+
+/* work page */
+.work-head{padding-block:clamp(36px,5vw,64px) clamp(20px,3vw,32px)}
+.work-head h1{font-size:clamp(36px,4.5vw,56px);margin-bottom:8px}
+.work-head p{margin:0;font-size:17px}
+.work-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,3vw,32px)}
+.work-card{border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:#fff;display:flex;flex-direction:column}
+.work-shot{display:block;border-bottom:1px solid var(--line);background:var(--surface)}
+.work-shot img{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top;transition:opacity var(--motion-fast) var(--ease)}
+.work-shot:hover img{opacity:.9}
+.work-body{padding:20px 22px 22px}
+.work-meta{font-size:13px;color:var(--muted);margin-bottom:6px}
+.work-body h2{font-size:24px;letter-spacing:-.035em;margin-bottom:6px}
+.work-body h2 a:hover{color:var(--blue)}
+.work-body p{color:var(--muted);margin-bottom:12px}
+.work-links{display:flex;gap:20px;flex-wrap:wrap;margin:0!important}
+.work-links a{min-height:44px;display:inline-flex;align-items:center}
+.work-note{padding-block:28px 56px;margin-top:0}
+@media (max-width:760px){.work-grid{grid-template-columns:1fr}}
