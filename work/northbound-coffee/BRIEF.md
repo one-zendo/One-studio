@@ -7,7 +7,7 @@ The founder asked: "Create a website for a coffee shop and add to portfolio." I 
 
 ## Ownership and review
 - Claude: planning, direction, design, build and technical QA, in one pass, following AGENTS.md and AI-WORKFLOW.md.
-- **No independent review has happened.** Targeted review by ChatGPT is available if the founder wants it.
+- **No independent review has happened.** A second opinion is optional if the founder wants one.
 
 ## Business as defined
 - **Name:** Northbound Coffee, a small coffee bar beside Sunnyside CTrain station (Red Line, northbound to Tuscany). Name check (web search, 2026-12-01): no "Northbound Coffee" found in Calgary. This is not a trademark search.
