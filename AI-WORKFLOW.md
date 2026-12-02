@@ -1,36 +1,34 @@
-# One Studio — AI coordination protocol 1.0
+# One Studio — Team workflow 2.0
 
 ## Purpose and authority
-Deliver original, commercially useful websites using a repeatable process, not repeatable visual templates. Founder approves commercial commitments, spending, publication and consequential scope changes. Existing approved design standards remain binding. No new spending without approval.
+Deliver original, commercially useful websites with a repeatable process, not repeatable visual templates, and grow recurring revenue. The founder approves commercial commitments, spending, contracts, payments and making a client site live. Existing design standards remain binding. No new spending without approval.
 
 ## Roles
-- ChatGPT: business strategy, offer, commercial procedures, prioritization, creative brief and selective independent review.
-- Grokbot: operations, verified research, project coordination, task queue, handoff preparation and readiness reports.
-- Claude: technical planning, original art direction, design, implementation, testing and delivery documentation.
-- Founder: approvals, client relationship, payments and final acceptance.
+- **Founder (Zee):** approves the weekly outreach batch, quotes outside the price list, agreements, payments, refunds, spending and go-live. Handles anything that legally needs a person.
+- **Grokbot (Studio Lead):** runs the business side: prospect research, outreach drafts and approved sends, replies, quotes from the price list, client communication, project briefs, asset collection, invoices, pipeline and weekly scoreboard, review and referral requests.
+- **Claude (Creative & Engineering Lead):** concepts, previews, art direction, site copy, builds, technical QA, launch checks, the portfolio site and this repository.
+- **QA bot (`scripts/qa.py`):** automatic technical checks on every pull request; launch mode before any client site goes live.
 
-One owner per task. Other agents provide narrowly scoped reviews only when needed. Do not invoke two agents to independently perform the same routine assignment. No agent may claim to have contacted or delegated to another without evidence.
+One owner per task. Growth and Quality are not separate agents: research is Grokbot's job, quality is the QA bot plus Claude's rendered review plus the founder's final look. Do not add agents or tools before there is a paying client who needs them. A second opinion from another model is optional and only for a specific concern.
 
 ## Shared workspace and security
-This repository is public. Use it for general procedures and approved public website source only. Keep the live task queue, strategy, operational reports, commercial decisions, client briefs and production handoffs in a separate founder-approved private workspace. Never commit client information, credentials, payment details, contracts, prospects or private previews here. Do not create public issues containing such information. A shared workspace is asynchronous coordination, not automatic inter-agent messaging; the founder triggers each agent unless an authorized integration is verified.
+This repository is public. Use it for general procedures and approved public website source only. Keep the pipeline, client briefs, agreements, invoices, operational reports and private previews in the founder's private workspace. Never commit client information, credentials, payment details, contracts, prospects or private previews here, and do not put them in public issues. Agents coordinate asynchronously; no agent may claim to have contacted or delegated to another without evidence.
 
-## Standard assignment and handoff
-Each assignment has a task ID, owner, objective, input references, acceptance criteria, permitted changes, dependencies and status (READY / ACTIVE / BLOCKED / REVIEW / DONE). Read current instructions and latest approved decisions before acting. Work only on the assigned task; report conflicts, missing access and blockers. At handoff record changed files, commit SHA if applicable, evidence, tests, unresolved items and the next owner. Never mark unverified work complete. Sync main before editing; preserve unrelated work. Use direct main commits for authorized changes; verify after writing.
+## Client workflow
+1. **Find** (Grokbot): qualified local businesses with a real website gap, with source and contact basis recorded.
+2. **Preview** (Claude): a personalized phone-screenshot preview from the concept library.
+3. **Pitch** (Grokbot): sends only the founder-approved weekly batch, CASL-compliant, with one easy next step.
+4. **Close** (Grokbot + founder): scope (Schedule A), signed agreement and 50% deposit before production.
+5. **Build** (Claude): from the complete project brief; follow AGENTS.md, including *Protect what already works* for any existing site.
+6. **Check** (QA bot + Claude): QA passes, rendered desktop and mobile screens reviewed, `--launch` passes before go-live.
+7. **Approve and launch** (client + founder): client approval, balance paid, founder approves go-live.
+8. **Handover and grow** (Grokbot): filled-in HANDOVER.md, Care offer, review and referral request, portfolio permission.
 
-## Commercial workflow
-1. ChatGPT sets commercial strategy and approved offer; Grokbot gathers existing records and checks requirements against official sources.
-2. Founder approves proposal, agreement, payment method, business requirements and privacy policy before accepting paid work. Verify hosting terms, cost, ownership and private preview capability before promising deployment. Do not assume GitHub Pages is suitable for commercial client sites.
-3. Grokbot prepares qualified opportunities, using approved samples rather than speculative client builds. No unsolicited outreach, external contact or publication without approval and compliance checks.
-4. Founder confirms client scope, signed agreement and required deposit. No custom production before this gate unless explicitly authorized.
-5. Claude receives one complete brief, plans and compares appropriate creative directions, builds a unique responsive site, tests rendered screens and reports evidence. Preserve design standards and rights-cleared assets.
-6. Obtain founder approval of deliverable before commercial publication. Complete final payment and client-owned delivery according to the approved agreement.
-7. Grokbot records completion and lessons; ChatGPT reviews profitability and process improvements when warranted.
+## Repository workflow
+Sync main before editing and preserve unrelated work. Work on a branch, open a pull request, let the QA bot pass, then merge; Claude may merge its own pull requests. The portfolio deploys from main and stops if QA fails. Never mark unverified work complete; report changed files, evidence and open items.
 
 ## Usage discipline
-Reuse approved processes, checklists and technical foundations, never clone a visual identity for a different client. Batch related work, use concise handoffs, avoid repeated audits and unnecessary redesigns, and stop when acceptance criteria are met. Escalate material defects rather than polishing indefinitely. Reserve Claude's production usage for authorized technical work and paid projects. Do not spend usage building speculative client sites.
-
-## Launch sequence
-First resolve commercial readiness; then acquire the first qualified customer; then authorize production. Do not redesign the current portfolio merely to prepare for launch. The founder's explicit decisions and verified private records control actual launch status.
+Reuse processes, checklists and technical foundations, never one client's visual identity for another. Batch related work, keep handoffs short, avoid repeated audits and unnecessary redesigns, and stop when acceptance criteria are met. Prioritize paid work and work that leads directly to a paying client.
 
 ## Start prompt for any agent
-Read AGENTS.md and AI-WORKFLOW.md on current main. Confirm your role, access, current assigned task and permitted changes. Read the founder-approved private handoff if accessible. Do not invent missing decisions or access. Execute only the authorized task, return evidence and next handoff, and stop at approval gates.
+Read AGENTS.md and AI-WORKFLOW.md on current main. Confirm your role, current task and permitted changes. Do not invent missing decisions or access. Do the task, return evidence and the next step, and stop at founder approval points.
