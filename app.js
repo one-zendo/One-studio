@@ -1,4 +1,10 @@
 'use strict';
+document.documentElement.classList.add('js');
+(()=>{const b=document.querySelector('.menu-btn'),l=document.getElementById('nav-links');if(!b||!l)return;
+const set=o=>{b.setAttribute('aria-expanded',String(o));l.classList.toggle('open',o);};
+b.addEventListener('click',()=>set(b.getAttribute('aria-expanded')!=='true'));
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&l.classList.contains('open')){set(false);b.focus();}});
+l.addEventListener('click',e=>{if(e.target.closest('a'))set(false);});})();
 const form=document.querySelector('#brief'),status=document.querySelector('#status');
 if(form){
 form.addEventListener('input',e=>{if(e.target.setCustomValidity)e.target.setCustomValidity('');if(status)status.textContent='';});
