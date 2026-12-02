@@ -44,6 +44,17 @@ Client sites never go in this public repository. Each one follows the same path:
 
 Platform: Cloudflare Workers with static assets, Cloudflare's recommended path for new static sites. If the first test run shows a problem, Cloudflare Pages with Git integration is the fallback; record the decision here.
 
+## Website essentials (check on every build)
+- Domain, hosting and booking accounts are always in the client's name; never ours.
+- Mobile first, with one clear primary action on every page (book, call or visit).
+- Compress and correctly size every image; keep pages light and fast.
+- Accessibility: readable type, WCAG AA contrast, keyboard and screen-reader support.
+- Use only the client's own or properly licensed images, and record the source.
+- Any form or sign-up that collects personal information needs a privacy notice (PIPEDA). Never take card payments on the site itself; link to the provider's page.
+- Business name, address and phone match the client's Google Business Profile exactly.
+- List every third-party tool and fee in the brief before the deposit; the client pays providers directly.
+- Missing content is written `MISSING` and asked for through Grokbot, never invented.
+
 ## Protect what already works
 A new site must never cost a client their search visibility, bookings or email. On every redesign or move:
 
