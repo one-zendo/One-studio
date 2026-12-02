@@ -22,6 +22,8 @@ Acquire or create production assets and inspect the actual files before relying 
 
 Implement the developed experience with the simplest effective technology. Preserve its defining compositions, proportions, typography, imagery and details while adapting intentionally to screen sizes. If implementation constraints erase its identity, revise the implementation or deliberately redesign the affected composition rather than silently simplifying it.
 
+Make everyday facts safe for the client to edit. Hours, prices, phone, email, address and a short announcement each live in one place, marked with `<!-- EDIT: name -->` and `<!-- /EDIT -->` comments and kept in the HTML so they work without JavaScript. Hand over a filled-in copy of HANDOVER.md listing every edit spot. Design, layout, new sections and pages stay with One Studio.
+
 ## Review before delivery
 Inspect actual rendered desktop and mobile screens, including key interaction states. Compare them with the developed direction, specific professional references and accessible recent One Studio work, and apply the cross-project identity check and acceptance standards in DESIGN-PRINCIPLE.md. If familiar patterns have reappeared without a business-specific reason, correct the underlying design rather than merely changing the palette. Identify the most consequential visible weaknesses from the customer's perspective: first impression, product appeal, brand distinctiveness, hierarchy and ease of action.
 
