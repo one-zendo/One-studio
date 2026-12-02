@@ -20,6 +20,8 @@ a{color:inherit}
 .os-bar{position:sticky;top:0;z-index:20;background:#fff;color:#191919;border-bottom:1px solid #e6e4de;padding:10px 14px;display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;justify-content:space-between;font-size:14px}
 .os-bar p{margin:0;line-height:1.35}
 .os-bar small{display:block;color:#5f5e5a;font-size:12px}
+.os-home{flex-basis:100%;font-size:13px;font-weight:600;color:#191919;text-decoration:none;padding:4px 0}
+.os-home:hover{text-decoration:underline}
 .os-switch{display:flex;gap:4px;background:#f1efe8;border-radius:999px;padding:4px}
 .os-switch button{font:inherit;font-size:13px;border:0;background:transparent;color:#191919;padding:8px 14px;border-radius:999px;cursor:pointer;min-height:36px}
 .os-switch button[aria-pressed="true"]{background:#191919;color:#fff}
@@ -142,6 +144,7 @@ body[data-style="bold"] .dock a{background:#fac775;color:#111;text-transform:upp
 <a class="sr" href="#site">Skip to the website</a>
 
 <div class="os-bar" role="region" aria-label="One Studio preview controls">
+  <a class="os-home" href="../../index.html">← One Studio portfolio</a>
   <p><strong>Three website ideas for <span data-f="name"></span></strong><small>A One Studio sample. Zendo is a made-up business; reviews and prices are samples.</small></p>
   <div class="os-switch" role="group" aria-label="Choose a style">
     <button type="button" data-style="warm" aria-pressed="true">Warm</button>
