@@ -28,6 +28,19 @@ Implement the developed experience with the simplest effective technology. Prese
 
 Make everyday facts safe for the client to edit. Hours, prices, phone, email, address and a short announcement each live in one place, marked with `<!-- EDIT: name -->` and `<!-- /EDIT -->` comments and kept in the HTML so they work without JavaScript. Hand over a filled-in copy of HANDOVER.md listing every edit spot. Design, layout, new sections and pages stay with One Studio.
 
+## Delivery setup (every client site)
+Client sites never go in this public repository. Each one follows the same path:
+
+1. **Build in a private repo.** The founder creates `onelab-hub/site-<client-slug>` (private). Put the website files in `site/`, the filled-in `HANDOVER.md` at the root, and this `wrangler.jsonc` so Cloudflare serves `site/` as static files:
+   ```jsonc
+   { "name": "<client-slug>", "compatibility_date": "2026-12-01", "assets": { "directory": "./site" } }
+   ```
+2. **Preview on One Studio's Cloudflare.** The repo is connected to One Studio's own free Cloudflare account (Workers & Pages, Git-connected builds). Every change gets a preview link. Previews keep `noindex`; share the link only with the client.
+3. **Launch in the client's accounts** (after client approval, balance paid, `python3 scripts/qa.py --launch site/` passes and Zee approves go-live): transfer the repo to the client's GitHub account, the client connects their own Cloudflare account to it during a screen-share, add their domain in their account following *Protect what already works*, then delete the preview project from One Studio's Cloudflare.
+4. **After launch.** The client edits everyday details in GitHub's web editor (see HANDOVER.md) and Cloudflare republishes automatically. One Studio stays a collaborator only if the client has Care; otherwise remove our access.
+
+Platform: Cloudflare Workers with static assets, Cloudflare's recommended path for new static sites. If the first test run shows a problem, Cloudflare Pages with Git integration is the fallback; record the decision here.
+
 ## Protect what already works
 A new site must never cost a client their search visibility, bookings or email. On every redesign or move:
 

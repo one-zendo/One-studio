@@ -9,7 +9,7 @@ The business side of One Studio (roles, approvals, weekly rhythm, client communi
 - **QA bot (`scripts/qa.py`):** automatic technical checks.
 
 ## Handoffs
-Grokbot and Claude are not connected to each other. Work moves through the client's folder in One Studio HQ: Grokbot completes the brief there, the founder starts a Claude session with it, and Claude returns the preview link and notes to the same folder. Never claim to have contacted another agent without evidence.
+Grokbot and Claude are not connected to each other. Work moves through the client's folder in One Studio HQ: Grokbot completes the brief there, the founder starts a Claude session with it, and Claude returns the preview link and notes to the same folder. Client site code lives in a private `onelab-hub/site-<client-slug>` repository during the build and moves to the client's own GitHub account at launch (see *Delivery setup* in AGENTS.md). Never claim to have contacted another agent without evidence.
 
 ## This repository is public
 Use it only for general procedures and approved public website source. Never commit client information, credentials, payment details, contracts, prospects or private previews, and never put them in public issues.

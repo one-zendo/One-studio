@@ -1,6 +1,6 @@
 # Updating your website — [Business name]
 
-You can change your everyday details yourself. Everything else (design, new sections, new pages) is handled by One Studio.
+Your website belongs to you. It lives in your GitHub account ([repository link]) and is published by your Cloudflare account. You can change your everyday details yourself; anything else (design, new sections, new pages) is handled by One Studio.
 
 ## What you can change yourself
 
@@ -14,21 +14,24 @@ You can change your everyday details yourself. Everything else (design, new sect
 
 Bookings, open times and booking prices are changed in your booking app ([app name]), not on the website.
 
-## How to make a change with AI
+## How to make a change
 
-1. Open the file listed above in [where the files live, e.g. your GitHub or Cloudflare account].
-2. Copy the whole file into Claude or ChatGPT with this message:
+1. Sign in at github.com and open your website repository: [repository link].
+2. Open the `site` folder, then the file listed above.
+3. Select the pencil icon (Edit this file).
+4. Change only the text between `<!-- EDIT: ... -->` and `<!-- /EDIT -->`.
+5. Select **Commit changes**, then **Commit changes** again to confirm.
+6. Wait about two minutes, then open your website on your phone and check the change.
 
-   > Here is a file from my website. Change only the text between `<!-- EDIT: hours -->` and `<!-- /EDIT -->` so it says: [your new hours]. Don't change anything else. Give me back the whole file.
+Not sure about the wording or the code around it? Copy the whole file into Claude or ChatGPT with this message, then paste the result back in step 4:
 
-3. Paste the result back in place of the old file and save.
-4. Open your website on your phone and check the change.
+> Here is a file from my website. Change only the text between `<!-- EDIT: hours -->` and `<!-- /EDIT -->` so it says: [your new hours]. Don't change anything else. Give me back the whole file.
 
 ## Rules that keep your site safe
 
-- Change only text between the `EDIT` markers.
-- Never delete the markers themselves.
-- If something looks wrong, undo your change. On GitHub, open the file's history and restore the last version.
+- Change only text between the `EDIT` markers, and never delete the markers themselves.
+- Don't change your Cloudflare or domain settings; they keep your site and email working.
+- If something looks wrong, undo it: open the file, select **History**, open the previous version and copy it back, or email us.
 
 ## Anything else
 
