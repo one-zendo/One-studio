@@ -12,7 +12,7 @@ Deliver original, commercially useful websites with a repeatable process, not re
 One owner per task. Growth and Quality are not separate agents: research is Grokbot's job, quality is the QA bot plus Claude's rendered review plus the founder's final look. Do not add agents or tools before there is a paying client who needs them. A second opinion from another model is optional and only for a specific concern.
 
 ## Shared workspace and security
-This repository is public. Use it for general procedures and approved public website source only. Keep the pipeline, client briefs, agreements, invoices, operational reports and private previews in the founder's private workspace. Never commit client information, credentials, payment details, contracts, prospects or private previews here, and do not put them in public issues. Agents coordinate asynchronously; no agent may claim to have contacted or delegated to another without evidence.
+This repository is public. Use it for general procedures and approved public website source only. Keep the pipeline, client briefs, agreements, invoices, operational reports and private previews in the founder's private Google Drive folder **One Studio HQ**, which starts with **00 — Start Here: One Studio Operating Guide** (the business-side source of truth) and the **06 — Business Tracker** (the only task list and pipeline). Never commit client information, credentials, payment details, contracts, prospects or private previews here, and do not put them in public issues. Agents coordinate asynchronously; no agent may claim to have contacted or delegated to another without evidence.
 
 ## Client workflow
 1. **Find** (Grokbot): qualified local businesses with a real website gap, with source and contact basis recorded.
