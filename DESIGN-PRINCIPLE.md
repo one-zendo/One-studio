@@ -9,6 +9,13 @@ Express a specific idea rooted in the business, audience, offering and place. Le
 
 Give the first screen a clear visual point of view and an immediate understanding of the offer. Design the relationship between image, text, whitespace, scale and action as one composition. Carry that idea through the rest of the site with purposeful changes of rhythm and density. Avoid interchangeable hero layouts, repeated card grids and decorative motifs unless they genuinely serve the concept or usability. Familiar conventions are welcome where they help customers. The personality of the site can emerge through type, imagery, graphic systems, spatial organization, interaction or content structure; no single device is a studio signature.
 
+## Right-sized for local businesses
+Our customers are local, owner-run businesses that take bookings. Every site, sample or real, must be professional, modern and carefully thought through, and must feel like that business: never a generic template, never a showpiece. The owner should look at it and think "that's us, and I could afford it."
+- Starter scope: Home, Profile and Book, with one clear primary action on every screen. Anything beyond that (a custom booking flow, a price builder) is a labelled add-on, not part of the sample's main experience.
+- Restraint: no video backgrounds, heavy animation, pop-ups or scroll effects built to impress. One distinctive, business-specific touch is enough.
+- Not a template: if another company's name could be swapped in and nothing would feel wrong, the design is not finished.
+- Portfolio samples are made-up businesses named "One ___" (One Pet, One Salon, and so on), labelled as samples, kept to the same scope a real client would get.
+
 ## Art direction and craft
 - Typography: select expressive, appropriate type and establish intentional hierarchy, line breaks, spacing, alignment and readable text. Judge the actual typeset composition, not just font names.
 - Imagery: choose a coherent visual language and subject, framing, lighting, texture and crops that communicate the offering. For sensory products, establish desirability through convincing product imagery or an equally compelling intentional artistic treatment. Basic symbolic drawings are not substitutes for rich product imagery. Illustration-led identities are welcome when the illustration itself demonstrates professional craft.
