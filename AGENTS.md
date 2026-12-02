@@ -24,6 +24,18 @@ Implement the developed experience with the simplest effective technology. Prese
 
 Make everyday facts safe for the client to edit. Hours, prices, phone, email, address and a short announcement each live in one place, marked with `<!-- EDIT: name -->` and `<!-- /EDIT -->` comments and kept in the HTML so they work without JavaScript. Hand over a filled-in copy of HANDOVER.md listing every edit spot. Design, layout, new sections and pages stay with One Studio.
 
+## Protect what already works
+A new site must never cost a client their search visibility, bookings or email. On every redesign or move:
+
+1. Before changing anything, inventory and back up the old site: every page URL, titles and descriptions, business name/address/phone (must match their Google Business Profile), booking, forms, click-to-call, maps, analytics, Search Console, domain, DNS and email records (MX, SPF, DKIM, DMARC).
+2. Keep URLs where possible. Where one must change, add a 301 in `_redirects` to the closest matching page, never a blanket redirect to the home page. Keep redirects at least a year.
+3. Carry over every working feature from the inventory before adding new ones. Never change DNS, hosting or email without the client's written authorization.
+4. Previews stay `noindex`. At launch, remove `noindex`, add canonical links, `robots.txt` and `sitemap.xml`, check HTTPS and email still work, update the Google Business Profile link if needed and submit the sitemap in the client's Search Console.
+5. Recheck search visibility and key features one week and one month after launch. Never promise rankings.
+
+## QA bot
+`scripts/qa.py` checks links, images, alt text, page basics, phone links, EDIT markers, redirects and search settings. It runs on every pull request and blocks the portfolio deploy on errors. Run `python3 scripts/qa.py SITE_DIR` while building and `python3 scripts/qa.py --launch SITE_DIR` before any client site goes live; launch mode fails on `noindex`, missing canonical, `robots.txt` or `sitemap.xml`, and sample booking placeholders. Fix every error; do not weaken checks to pass. The bot covers technical basics only, so still inspect rendered screens as below.
+
 ## Review before delivery
 Inspect actual rendered desktop and mobile screens, including key interaction states. Compare them with the developed direction, specific professional references and accessible recent One Studio work, and apply the cross-project identity check and acceptance standards in DESIGN-PRINCIPLE.md. If familiar patterns have reappeared without a business-specific reason, correct the underlying design rather than merely changing the palette. Identify the most consequential visible weaknesses from the customer's perspective: first impression, product appeal, brand distinctiveness, hierarchy and ease of action.
 
