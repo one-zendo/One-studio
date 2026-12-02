@@ -36,8 +36,11 @@ Client sites never go in this public repository. Each one follows the same path:
    { "name": "<client-slug>", "compatibility_date": "2026-12-01", "assets": { "directory": "./site" } }
    ```
 2. **Preview on One Studio's Cloudflare.** The repo is connected to One Studio's own free Cloudflare account (Workers & Pages, Git-connected builds). Every change gets a preview link. Previews keep `noindex`; share the link only with the client.
-3. **Launch in the client's accounts** (after client approval, balance paid, `python3 scripts/qa.py --launch site/` passes and Zee approves go-live): transfer the repo to the client's GitHub account, the client connects their own Cloudflare account to it during a screen-share, add their domain in their account following *Protect what already works*, then delete the preview project from One Studio's Cloudflare.
-4. **After launch.** The client edits everyday details in GitHub's web editor (see HANDOVER.md) and Cloudflare republishes automatically. One Studio stays a collaborator only if the client has Care; otherwise remove our access.
+3. **Launch in the client's accounts** (after client approval, balance paid, `python3 scripts/qa.py --launch site/` passes and Zee approves go-live). The client chose one of two hosting paths during discovery:
+   - **Self-managed:** transfer the repo to the client's GitHub account; the client connects their own Cloudflare account to it during a screen-share.
+   - **Hands-off:** the repo stays private in `onelab-hub`; the client invites onestudio.page@gmail.com as a member of their own Cloudflare account, and One Studio connects the repo from there.
+   Either way, add their domain in their Cloudflare account following *Protect what already works*, then delete the preview project from One Studio's Cloudflare.
+4. **After launch.** Self-managed clients edit everyday details in GitHub's web editor (see HANDOVER.md) and Cloudflare republishes automatically; One Studio stays a collaborator only if they have Care. Hands-off clients email their changes; One Studio makes them under Care (CA$49/month) or a written quote, and hands over the files on request at any time.
 
 Platform: Cloudflare Workers with static assets, Cloudflare's recommended path for new static sites. If the first test run shows a problem, Cloudflare Pages with Git integration is the fallback; record the decision here.
 
