@@ -9,3 +9,5 @@ Demos (fictional concept businesses, labelled on every page): `work/spruce/`, `w
 Preview locally: run `python3 -m http.server 8000` in this folder and open http://localhost:8000/. No build step. Fonts are self-hosted (SIL OFL, licences in `fonts/`).
 
 Client handover: `HANDOVER.md` is the template guide each client gets for updating their own hours, prices and contact details.
+
+Client sites: `kit/` is the starter kit every client site is built from (see `kit/README.md`), with `kit/LAUNCH-CHECKLIST.md`.

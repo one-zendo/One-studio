@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- KIT: delete the next line when the client's site launches -->
+<meta name="robots" content="noindex,nofollow">
+<title>{{BUSINESS_NAME}} — {{SHORT_DESCRIPTION}} in {{NEIGHBOURHOOD}}, Calgary</title>
+<meta name="description" content="{{ONE_SENTENCE_ABOUT_THE_BUSINESS}}">
+<meta property="og:title" content="{{BUSINESS_NAME}}">
+<meta property="og:description" content="{{ONE_SENTENCE_ABOUT_THE_BUSINESS}}">
+<meta property="og:type" content="website">
+<meta property="og:image" content="img/share.jpg">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/theme.css">
+<!-- EDIT: business-details (for search engines: keep hours, phone and address the same as on the page) -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "{{SCHEMA_TYPE e.g. HairSalon, PetStore, LocalBusiness}}",
+  "name": "{{BUSINESS_NAME}}",
+  "url": "{{SITE_URL}}",
+  "telephone": "{{PHONE}}",
+  "email": "{{EMAIL}}",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "{{STREET}}",
+    "addressLocality": "Calgary",
+    "addressRegion": "AB",
+    "postalCode": "{{POSTAL_CODE}}",
+    "addressCountry": "CA"
+  },
+  "openingHours": ["{{e.g. Tu-Fr 08:00-17:00}}", "{{e.g. Sa 09:00-15:00}}"]
+}
+</script>
+<!-- /EDIT -->
+<!-- KIT: analytics. On Cloudflare Pages, turn on Web Analytics in the dashboard instead (no code).
+     Anywhere else, paste the Cloudflare Web Analytics snippet here. -->
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-head">
+<div class="wrap">
+<a class="brand" href="#top" aria-label="{{BUSINESS_NAME}} home"><img src="img/logo.svg" alt="{{BUSINESS_NAME}}" width="160" height="40"></a>
+<nav class="nav" aria-label="Main">
+<a href="#services">Services</a>
+<a href="#visit">Visit</a>
+<a href="#contact">Contact</a>
+<a class="button" href="{{BOOKING_URL}}" rel="noopener">Book now</a>
+</nav>
+</div>
+</header>
+
+<main id="main" tabindex="-1">
+
+<!-- EDIT: announcement (delete the whole <p> to hide it) -->
+<p class="announce">{{e.g. Closed Dec 25–26. Open again Dec 27.}}</p>
+<!-- /EDIT -->
+
+<!-- KIT: the hero is where each client's design lives. Rebuild it for the chosen concept. -->
+<section class="hero wrap" id="top">
+<div>
+<p class="eyebrow">{{SHORT_DESCRIPTION}} · {{NEIGHBOURHOOD}}, Calgary</p>
+<h1>{{HEADLINE}}</h1>
+<p class="lead">{{TWO_SENTENCES: what they do and who it's for}}</p>
+<div class="actions">
+<a class="button" href="{{BOOKING_URL}}" rel="noopener">Book now</a>
+<a class="button ghost" href="tel:{{PHONE_DIGITS}}">Call {{PHONE}}</a>
+</div>
+</div>
+<img class="hero-img" src="img/hero.jpg" alt="{{DESCRIBE_THE_PHOTO}}" width="1200" height="900">
+</section>
+
+<section class="section wrap" id="services" aria-labelledby="services-h">
+<h2 id="services-h">Services and prices</h2>
+<!-- EDIT: prices -->
+<ul class="prices">
+<li><span class="item"><strong>{{SERVICE}}</strong> {{SHORT_DESCRIPTION}}</span><span class="cost">{{from $00}}</span></li>
+<li><span class="item"><strong>{{SERVICE}}</strong> {{SHORT_DESCRIPTION}}</span><span class="cost">{{from $00}}</span></li>
+<li><span class="item"><strong>{{SERVICE}}</strong> {{SHORT_DESCRIPTION}}</span><span class="cost">{{from $00}}</span></li>
+</ul>
+<!-- /EDIT -->
+<p><a class="button" href="{{BOOKING_URL}}" rel="noopener">Book a service</a></p>
+</section>
+
+<!-- KIT: optional. Show the booking app's calendar on the page if the app offers an embed.
+<section class="section wrap" id="book" aria-labelledby="book-h">
+<h2 id="book-h">Book online</h2>
+<iframe class="booking-embed" src="{{BOOKING_EMBED_URL}}" title="Book an appointment with {{BUSINESS_NAME}}" loading="lazy"></iframe>
+<p class="fine">Trouble booking here? <a href="{{BOOKING_URL}}" rel="noopener">Open the booking page</a> or call {{PHONE}}.</p>
+</section>
+-->
+
+<section class="section wrap" id="about" aria-labelledby="about-h">
+<h2 id="about-h">About us</h2>
+<p>{{THE_CLIENT'S_OWN_STORY, tidied but never invented}}</p>
+</section>
+
+<!-- KIT: optional gallery (CA$49 add-on). Real photos the client owns only.
+<section class="section wrap" id="gallery" aria-labelledby="gallery-h">
+<h2 id="gallery-h">Our work</h2>
+<ul class="gallery">
+<li><img src="img/gallery-1.jpg" alt="{{DESCRIBE}}" width="800" height="800" loading="lazy"></li>
+</ul>
+</section>
+-->
+
+<section class="section wrap visit" id="visit" aria-labelledby="visit-h">
+<div>
+<h2 id="visit-h">Visit</h2>
+<!-- EDIT: address -->
+<p class="address">{{STREET}}<br>Calgary, AB {{POSTAL_CODE}}</p>
+<!-- /EDIT -->
+<p><a class="textlink" href="https://www.google.com/maps/search/?api=1&amp;query={{ADDRESS_URL_ENCODED}}" rel="noopener">Get directions</a></p>
+</div>
+<div>
+<h3>Hours</h3>
+<!-- EDIT: hours -->
+<dl class="hours">
+<dt>Monday</dt><dd>Closed</dd>
+<dt>Tuesday–Friday</dt><dd>{{8 am – 5 pm}}</dd>
+<dt>Saturday</dt><dd>{{9 am – 3 pm}}</dd>
+<dt>Sunday</dt><dd>Closed</dd>
+</dl>
+<!-- /EDIT -->
+</div>
+</section>
+
+<section class="section wrap" id="contact" aria-labelledby="contact-h">
+<h2 id="contact-h">Contact</h2>
+<!-- EDIT: contact -->
+<p class="contact-links"><a href="tel:{{PHONE_DIGITS}}">{{PHONE}}</a><a href="mailto:{{EMAIL}}">{{EMAIL}}</a><a href="{{INSTAGRAM_URL}}" rel="noopener">Instagram</a></p>
+<!-- /EDIT -->
+
+<!-- KIT: optional contact form (CA$39 add-on). Free Web3Forms key, delivered to the owner's email.
+<form class="form" action="https://api.web3forms.com/submit" method="POST">
+<input type="hidden" name="access_key" value="{{WEB3FORMS_ACCESS_KEY}}">
+<input type="hidden" name="subject" value="New message from your website">
+<input type="hidden" name="redirect" value="{{SITE_URL}}/thanks.html">
+<input type="checkbox" name="botcheck" class="sr-only" tabindex="-1" autocomplete="off">
+<label for="f-name">Name</label><input id="f-name" name="name" autocomplete="name" required>
+<label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" required>
+<label for="f-msg">Message</label><textarea id="f-msg" name="message" rows="5" required></textarea>
+<p class="fine">We only use this to reply to you. See our <a href="privacy.html">privacy page</a>.</p>
+<button class="button" type="submit">Send message</button>
+</form>
+-->
+</section>
+
+</main>
+
+<footer class="site-foot">
+<div class="wrap">
+<p><strong>{{BUSINESS_NAME}}</strong> · {{NEIGHBOURHOOD}}, Calgary</p>
+<p><a href="privacy.html">Privacy</a> · Website by <a href="https://onelab-hub.github.io/one-studio/" rel="noopener">One Studio</a></p>
+</div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,14 @@
+/* The client's look. Replace every value for each client, from the chosen concept and their brand.
+   Check contrast: text on --paper and --on-accent on --accent must both reach 4.5:1. */
+:root{
+  --paper:#ffffff;        /* page background */
+  --ink:#1b1b1b;          /* main text */
+  --muted:#545454;        /* secondary text */
+  --line:#dedede;         /* borders */
+  --accent:#1f5f4a;       /* buttons, announcement bar */
+  --on-accent:#ffffff;    /* text on accent */
+  --accent-ink:#1f5f4a;   /* links (must read on --paper) */
+  --radius:12px;
+  --font-display:Georgia, 'Times New Roman', serif;
+  --font-body:-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
