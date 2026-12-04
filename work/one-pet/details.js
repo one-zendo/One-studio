@@ -1,4 +1,4 @@
-/* One Pet — the business details shown in all three styles (Warm, Calm, Playful).
+/* One Pet — the business details shown in all three styles (Playful, Warm, Calm).
 
    To make a personalized preview for a groomer, copy this folder and change ONLY this file.
    Use the prospect's verified facts (their own website, Google listing or social pages).
@@ -35,7 +35,7 @@ window.DETAILS = {
 
   // Each style's main headline. Short, true to the business.
   headlines: {
-    warm: "Gentle grooming for happy dogs.",
+    warm: "Good grooming, just down the street.",
     calm: "Quiet, careful grooming, one dog at a time.",
     playful: "Muddy in. Fluffy out."
   },

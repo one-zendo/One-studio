@@ -2,15 +2,29 @@
 
 Static portfolio site for One Studio ("Your ideas. Beautifully online.").
 
-Pages: `index.html` (home), `work.html` (portfolio), `work/first-batch.html`, `work/chinook.html`, `work/northbound.html`, `work/northgrade.html`, `work/sorrel.html`, `work/steady.html` (case studies), `services.html`, `about.html`, `contact.html`, `privacy.html`.
+Pages: `index.html` (home), `work.html` (portfolio), `services.html` (Starter website and One Studio Care), `about.html`, `contact.html`, `privacy.html`.
 
-Demos (made-up local businesses, labelled on every page): `work/one-pet/`, `work/first-batch-bakery/`, `work/chinook-joinery/`, `work/northbound-coffee/`, `work/northgrade-industrial/`, `work/sorrel-hair/` and `work/steady-strength/` (One Pet, Sorrel and Steady Strength are built at CA$149 Starter scale with a booking-app button).
+Category samples (made-up "One ___" businesses that take bookings, labelled on every page). Each is one page in three styles with a switch; `#style` at the end of the link opens a style, and the first style listed is the default:
 
-Category samples: `work/one-pet/` is the dog grooming sample, one page in three styles (Warm, Calm, Playful) with a switch. Every business detail for all three styles lives in `work/one-pet/details.js`; a personalized preview is a copy of the folder with only that file changed. `#warm`, `#calm` or `#playful` at the end of the link opens a style.
+| Folder | Business | Styles |
+| --- | --- | --- |
+| `work/one-pet/` | Dog grooming | Playful (from Spruce), Warm, Calm |
+| `work/one-salon/` | Hair salon | Soft, Bold, Fresh |
+| `work/one-fit/` | Personal training | Coach, Studio, Steady |
+| `work/one-beauty/` | Nails, lashes and brows | Swatch, Lounge, Bar |
+| `work/one-clean/` | Home cleaning | Checklist, Sunny, Trusted |
+| `work/one-detail/` | Car detailing | Garage, Showroom, Mobile |
+| `work/one-frame/` | Photography and video | Gallery, Film, Local |
 
-Unlisted: `work/spruce/` and `work/spruce.html` stay online but are no longer linked from Home or Work (Spruce is now One Pet's Playful style). `work/zendo-grooming/` forwards to One Pet.
+Shared sample files live in `work/shared/`: `os.css` and `os.js` (sample notice, portfolio link, style switch, phone dock and pretend booking), `fonts.css` and `fonts/` (all type, SIL Open Font Licence). Each category folder has its own `index.html`, `style.css` (each style scoped to `#s-<style>`), `favicon.svg` and `img/`. One Pet keeps its older structure: its business details live in `details.js`.
 
-Preview locally: run `python3 -m http.server 8000` in this folder and open http://localhost:8000/. No build step. Fonts are self-hosted under the SIL Open Font Licence; each demo keeps its fonts in its own `fonts/` folder.
+Samples are never renamed for a prospect. A personalized preview is its own original design built from the prospect's business and brand (see AGENTS.md).
+
+Unlisted (online, not linked from Home or Work): `work/spruce/` (now One Pet's Playful style), `work/zendo-grooming/` (forwards to One Pet), and the earlier samples and case studies `work/sorrel-hair/`, `work/steady-strength/`, `work/first-batch-bakery/`, `work/chinook-joinery/`, `work/northbound-coffee/`, `work/northgrade-industrial/` with `work/*.html`. Their prices are out of date.
+
+Photo provenance: stock images under the Unsplash Licence, reused from the earlier samples (their BRIEF.md files list the sources). One Fit, One Beauty and One Detail use no photos; their art is drawn in code.
+
+Preview locally: run `python3 -m http.server 8000` in this folder and open http://localhost:8000/. No build step.
 
 Client handover: `HANDOVER.md` is the template guide each client gets for updating their own hours, prices and contact details.
 

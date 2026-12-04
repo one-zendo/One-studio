@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>One Clean · Home cleaning sample website in three styles (One Studio)</title>
+<meta name="description" content="One Clean is a made-up home cleaning business, shown as one website in three styles: Checklist, Sunny and Trusted. A One Studio sample of the Starter website.">
+<meta name="theme-color" content="#ffffff">
+<meta property="og:title" content="One Clean · A home cleaning website in three styles">
+<meta property="og:description" content="One business, three website styles. A One Studio sample.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://onelab-hub.github.io/one-studio/img/work/one-clean-1200.webp">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../shared/os.css">
+<link rel="stylesheet" href="../shared/fonts.css">
+<link rel="stylesheet" href="style.css">
+<script defer src="../shared/os.js"></script>
+</head>
+<body data-style="checklist">
+<a class="skip" href="#site">Skip to the website</a>
+
+<!-- One Studio controls: sample notice, portfolio link and style switch. Not part of the business's site. -->
+<p class="os-note"><strong>Sample website.</strong> One Clean is a made-up business. Prices, people and reviews are examples, and the Book buttons are pretend.</p>
+<div class="os-bar" role="region" aria-label="One Studio sample controls">
+  <a class="os-home" href="../../index.html">← <span class="os-long">One Studio </span>portfolio</a>
+  <div class="os-switch" role="group" aria-label="Website style">
+    <button type="button" data-pick="checklist" aria-pressed="true">Checklist</button>
+    <button type="button" data-pick="sunny" aria-pressed="false">Sunny</button>
+    <button type="button" data-pick="trusted" aria-pressed="false">Trusted</button>
+  </div>
+</div>
+
+<div id="site" tabindex="-1">
+
+<!-- ============ CHECKLIST: a room-by-room checklist in cobalt ============ -->
+<div class="style is-on" id="s-checklist" data-theme="#ffffff" aria-label="Checklist style">
+  <header class="ca-head ca-wrap">
+    <a class="ca-logo" href="#s-checklist"><svg viewBox="0 0 28 28" width="28" height="28" aria-hidden="true"><rect width="28" height="28" rx="7" fill="#1f4fd8"/><path d="M8 14.5l4 4 8-9" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>One Clean</a>
+    <nav class="ca-nav" aria-label="Checklist style sections"><a href="#ca-incl">What we clean</a><a href="#ca-prices">Prices</a><a href="#ca-faq">Questions</a></nav>
+    <a class="ca-btn ca-btn-sm" href="#book" data-book>Book a clean</a>
+  </header>
+  <section class="ca-hero ca-wrap" aria-labelledby="ca-h1">
+    <div>
+      <p class="ca-kicker">Home cleaning · Calgary &amp; Airdrie</p>
+      <h1 id="ca-h1">Every room. Every time. Checked off.</h1>
+      <p class="ca-lead">Regular, deep and move-out cleans by the same friendly cleaner each visit. We bring the supplies and follow the same checklist every time, so nothing gets missed.</p>
+      <div class="ca-actions"><a class="ca-btn" href="#book" data-book>Book a clean</a><a class="ca-link" href="tel:+14035550190">or call 403-555-0190</a></div>
+      <ul class="ca-ticks"><li>Same cleaner each visit</li><li>All supplies included</li><li>Not right? We come back free</li></ul>
+    </div>
+    <div class="ca-card" aria-label="An example cleaning checklist">
+      <img src="img/kitchen-1000.webp" srcset="img/kitchen-600.webp 600w, img/kitchen-1000.webp 1000w" sizes="(max-width: 860px) 92vw, 40vw" width="1000" height="1067" fetchpriority="high" alt="A bright, tidy kitchen and dining table with the garden doors open.">
+      <div class="ca-list">
+        <p class="ca-list-h">Kitchen checklist</p>
+        <ul><li>Counters &amp; backsplash wiped</li><li>Stovetop degreased</li><li>Sink &amp; taps shined</li><li>Cupboard fronts wiped</li><li>Floor vacuumed &amp; mopped</li></ul>
+      </div>
+    </div>
+  </section>
+  <section class="ca-sec ca-wrap" id="ca-incl" aria-labelledby="ca-incl-h">
+    <h2 id="ca-incl-h">What every clean includes</h2>
+    <div class="ca-rooms">
+      <article><h3>Kitchen</h3><ul><li>Counters, stovetop, sink</li><li>Outside of appliances</li><li>Cupboard fronts</li><li>Floors</li></ul></article>
+      <article><h3>Bathrooms</h3><ul><li>Toilet, tub and shower</li><li>Sink, taps and mirror</li><li>Tiles wiped down</li><li>Floors</li></ul></article>
+      <article><h3>Bedrooms</h3><ul><li>Dusting all surfaces</li><li>Beds made (fresh sheets if left out)</li><li>Mirrors</li><li>Floors</li></ul></article>
+      <article><h3>Living areas</h3><ul><li>Dusting and skirting boards</li><li>Light switches and handles</li><li>Tidying cushions and throws</li><li>Floors</li></ul></article>
+    </div>
+  </section>
+  <section class="ca-sec ca-wrap" id="ca-prices" aria-labelledby="ca-prices-h">
+    <h2 id="ca-prices-h">Prices</h2>
+    <table class="ca-table">
+      <thead><tr><th scope="col">Clean</th><th scope="col">Time</th><th scope="col">Price</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Regular, 1–2 bedrooms</th><td>about 3 hr</td><td>from $140</td></tr>
+        <tr><th scope="row">Regular, 3–4 bedrooms</th><td>about 4 hr</td><td>from $190</td></tr>
+        <tr><th scope="row">Deep clean</th><td>5–6 hr</td><td>from $260</td></tr>
+        <tr><th scope="row">Move-out clean</th><td>5–7 hr</td><td>from $300</td></tr>
+      </tbody>
+    </table>
+    <p class="ca-addons"><b>Add-ons:</b> inside the oven $35 · inside the fridge $30 · inside windows $40 · laundry folding $20</p>
+    <p class="ca-note">Every two weeks? Save 10% on regular cleans. Your exact price is confirmed before we start.</p>
+  </section>
+  <section class="ca-sec ca-wrap ca-two" id="ca-faq" aria-labelledby="ca-faq-h">
+    <div>
+      <h2 id="ca-faq-h">Questions</h2>
+      <details><summary>Do I need to be home?</summary><p>No. Most clients leave a key or a door code. We lock up and text you when we're done.</p></details>
+      <details><summary>What about my pets?</summary><p>Pets are welcome. Tell us about them when you book so we can say hello properly.</p></details>
+      <details><summary>Can you use unscented products?</summary><p>Yes. Just add a note when you book.</p></details>
+      <details><summary>What if I need to reschedule?</summary><p>Free with 48 hours' notice.</p></details>
+    </div>
+    <div class="ca-revs">
+      <p class="ca-stars"><span aria-hidden="true">★★★★★</span> 4.9 from 64 sample reviews</p>
+      <figure><blockquote>“Same cleaner every time, and she remembers how we like things.”</blockquote><figcaption>Erin S. · sample</figcaption></figure>
+      <figure><blockquote>“Came home to a house that smelled of nothing at all. Perfect.”</blockquote><figcaption>Dev M. · sample</figcaption></figure>
+    </div>
+  </section>
+  <section class="ca-end" aria-labelledby="ca-end-h">
+    <div class="ca-wrap ca-end-in">
+      <div><h2 id="ca-end-h">Pick a day. We'll do the rest.</h2><p>Booking lines open Mon – Fri 8 am – 6 pm and Sat 9 am – 3 pm. Online booking any time.</p></div>
+      <a class="ca-btn ca-btn-light" href="#book" data-book>Book a clean</a>
+    </div>
+  </section>
+  <footer class="ca-foot ca-wrap">One Clean · Home cleaning in Calgary &amp; Airdrie · <a href="tel:+14035550190">403-555-0190</a></footer>
+  <div class="dock"><a href="tel:+14035550190">Call</a><a href="#book" data-book>Book a clean</a></div>
+</div>
+
+<!-- ============ SUNNY: lemon yellow, pick your home size ============ -->
+<div class="style" id="s-sunny" data-theme="#fff3a8" aria-label="Sunny style">
+  <header class="cb-head">
+    <a class="cb-logo" href="#s-sunny">one<b>clean</b></a>
+    <a class="cb-btn cb-btn-sm" href="#book" data-book>Book</a>
+  </header>
+  <section class="cb-hero" aria-labelledby="cb-h1">
+    <div class="cb-copy">
+      <h1 id="cb-h1">Come home to a <span>clean</span> house.</h1>
+      <p class="cb-lead">Friendly home cleaning in Calgary and Airdrie. Same cleaner, every visit. We bring everything.</p>
+      <div class="cb-actions"><a class="cb-btn" href="#book" data-book>Book a clean</a><a class="cb-tel" href="tel:+14035550190">403-555-0190</a></div>
+    </div>
+    <div class="cb-pics">
+      <img class="cb-p1" src="img/kitchen-1000.webp" srcset="img/kitchen-600.webp 600w, img/kitchen-1000.webp 1000w" sizes="(max-width: 860px) 70vw, 34vw" width="1000" height="1067" fetchpriority="high" alt="A bright, tidy kitchen and dining table.">
+      <img class="cb-p2" src="img/desk-480.webp" width="480" height="360" alt="A neat desk and chair by a sunny window.">
+    </div>
+  </section>
+  <section class="cb-sizes" aria-labelledby="cb-sizes-h">
+    <h2 id="cb-sizes-h">Pick your clean</h2>
+    <div class="cb-grid">
+      <a href="#book" data-book class="cb-size"><svg class="cb-icon" viewBox="0 0 48 48" width="48" height="48" aria-hidden="true"><path d="M10 22L24 11l14 11v17H10z" fill="#0e4d4a"/><rect x="20" y="28" width="8" height="11" fill="#fff3a8"/></svg><h3>Small home</h3><p>1–2 bedrooms · about 3 hours</p><b>from $140</b><i>Book this →</i></a>
+      <a href="#book" data-book class="cb-size"><svg class="cb-icon" viewBox="0 0 48 48" width="48" height="48" aria-hidden="true"><path d="M4 24L17 13l13 11v15H4z" fill="#0e4d4a"/><path d="M22 20L33 11l11 9v19H22z" fill="#2a8a7f"/><rect x="13" y="29" width="8" height="10" fill="#fff3a8"/></svg><h3>Family home</h3><p>3–4 bedrooms · about 4 hours</p><b>from $190</b><i>Book this →</i></a>
+      <a href="#book" data-book class="cb-size"><svg class="cb-icon" viewBox="0 0 48 48" width="48" height="48" aria-hidden="true"><path d="M22 6c2 10 6 14 16 16-10 2-14 6-16 16-2-10-6-14-16-16 10-2 14-6 16-16z" fill="#0e4d4a"/><path d="M38 30c1 4 2.5 5.5 6 6-3.5.5-5 2-6 6-1-4-2.5-5.5-6-6 3.5-.5 5-2 6-6z" fill="#2a8a7f"/></svg><h3>Deep clean</h3><p>Every corner, 5–6 hours</p><b>from $260</b><i>Book this →</i></a>
+      <a href="#book" data-book class="cb-size"><svg class="cb-icon" viewBox="0 0 48 48" width="48" height="48" aria-hidden="true"><path d="M8 16l16-7 16 7v20l-16 7-16-7z" fill="#2a8a7f"/><path d="M8 16l16 7 16-7M24 23v20" fill="none" stroke="#0e4d4a" stroke-width="3"/></svg><h3>Move-out</h3><p>Empty home, ready to hand back</p><b>from $300</b><i>Book this →</i></a>
+    </div>
+    <p class="cb-extras"><span>Add on:</span> <em>Oven $35</em> <em>Fridge $30</em> <em>Inside windows $40</em> <em>Laundry fold $20</em></p>
+    <p class="cb-note">Book every two weeks and save 10%.</p>
+  </section>
+  <section class="cb-why" aria-labelledby="cb-why-h">
+    <h2 id="cb-why-h">Why people stay with us</h2>
+    <ul>
+      <li><b>Same face.</b> Your cleaner learns your home and how you like it.</li>
+      <li><b>No shopping.</b> We bring every product and tool. Unscented on request.</li>
+      <li><b>Not right? We come back.</b> Tell us within 24 hours and we'll fix it free.</li>
+    </ul>
+  </section>
+  <section class="cb-revs" aria-labelledby="cb-revs-h">
+    <h2 id="cb-revs-h">Happy homes <small><span aria-hidden="true">★★★★★</span> 4.9 · 64 sample reviews</small></h2>
+    <div>
+      <figure><blockquote>“Same cleaner every time, and she remembers how we like things.”</blockquote><figcaption>Erin S. · sample</figcaption></figure>
+      <figure><blockquote>“Booked on Sunday night, clean house on Tuesday.”</blockquote><figcaption>Marcus O. · sample</figcaption></figure>
+      <figure><blockquote>“The move-out clean saved our sanity.”</blockquote><figcaption>Priya and Sam · sample</figcaption></figure>
+    </div>
+  </section>
+  <section class="cb-visit" aria-labelledby="cb-visit-h">
+    <h2 id="cb-visit-h">Where we clean</h2>
+    <p>All of Calgary and Airdrie. Booking lines open Mon – Fri 8 am – 6 pm and Sat 9 am – 3 pm. Reschedule free with 48 hours' notice.</p>
+    <a class="cb-btn" href="#book" data-book>Book a clean</a>
+  </section>
+  <footer class="cb-foot">one clean · Calgary &amp; Airdrie · <a href="tel:+14035550190">403-555-0190</a></footer>
+  <div class="dock"><a href="tel:+14035550190">Call</a><a href="#book" data-book>Book a clean</a></div>
+</div>
+
+<!-- ============ TRUSTED: a calm, careful page about who comes into your home ============ -->
+<div class="style" id="s-trusted" data-theme="#f7f4ee" aria-label="Trusted style">
+  <header class="cc-head cc-wrap">
+    <a class="cc-logo" href="#s-trusted">One Clean <span>Home care</span></a>
+    <a class="cc-tel" href="tel:+14035550190">403-555-0190</a>
+    <a class="cc-btn cc-btn-sm" href="#book" data-book>Book</a>
+  </header>
+  <section class="cc-hero" aria-labelledby="cc-h1">
+    <div class="cc-copy">
+      <p class="cc-kicker">Home cleaning · Calgary &amp; Airdrie</p>
+      <h1 id="cc-h1">The same careful cleaner, every single visit.</h1>
+      <p class="cc-lead">Letting someone into your home takes trust. That's why you'll always know who's coming, what they'll do, and what it costs, before they arrive.</p>
+      <div class="cc-actions"><a class="cc-btn" href="#book" data-book>Book your first clean</a><a class="cc-link" href="#cc-how">How it works</a></div>
+    </div>
+    <figure class="cc-photo"><img src="img/kitchen-1000.webp" srcset="img/kitchen-600.webp 600w, img/kitchen-1000.webp 1000w" sizes="(max-width: 860px) 100vw, 46vw" width="1000" height="1067" fetchpriority="high" alt="A bright, tidy kitchen and dining table with the garden doors open."></figure>
+  </section>
+  <section class="cc-sec cc-wrap" id="cc-how" aria-labelledby="cc-how-h">
+    <h2 id="cc-how-h">How it works</h2>
+    <ol class="cc-steps">
+      <li><h3>You book online</h3><p>Choose your home size and a day. You'll see the price before you confirm.</p></li>
+      <li><h3>We introduce your cleaner</h3><p>You get their name and photo by text the day before. The same person comes each time.</p></li>
+      <li><h3>We clean, lock up and text you</h3><p>Leave a key or a code. We send a short note when we're done.</p></li>
+    </ol>
+  </section>
+  <section class="cc-quote" aria-labelledby="cc-q-h">
+    <div class="cc-wrap">
+      <h2 id="cc-q-h" class="sr">Reviews</h2>
+      <blockquote>“I was nervous about giving someone a key. Six months later, Ana feels like part of the household.”</blockquote>
+      <p>Linda F. · sample review · <span aria-hidden="true">★★★★★</span> 4.9 from 64 sample reviews</p>
+    </div>
+  </section>
+  <section class="cc-sec cc-wrap cc-two" aria-labelledby="cc-prices-h">
+    <div>
+      <h2 id="cc-prices-h">Prices</h2>
+      <dl class="cc-prices">
+        <div><dt>Regular clean, 1–2 bedrooms</dt><dd>from $140</dd></div>
+        <div><dt>Regular clean, 3–4 bedrooms</dt><dd>from $190</dd></div>
+        <div><dt>Deep clean</dt><dd>from $260</dd></div>
+        <div><dt>Move-out clean</dt><dd>from $300</dd></div>
+      </dl>
+      <p class="cc-note">Supplies included. Every two weeks saves 10%. Oven, fridge, inside windows and laundry can be added when you book.</p>
+    </div>
+    <div class="cc-gallery">
+      <img src="img/table-800.webp" srcset="img/table-480.webp 480w, img/table-800.webp 800w" sizes="(max-width: 860px) 46vw, 22vw" width="800" height="600" loading="lazy" alt="A wooden dining table and chairs in a bright, empty room.">
+      <img src="img/wardrobe-800.webp" srcset="img/wardrobe-480.webp 480w, img/wardrobe-800.webp 800w" sizes="(max-width: 860px) 46vw, 22vw" width="800" height="600" loading="lazy" alt="A wooden wardrobe in a clean white hallway.">
+    </div>
+  </section>
+  <section class="cc-sec cc-wrap cc-two" aria-labelledby="cc-faq-h">
+    <div>
+      <h2 id="cc-faq-h">Before you book</h2>
+      <details><summary>Who will be cleaning my home?</summary><p>One regular cleaner, introduced by name before the first visit. If they're ever away, we'll tell you who's covering.</p></details>
+      <details><summary>How do you look after my key?</summary><p>Keys are labelled with a code, never your address, and stay with your cleaner.</p></details>
+      <details><summary>What if something isn't right?</summary><p>Tell us within 24 hours and we'll come back to fix it, free.</p></details>
+    </div>
+    <div class="cc-contact">
+      <h2>Talk to us</h2>
+      <p><a href="tel:+14035550190">403-555-0190</a></p>
+      <p>Mon – Fri 8 am – 6 pm<br>Sat 9 am – 3 pm</p>
+      <p>Serving all of Calgary and Airdrie.</p>
+      <a class="cc-btn" href="#book" data-book>Book your first clean</a>
+    </div>
+  </section>
+  <footer class="cc-foot cc-wrap">One Clean · Home care in Calgary &amp; Airdrie</footer>
+  <div class="dock"><a href="tel:+14035550190">Call</a><a href="#book" data-book>Book a clean</a></div>
+</div>
+
+</div>
+
+<footer class="os-foot">
+  <p><strong>A One Studio sample website.</strong> One Clean is a made-up business. Prices, people and reviews are examples, and the Book buttons are pretend. Photos are stock images used under the Unsplash Licence, not homes cleaned by this business. Type is self-hosted under the SIL Open Font Licence.</p>
+  <p><a href="../../index.html">← Back to the One Studio portfolio</a></p>
+</footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

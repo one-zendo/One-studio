@@ -1,0 +1,284 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>One Salon · Hair salon sample website in three styles (One Studio)</title>
+<meta name="description" content="One Salon is a made-up hair salon business, shown as one website in three styles: Soft, Bold and Fresh. A One Studio sample of the Starter website.">
+<meta name="theme-color" content="#fbf1ec">
+<meta property="og:title" content="One Salon · A hair salon website in three styles">
+<meta property="og:description" content="One business, three website styles. A One Studio sample.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://onelab-hub.github.io/one-studio/img/work/one-salon-1200.webp">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../shared/os.css">
+<link rel="stylesheet" href="../shared/fonts.css">
+<link rel="stylesheet" href="style.css">
+<script defer src="../shared/os.js"></script>
+</head>
+<body data-style="soft">
+<a class="skip" href="#site">Skip to the website</a>
+
+<!-- One Studio controls: sample notice, portfolio link and style switch. Not part of the business's site. -->
+<p class="os-note"><strong>Sample website.</strong> One Salon is a made-up business. Prices, people and reviews are examples, and the Book buttons are pretend.</p>
+<div class="os-bar" role="region" aria-label="One Studio sample controls">
+  <a class="os-home" href="../../index.html">← <span class="os-long">One Studio </span>portfolio</a>
+  <div class="os-switch" role="group" aria-label="Website style">
+    <button type="button" data-pick="soft" aria-pressed="true">Soft</button>
+    <button type="button" data-pick="bold" aria-pressed="false">Bold</button>
+    <button type="button" data-pick="fresh" aria-pressed="false">Fresh</button>
+  </div>
+</div>
+
+<div id="site" tabindex="-1">
+
+<!-- ============ SOFT: blush, serif and arches ============ -->
+<div class="style is-on" id="s-soft" data-theme="#fbf1ec" aria-label="Soft style">
+  <header class="sa-head sa-wrap">
+    <a class="sa-logo" href="#s-soft"><svg viewBox="0 0 40 40" width="38" height="38" aria-hidden="true"><path d="M8 36V18a12 12 0 0 1 24 0v18" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M20 30c0-7 3-11 7-13-1 5-3 9-7 13zm0 0c0-6-2-9-6-11 0 4 2 8 6 11z" fill="#b4573e"/></svg><span>One Salon</span></a>
+    <nav class="sa-nav" aria-label="Soft style sections"><a href="#sa-menu">Prices</a><a href="#sa-team">Stylists</a><a href="#sa-visit">Visit</a></nav>
+    <a class="sa-btn sa-btn-sm" href="#book" data-book>Book</a>
+  </header>
+
+  <section class="sa-hero sa-wrap" aria-labelledby="sa-h1">
+    <div class="sa-hero-copy">
+      <p class="sa-kicker">Hair salon · Kensington, Calgary</p>
+      <h1 id="sa-h1">Hair that feels like <em>you</em>, only lighter.</h1>
+      <p class="sa-lead">Cuts, colour and blow-dries in a bright two-chair salon, with time to talk before we start.</p>
+      <div class="sa-actions"><a class="sa-btn" href="#book" data-book>Book an appointment</a><a class="sa-link" href="tel:+14035550163">Call 403-555-0163</a></div>
+      <!-- EDIT: announcement --><p class="sa-news">Thursday and Friday evenings now open until 8 pm.</p><!-- /EDIT -->
+    </div>
+    <figure class="sa-arch"><img src="img/balayage-860.webp" srcset="img/balayage-480.webp 480w, img/balayage-860.webp 860w" sizes="(max-width: 760px) 86vw, 38vw" width="860" height="645" fetchpriority="high" alt="Long, softly waved hair with a warm honey balayage, seen from behind against a pink wall."></figure>
+  </section>
+
+  <section class="sa-menu sa-wrap" id="sa-menu" aria-labelledby="sa-menu-h">
+    <h2 id="sa-menu-h">Services &amp; prices</h2>
+    <div class="sa-cols">
+      <div>
+        <h3>Cut &amp; style</h3>
+        <dl class="sa-list">
+          <div><dt>Cut, wash &amp; style</dt><dd>$68</dd><dd class="sa-time">60 min</dd></div>
+          <div><dt>Short cut &amp; clean-up</dt><dd>$42</dd><dd class="sa-time">30 min</dd></div>
+          <div><dt>Blow-dry &amp; style</dt><dd>$45</dd><dd class="sa-time">45 min</dd></div>
+        </dl>
+      </div>
+      <div>
+        <h3>Colour</h3>
+        <dl class="sa-list">
+          <div><dt>Root colour</dt><dd>$95</dd><dd class="sa-time">90 min</dd></div>
+          <div><dt>Full colour</dt><dd>from $130</dd><dd class="sa-time">2 hr</dd></div>
+          <div><dt>Balayage</dt><dd>from $210</dd><dd class="sa-time">3 hr</dd></div>
+        </dl>
+      </div>
+    </div>
+    <p class="sa-note">Prices depend on hair length and thickness. We confirm the price with you before we begin.</p>
+  </section>
+
+  <section class="sa-team sa-wrap" id="sa-team" aria-labelledby="sa-team-h">
+    <h2 id="sa-team-h">Two chairs, two stylists</h2>
+    <div class="sa-people">
+      <article><img src="img/root-480.webp" width="480" height="360" loading="lazy" alt="A stylist rinsing a client's hair at a basin."><h3>Nadia</h3><p>Colour and balayage. Loves soft, low-upkeep blondes that grow out well.</p></article>
+      <article><img src="img/cut-480.webp" width="480" height="360" loading="lazy" alt="A stylist blow-drying a client's long hair with a round brush."><h3>Bea</h3><p>Cuts, curls and blow-dries. Will tell you honestly what your hair will do.</p></article>
+    </div>
+  </section>
+
+  <section class="sa-words sa-wrap" aria-labelledby="sa-words-h">
+    <h2 id="sa-words-h" class="sr">Reviews</h2>
+    <figure><blockquote>“Nadia finally got my blonde right. No brassiness, and it grew out beautifully.”</blockquote><figcaption>Hannah L. · sample review</figcaption></figure>
+    <p class="sa-stars"><span aria-hidden="true">★★★★★</span> 4.9 from 112 sample reviews</p>
+  </section>
+
+  <section class="sa-visit sa-wrap" id="sa-visit" aria-labelledby="sa-visit-h">
+    <div>
+      <h2 id="sa-visit-h">Visit us</h2>
+      <!-- EDIT: address --><p class="sa-addr">123 Sample Street NW, Calgary, AB</p><!-- /EDIT -->
+      <p>Two minutes from Sunnyside station. Street parking on 10th Street.</p>
+      <!-- EDIT: phone --><p><a class="sa-link" href="tel:+14035550163">403-555-0163</a></p><!-- /EDIT -->
+    </div>
+    <div>
+      <h3>Hours</h3>
+      <!-- EDIT: hours -->
+      <table class="sa-hours"><tbody>
+        <tr><th scope="row">Tue – Wed</th><td>10 am – 6 pm</td></tr>
+        <tr><th scope="row">Thu – Fri</th><td>10 am – 8 pm</td></tr>
+        <tr><th scope="row">Saturday</th><td>9 am – 5 pm</td></tr>
+        <tr><th scope="row">Sun – Mon</th><td>Closed</td></tr>
+      </tbody></table>
+      <!-- /EDIT -->
+    </div>
+    <div>
+      <h3>Good to know</h3>
+      <details><summary>Is this your first colour with us?</summary><p>We do a quick patch test at least 48 hours before your appointment.</p></details>
+      <details><summary>Thinking about a big change?</summary><p>Book a free 15-minute chat first. We'll talk through options and price.</p></details>
+      <details><summary>Need to cancel?</summary><p>Please let us know 24 hours ahead so someone else can take the spot.</p></details>
+    </div>
+  </section>
+  <section class="sa-end" aria-labelledby="sa-end-h"><h2 id="sa-end-h">Ready when you are.</h2><a class="sa-btn" href="#book" data-book>Book an appointment</a></section>
+  <footer class="sa-foot sa-wrap">One Salon · Hair salon in Kensington, Calgary · <a href="tel:+14035550163">403-555-0163</a></footer>
+  <div class="dock"><a href="tel:+14035550163">Call</a><a href="#book" data-book>Book</a></div>
+</div>
+
+<!-- ============ BOLD: black, condensed type and photo strips ============ -->
+<div class="style" id="s-bold" data-theme="#0e0e0e" aria-label="Bold style">
+  <header class="sb-head">
+    <a class="sb-logo" href="#s-bold">One<span>/</span>Salon</a>
+    <nav class="sb-nav" aria-label="Bold style sections"><a href="#sb-prices">Prices</a><a href="#sb-visit">Hours</a></nav>
+    <a class="sb-btn" href="#book" data-book>Book now</a>
+  </header>
+
+  <section class="sb-hero" aria-labelledby="sb-h1">
+    <p class="sb-kicker">Kensington, Calgary · Cuts &amp; colour</p>
+    <h1 id="sb-h1">Good hair <span>grows out</span> well.</h1>
+    <div class="sb-strips">
+      <figure><img src="img/cut-860.webp" srcset="img/cut-480.webp 480w, img/cut-860.webp 860w" sizes="(max-width: 760px) 50vw, 25vw" width="860" height="645" fetchpriority="high" alt="A stylist blow-drying long hair with a round brush."><figcaption>Cut</figcaption></figure>
+      <figure><img src="img/balayage-860.webp" srcset="img/balayage-480.webp 480w, img/balayage-860.webp 860w" sizes="(max-width: 760px) 50vw, 25vw" width="860" height="645" alt="Softly waved hair with a honey balayage."><figcaption>Balayage</figcaption></figure>
+      <figure><img src="img/root-860.webp" srcset="img/root-480.webp 480w, img/root-860.webp 860w" sizes="(max-width: 760px) 50vw, 25vw" width="860" height="645" alt="A client's hair being rinsed at the basin."><figcaption>Colour</figcaption></figure>
+      <figure><img src="img/updo-860.webp" srcset="img/updo-480.webp 480w, img/updo-860.webp 860w" sizes="(max-width: 760px) 50vw, 25vw" width="860" height="645" alt="A braided updo with a red hair ornament."><figcaption>Updo</figcaption></figure>
+    </div>
+    <div class="sb-intro">
+      <p>Two stylists. Honest advice. Colour that still looks good in week eight.</p>
+      <div class="sb-actions"><a class="sb-btn sb-btn-lg" href="#book" data-book>Book an appointment</a><a class="sb-call" href="tel:+14035550163">403-555-0163</a></div>
+    </div>
+  </section>
+
+  <section class="sb-prices" id="sb-prices" aria-labelledby="sb-prices-h">
+    <h2 id="sb-prices-h">Prices</h2>
+    <ol class="sb-rows">
+      <li><span class="sb-n">01</span><h3>Cut, wash &amp; style</h3><p>60 min</p><strong>$68</strong></li>
+      <li><span class="sb-n">02</span><h3>Short cut &amp; clean-up</h3><p>30 min</p><strong>$42</strong></li>
+      <li><span class="sb-n">03</span><h3>Blow-dry &amp; style</h3><p>45 min</p><strong>$45</strong></li>
+      <li><span class="sb-n">04</span><h3>Root colour</h3><p>90 min</p><strong>$95</strong></li>
+      <li><span class="sb-n">05</span><h3>Full colour</h3><p>2 hr</p><strong><small>from</small> $130</strong></li>
+      <li><span class="sb-n">06</span><h3>Balayage</h3><p>3 hr</p><strong><small>from</small> $210</strong></li>
+    </ol>
+    <p class="sb-note">Longer or thicker hair can take more time and product. We always confirm the price before we start.</p>
+  </section>
+
+  <section class="sb-quote" aria-labelledby="sb-quote-h">
+    <h2 id="sb-quote-h" class="sr">Reviews</h2>
+    <blockquote>“Bea listens. My curls have never looked this good.”</blockquote>
+    <p>Jordan T. · sample review <span aria-hidden="true">·</span> <span aria-hidden="true">★★★★★</span> 4.9 from 112 sample reviews</p>
+  </section>
+
+  <section class="sb-team" aria-labelledby="sb-team-h">
+    <h2 id="sb-team-h">Who's cutting</h2>
+    <div class="sb-people">
+      <article><h3>Nadia</h3><p>Colour &amp; balayage. Soft blondes, rich brunettes, no brass.</p></article>
+      <article><h3>Bea</h3><p>Cuts &amp; curls. Shapes that work on day three, not just today.</p></article>
+    </div>
+  </section>
+
+  <section class="sb-visit" id="sb-visit" aria-labelledby="sb-visit-h">
+    <div class="sb-visit-in">
+      <h2 id="sb-visit-h">Open late Thursday &amp; Friday.</h2>
+      <table class="sb-hours"><tbody>
+        <tr><th scope="row">Tue – Wed</th><td>10 – 6</td></tr>
+        <tr><th scope="row">Thu – Fri</th><td>10 – 8</td></tr>
+        <tr><th scope="row">Sat</th><td>9 – 5</td></tr>
+        <tr><th scope="row">Sun – Mon</th><td>Closed</td></tr>
+      </tbody></table>
+      <div class="sb-where">
+        <p>123 Sample Street NW, Calgary, AB</p>
+        <p>Near Sunnyside station · Street parking on 10th St</p>
+        <p>First colour with us? A quick patch test 48 hours before. Cancel 24 hours ahead, please.</p>
+      </div>
+      <a class="sb-btn sb-btn-lg sb-btn-dark" href="#book" data-book>Book now</a>
+    </div>
+  </section>
+  <footer class="sb-foot">One Salon · Kensington, Calgary · <a href="tel:+14035550163">403-555-0163</a></footer>
+  <div class="dock"><a href="tel:+14035550163">Call</a><a href="#book" data-book>Book now</a></div>
+</div>
+
+<!-- ============ FRESH: mint, rounded and friendly tiles ============ -->
+<div class="style" id="s-fresh" data-theme="#f2faf6" aria-label="Fresh style">
+  <header class="sc-head sc-wrap">
+    <a class="sc-logo" href="#s-fresh"><span class="sc-dot" aria-hidden="true"></span>one salon</a>
+    <a class="sc-btn sc-btn-sm" href="#book" data-book>Book</a>
+  </header>
+
+  <section class="sc-bento sc-wrap" aria-labelledby="sc-h1">
+    <div class="sc-tile sc-main">
+      <p class="sc-pill">Hair salon in Kensington</p>
+      <h1 id="sc-h1">Hi! Let's make your hair easy.</h1>
+      <p>Friendly cuts and colour, with a stylist who explains what they're doing and how to keep it looking good at home.</p>
+      <div class="sc-actions"><a class="sc-btn" href="#book" data-book>Book online</a><a class="sc-ghost" href="tel:+14035550163">Call us</a></div>
+    </div>
+    <figure class="sc-tile sc-photo"><img src="img/cut-860.webp" srcset="img/cut-480.webp 480w, img/cut-860.webp 860w" sizes="(max-width: 760px) 92vw, 40vw" width="860" height="645" fetchpriority="high" alt="A stylist blow-drying a client's long hair with a round brush."></figure>
+    <div class="sc-tile sc-rate"><p class="sc-big">4.9</p><p><span aria-hidden="true">★★★★★</span><br>112 sample reviews</p></div>
+    <div class="sc-tile sc-late"><p class="sc-big">8 pm</p><p>Open late on Thursday and Friday</p></div>
+    <div class="sc-tile sc-new"><p class="sc-big">15 min</p><p>Free chat before a big change</p></div>
+  </section>
+
+  <section class="sc-sec sc-wrap" id="sc-menu" aria-labelledby="sc-menu-h">
+    <h2 id="sc-menu-h">What would you like?</h2>
+    <div class="sc-groups">
+      <article class="sc-group sc-g1"><h3>Cuts</h3><ul>
+        <li><span>Cut, wash &amp; style</span><span>$68</span></li>
+        <li><span>Short cut &amp; clean-up</span><span>$42</span></li>
+        <li><span>Blow-dry &amp; style</span><span>$45</span></li></ul></article>
+      <article class="sc-group sc-g2"><h3>Colour</h3><ul>
+        <li><span>Root colour</span><span>$95</span></li>
+        <li><span>Full colour</span><span>from $130</span></li>
+        <li><span>Balayage</span><span>from $210</span></li></ul></article>
+      <article class="sc-group sc-g3"><h3>Special days</h3><ul>
+        <li><span>Updo or event style</span><span>$75</span></li>
+        <li><span>Bridal trial</span><span>$90</span></li>
+        <li><span>Kids' cut (under 12)</span><span>$30</span></li></ul></article>
+    </div>
+    <p class="sc-note">Not sure what to book? Pick “Free chat” online and we'll work it out together.</p>
+  </section>
+
+  <section class="sc-sec sc-wrap" aria-labelledby="sc-team-h">
+    <h2 id="sc-team-h">Meet your stylists</h2>
+    <div class="sc-people">
+      <article><span class="sc-av sc-av1" aria-hidden="true">N</span><div><h3>Nadia</h3><p>Colour person. Ask her about low-upkeep blonde.</p></div></article>
+      <article><span class="sc-av sc-av2" aria-hidden="true">B</span><div><h3>Bea</h3><p>Curl whisperer. Cuts that work on day three.</p></div></article>
+    </div>
+  </section>
+
+  <section class="sc-sec sc-wrap" aria-labelledby="sc-rev-h">
+    <h2 id="sc-rev-h">Happy hair days</h2>
+    <div class="sc-reviews">
+      <figure><blockquote>“Easy to book online and they're always on time.”</blockquote><figcaption>Sofia M. · sample</figcaption></figure>
+      <figure><blockquote>“Nadia finally got my blonde right. No brassiness.”</blockquote><figcaption>Hannah L. · sample</figcaption></figure>
+      <figure><blockquote>“Bea listens. My curls have never looked this good.”</blockquote><figcaption>Jordan T. · sample</figcaption></figure>
+    </div>
+  </section>
+
+  <section class="sc-sec sc-wrap sc-visit" aria-labelledby="sc-visit-h">
+    <div class="sc-tile sc-v1">
+      <h2 id="sc-visit-h">Come say hi</h2>
+      <p class="sc-addr">123 Sample Street NW, Calgary</p>
+      <p>Near Sunnyside station, with street parking on 10th Street.</p>
+      <p><a class="sc-ghost" href="tel:+14035550163">403-555-0163</a></p>
+    </div>
+    <div class="sc-tile sc-v2">
+      <h3>Hours</h3>
+      <table class="sc-hours"><tbody>
+        <tr><th scope="row">Tue – Wed</th><td>10 am – 6 pm</td></tr>
+        <tr><th scope="row">Thu – Fri</th><td>10 am – 8 pm</td></tr>
+        <tr><th scope="row">Saturday</th><td>9 am – 5 pm</td></tr>
+        <tr><th scope="row">Sun – Mon</th><td>Closed</td></tr>
+      </tbody></table>
+    </div>
+    <div class="sc-tile sc-v3">
+      <h3>Good to know</h3>
+      <p>First colour with us? We do a quick patch test 48 hours before.</p>
+      <p>Can't make it? Let us know 24 hours ahead.</p>
+      <a class="sc-btn" href="#book" data-book>Book online</a>
+    </div>
+  </section>
+  <footer class="sc-foot sc-wrap">one salon · Kensington, Calgary</footer>
+  <div class="dock"><a href="tel:+14035550163">Call</a><a href="#book" data-book>Book online</a></div>
+</div>
+
+</div>
+
+<footer class="os-foot">
+  <p><strong>A One Studio sample website.</strong> One Salon is a made-up business. Prices, people and reviews are examples, and the Book buttons are pretend. Photos are stock images used under the Unsplash Licence, not work from this salon. Type is self-hosted under the SIL Open Font Licence.</p>
+  <p><a href="../../index.html">← Back to the One Studio portfolio</a></p>
+</footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
