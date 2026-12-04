@@ -17,6 +17,8 @@ from html.parser import HTMLParser
 from urllib.parse import unquote, urlsplit
 
 SKIP_DIRS = {".git", ".github", "node_modules", "review", "studies", "portfolio-preview", "scripts"}
+IMAGE_EXT = (".jpg", ".jpeg", ".png", ".webp", ".avif", ".gif")
+MAX_IMAGE_KB = 300  # same limit as ops/brand-facts.json thresholds.max_image_kb
 EXTERNAL = ("http://", "https://", "//", "mailto:", "tel:", "sms:", "javascript:", "data:")
 
 
@@ -35,6 +37,12 @@ class Page(HTMLParser):
         self.empty_links = []
         self.demo_booking = []  # sample-site booking buttons (placeholder dialog)
         self._a_stack = []
+        self.h1_lines = []
+        self.imgs_unsized = []
+        self.style_switch = False  # "One ___" samples show one style (and one h1) at a time
+        self.inline_css = ""
+        self.css_links = []
+        self._in_style = False
 
     def handle_starttag(self, tag, attrs):
         a = dict(attrs)
@@ -60,6 +68,16 @@ class Page(HTMLParser):
         elif tag == "img":
             if "alt" not in a:
                 self.imgs_no_alt.append((a.get("src", "?"), line))
+            if not a.get("width") or not a.get("height"):
+                self.imgs_unsized.append((a.get("src", "?"), line))
+        elif tag == "h1":
+            self.h1_lines.append(line)
+        elif tag == "style":
+            self._in_style = True
+        if "os-switch" in (a.get("class") or "").split():
+            self.style_switch = True
+        if tag == "link" and "stylesheet" in (a.get("rel") or "").lower().split() and a.get("href"):
+            self.css_links.append(a["href"])
         if tag == "a":
             href = a.get("href")
             if href is not None:
@@ -89,6 +107,8 @@ class Page(HTMLParser):
     def handle_endtag(self, tag):
         if tag == "title":
             self._in_title = False
+        elif tag == "style":
+            self._in_style = False
         elif tag == "a" and self._a_stack:
             href, line, labelled, has_content = self._a_stack.pop()
             if href is not None and not labelled and not has_content:
@@ -97,6 +117,8 @@ class Page(HTMLParser):
     def handle_data(self, data):
         if self._in_title:
             self.title += data
+        if self._in_style:
+            self.inline_css += data
         if self._a_stack and data.strip():
             self._a_stack[-1][3] = True
 
@@ -122,6 +144,14 @@ def resolve(page_path, url, root):
     if path.endswith("/") or os.path.isdir(target):
         target = os.path.join(target, "index.html")
     return (target, parts.fragment)
+
+
+ANIM_RE = re.compile(r"@keyframes|(?<![-\w])animation(?:-name)?\s*:\s*(?!\s|none\b)[^;}]+", re.I)
+
+
+def css_animates_without_reduced_motion(css):
+    """True if the CSS animates but never mentions prefers-reduced-motion."""
+    return bool(ANIM_RE.search(css)) and "prefers-reduced-motion" not in css
 
 
 def check(root, launch):
@@ -159,6 +189,12 @@ def check(root, launch):
             errors.append(f"{r}: missing mobile viewport meta tag")
         for src, line in p.imgs_no_alt:
             errors.append(f"{r}:{line}: image has no alt text ({src})")
+        for src, line in p.imgs_unsized:
+            warns.append(f"{r}:{line}: image has no width/height, so the page can jump while it loads ({src})")
+        if len(p.h1_lines) > 1 and not p.style_switch:
+            warns.append(f"{r}: {len(p.h1_lines)} <h1> headings (lines {', '.join(map(str, p.h1_lines))}); use one per page")
+        if css_animates_without_reduced_motion(p.inline_css):
+            warns.append(f"{r}: inline CSS animates but has no prefers-reduced-motion rule")
         for href, line in p.empty_links:
             errors.append(f"{r}:{line}: link has no text or label ({href})")
         for href, line in p.tel_links:
@@ -192,6 +228,30 @@ def check(root, launch):
             if frag and target.endswith(".html") and target in pages:
                 if frag not in pages[target][0].ids and frag != "top":
                     errors.append(f"{r}:{line}: anchor #{frag} not found in {rel(target)}")
+
+    # Stylesheets: animation needs a reduced-motion rule (in the same file or the page's other CSS)
+    css_text = {}
+    for d, dirs, files in os.walk(root):
+        dirs[:] = sorted(x for x in dirs if x not in SKIP_DIRS)
+        for f in sorted(files):
+            fp = os.path.join(d, f)
+            if f.endswith(".css"):
+                with open(fp, encoding="utf-8", errors="replace") as fh:
+                    css_text[fp] = fh.read()
+            elif f.lower().endswith(IMAGE_EXT):
+                kb = os.path.getsize(fp) / 1024
+                if kb > MAX_IMAGE_KB:
+                    warns.append(f"{rel(fp)}: image is {kb:.0f} KB (limit {MAX_IMAGE_KB} KB); compress or resize it")
+    for path, (p, text) in pages.items():
+        linked = []
+        for href in p.css_links:
+            res = resolve(path, href.strip(), root)
+            if res and res[0] in css_text:
+                linked.append(res[0])
+        all_css = p.inline_css + "".join(css_text[c] for c in linked)
+        for c in linked:
+            if css_animates_without_reduced_motion(css_text[c]) and "prefers-reduced-motion" not in all_css:
+                warns.append(f"{rel(path)}: {rel(c)} animates but no stylesheet on the page has a prefers-reduced-motion rule")
 
     for title, where in titles.items():
         if len(where) > 1:
