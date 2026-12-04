@@ -23,7 +23,7 @@ window.DETAILS = {
   mapLink: "https://www.openstreetmap.org/search?query=Northwest%20Calgary",
   phone: "403-555-0142",
 
-  // The client's own booking page (MoeGo, Square Appointments, Gingr…).
+  // The client's own booking page (MoeGo, Gingr, Time To Pet, Square Appointments…).
   // Leave empty in samples: the Book buttons then explain what they would do.
   bookingUrl: "",
 
