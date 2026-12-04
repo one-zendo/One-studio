@@ -5,7 +5,8 @@ The business side of One Studio (roles, approvals, weekly rhythm, client communi
 ## Roles in short
 - **Founder (Zee):** approves commitments, money, outreach templates, each site's final preview and go-live. Does not review leads, drafts or internal handoffs.
 - **Grokbot:** runs the business side and client communication as Zee's assistant, does prospect research (One OS sections 3 and 7; Dot is no longer on the team), runs the job orchestrator and opens Claude sessions when there is work.
-- **Claude:** design, site copy, builds, testing, this repository and the portfolio site.
+- **Claude:** design, site copy, builds, testing, this repository and the portfolio site. Client builds stay Claude-only.
+- **Codex (ChatGPT):** independent reviewer of every Claude pull request before Grokbot merges it; may also build on this portfolio repository only while Claude is paused or at its usage limit, with the same QA gate and Grokbot's review. Reviewed 18 December 2026.
 - **QA bot (`scripts/qa.py`):** automatic technical checks.
 
 ## Handoffs
@@ -24,7 +25,7 @@ Use it only for general procedures and approved public website source. Never com
 1. Sync main before editing and preserve unrelated work.
 2. Work on a branch and open a pull request.
 3. The QA bot must pass. Fix every error; never weaken a check.
-4. Claude may merge its own pull requests. The portfolio deploys from main and stops if QA fails.
+4. Every Claude pull request is reviewed by Codex before Grokbot merges it. The portfolio deploys from main and stops if QA fails.
 5. Report changed files, evidence and open items. Never mark unverified work complete.
 
 ## Start prompt for any agent
