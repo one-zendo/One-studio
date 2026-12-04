@@ -1,0 +1,11 @@
+{
+  "SIMULATION": true,
+  "business_name": "Example Grooming (fictional)",
+  "category": "pet",
+  "city": "Calgary, AB",
+  "package": "Starter CA$189",
+  "booking_link": "https://example.com/book",
+  "phone": "403-555-0100",
+  "services": ["Full groom", "Bath and tidy", "Nail trim"],
+  "hosting_route": "Care (One Studio hosts) | Self-host (ZIP + guide)"
+}

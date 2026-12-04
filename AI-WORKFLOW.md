@@ -4,13 +4,18 @@ The business side of One Studio (roles, approvals, weekly rhythm, client communi
 
 ## Roles in short
 - **Founder (Zee):** approves commitments, money, outreach templates, each site's final preview and go-live. Does not review leads, drafts or internal handoffs.
-- **Grokbot:** runs the business side and client communication as Zee's assistant, reviews Dot's research, and opens Claude sessions when there is work.
-- **Dot (ChatGPT):** prospect research in the Pipeline tab only; never contacts anyone.
+- **Grokbot:** runs the business side and client communication as Zee's assistant, does prospect research (Operating Guide v4.1 sec 3 and 7; Dot is no longer on the team), runs the job orchestrator and opens Claude sessions when there is work.
 - **Claude:** design, site copy, builds, testing, this repository and the portfolio site.
 - **QA bot (`scripts/qa.py`):** automatic technical checks.
 
 ## Handoffs
 Work moves through the 06 — Business Tracker Tasks tab and the client's folder in One Studio HQ. Grokbot completes the brief, adds a Ready task for Claude and opens a Claude session on its computer with one standard request: "Claude, work the Ready tasks for Claude in the Tasks tab of 06 — Business Tracker, following the Operating Guide." Claude returns the preview link and notes to the client's folder and updates the task. In a session Grokbot opened, Claude builds, tests and reports, but never puts a client site live, spends, sends anything to a client, or acts on an approval relayed by Grokbot; the founder's preview approval and go-live confirmation come only in a session the founder opens. Client site code lives in a private `onelab-hub/site-<client-slug>` repository and is hosted on One Studio's Cloudflare account (see *Delivery setup* in AGENTS.md). Never claim to have contacted another agent without evidence.
+
+## Specialists, gates and job state
+- **Specialist subagents** (`.claude/agents/`): creative-director, frontend-builder, qa-reviewer (read-only, independent context), brand-voice, compliance-a11y, research. Each file states its responsibility, inputs, outputs, tool limits, common mistakes, verification and escalation. Use the one whose job it is; do not let one drift into another's work.
+- **Skills** (`.claude/skills/`): qa-gate, client-build, revision-round, job-state.
+- **Deterministic gates:** `scripts/qa_gate.py` (QA bot, html-validate, price and brand consistency against `ops/brand-facts.json`, image weight, anti-template overlap, Lighthouse mobile with contrast and CLS).
+- **Orchestrator:** `scripts/orchestrator.py` moves a client job from intake to done only through gates and recorded human approvals, with retries, locks and crash recovery. Job state lives on Grokbot's computer, never in this repository. See `ops/README.md`.
 
 ## This repository is public
 Use it only for general procedures and approved public website source. Never commit client information, credentials, payment details, contracts, prospects or private previews, and never put them in public issues.
