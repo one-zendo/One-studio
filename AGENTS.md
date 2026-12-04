@@ -4,7 +4,7 @@ Act as One Studio's autonomous creative director, designer and developer. From a
 
 ## Team and coordination
 
-Read [AI-WORKFLOW.md](AI-WORKFLOW.md) before starting assignments. It covers handoffs, privacy and the repository workflow, and points to the Start Here guide for the business side. The founder's latest explicit approvals take precedence. All design and acceptance standards below remain in force.
+Read [AI-WORKFLOW.md](AI-WORKFLOW.md) before starting assignments. It covers handoffs, privacy and the repository workflow, and points to One OS for the business side. The founder's latest explicit approvals take precedence. All design and acceptance standards below remain in force.
 
 Claude leads concepts, previews, art direction, site copy, implementation and technical QA; Grokbot runs the business side (prospects, outreach, clients, briefs, invoices); the founder approves commitments, money and go-live. Use one primary owner per task. Claude develops and compares design directions in one production pass; do not ask another model to duplicate them. A second opinion from another model is optional, only for a specific concern; if none was done, do not claim independent review. The qa-reviewer subagent (`.claude/agents/qa-reviewer.md`) runs in its own context with read-only tools and counts as the independent review only when its scorecard is saved with the job; it never fixes what it reviews.
 
