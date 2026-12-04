@@ -12,6 +12,8 @@
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://onelab-hub.github.io/one-studio/img/work/one-pet-1200.webp">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/bricolage.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/figtree.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../shared/fonts.css">
 <link rel="stylesheet" href="style.css">
 <script src="details.js"></script>
@@ -63,7 +65,7 @@
         <p class="p-news" data-if="announcement"><span data-f="announcement"></span></p>
       </div>
       <div class="p-hero-photo">
-        <img src="img/schnauzer-1100.webp" srcset="img/schnauzer-640.webp 640w, img/schnauzer-1100.webp 1100w" sizes="(max-width: 760px) 100vw, 46vw" width="1100" height="1375" loading="lazy" alt="A grey and white miniature schnauzer with a fresh trim and fluffy ears, in front of a yellow wall.">
+        <img src="img/schnauzer-1100.webp" srcset="img/schnauzer-640.webp 640w, img/schnauzer-1100.webp 1100w" sizes="(max-width: 760px) 100vw, 46vw" width="1100" height="1375" fetchpriority="high" alt="A grey and white miniature schnauzer with a fresh trim and fluffy ears, in front of a yellow wall.">
       </div>
     </div>
   </section>
@@ -131,7 +133,7 @@
     </div>
   </section>
 
-  <footer class="p-foot"><span class="p-foot-mark" data-f="name"></span><span><span data-f="kind"></span> · <span data-f="area"></span> · <a data-href="tel"><span data-f="phone"></span></a></span></footer>
+  <footer class="p-foot"><span class="p-foot-mark" data-f="name"></span><span><span data-f="kind"></span> · <span data-f="area"></span> · <a data-href="tel" href="tel:+14035550142"><span data-f="phone">403-555-0142</span></a></span></footer>
 </div>
 
 <!-- ============ WARM: the groomer down the street (minimal) ============ -->
@@ -157,7 +159,7 @@
       <p class="w-news" data-if="announcement"><span data-f="announcement"></span></p>
     </div>
     <figure class="w-hero-photo">
-      <img src="img/shihtzu-bow-760.webp" srcset="img/shihtzu-bow-480.webp 480w, img/shihtzu-bow-760.webp 760w" sizes="(max-width: 760px) 80vw, 34vw" width="760" height="950" fetchpriority="high" alt="A black and white shih tzu with a red bow in its topknot, tongue out, against a pale wall.">
+      <img src="img/shihtzu-bow-760.webp" srcset="img/shihtzu-bow-480.webp 480w, img/shihtzu-bow-760.webp 760w" sizes="(max-width: 760px) 80vw, 34vw" width="760" height="950" alt="A black and white shih tzu with a red bow in its topknot, tongue out, against a pale wall.">
       <figcaption>Topknot &amp; bow, fresh off the table.</figcaption>
     </figure>
   </section>
@@ -201,7 +203,7 @@
     </div>
   </section>
 
-  <footer class="w-foot w-wrap"><span data-f="name"></span> · <span data-f="kind"></span> in <span data-f="area"></span> · <a data-href="tel"><span data-f="phone"></span></a></footer>
+  <footer class="w-foot w-wrap"><span data-f="name"></span> · <span data-f="kind"></span> in <span data-f="area"></span> · <a data-href="tel" href="tel:+14035550142"><span data-f="phone">403-555-0142</span></a></footer>
 </div>
 
 <!-- ============ CALM: a quiet spa visit, photo beside the page ============ -->
@@ -255,7 +257,7 @@
         <div class="faq" data-list="policies"></div>
       </section>
 
-      <footer class="c-foot"><span data-f="name"></span> · <span data-f="area"></span> · <a data-href="tel"><span data-f="phone"></span></a></footer>
+      <footer class="c-foot"><span data-f="name"></span> · <span data-f="area"></span> · <a data-href="tel" href="tel:+14035550142"><span data-f="phone">403-555-0142</span></a></footer>
     </div>
   </div>
 </div>
@@ -268,7 +270,7 @@
 </footer>
 
 <nav class="dock" aria-label="Quick actions">
-  <a class="dock-call" data-href="tel">Call</a>
+  <a class="dock-call" data-href="tel" href="tel:+14035550142">Call</a>
   <a class="dock-book" href="#book" data-book>Book a groom</a>
 </nav>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
