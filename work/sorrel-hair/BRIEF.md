@@ -3,7 +3,7 @@
 One Studio portfolio sample 05. **Made-up business.** No client information. Replaces Little Swatch (removed 2026-12-01 at the founder's request).
 
 ## Brief
-The founder asked to delete the old salon sample and start a fresh design, in the "Soft & natural" direction from the salon concept canvas, and to focus samples on local businesses. Built at **Starter scale** (CA$149 package): three pages and a "Book" button linked to the salon's booking app, so prospects see exactly what they would get.
+The founder asked to delete the old salon sample and start a fresh design, in the "Soft & natural" direction from the salon concept canvas, and to focus samples on local businesses. Built at **Starter scale** (CA$189 package): three pages and a "Book" button linked to the salon's booking app, so prospects see exactly what they would get.
 
 ## Business as defined
 - **Name:** Sorrel Hair Studio, a two-chair hair studio on 16 Avenue NW, Crescent Heights, Calgary. No street number. Phone 403-555-0163 (555 sample range).

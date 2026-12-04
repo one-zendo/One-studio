@@ -21,7 +21,7 @@
 <a class="skip" href="#site">Skip to the website</a>
 
 <!-- One Studio controls: sample notice, portfolio link and style switch. Not part of the business's site. -->
-<p class="os-note"><strong>Sample website.</strong> One Clean is a made-up business. Prices, people and reviews are examples, and the Book buttons are pretend.</p>
+<aside class="os-note" aria-label="Sample notice"><strong>Sample website.</strong> One Clean is a made-up business. Prices, people and reviews are examples, and the Book buttons are pretend. <a class="os-note-start" href="../../contact.html">Want a site like this? Get my site started →</a></aside>
 <div class="os-bar" role="region" aria-label="One Studio sample controls">
   <a class="os-home" href="../../index.html">← <span class="os-long">One Studio </span>portfolio</a>
   <div class="os-switch" role="group" aria-label="Website style">
@@ -29,12 +29,13 @@
     <button type="button" data-pick="sunny" aria-pressed="false">Sunny</button>
     <button type="button" data-pick="trusted" aria-pressed="false">Trusted</button>
   </div>
+  <a class="os-start" href="../../contact.html">Get my site started</a>
 </div>
 
-<div id="site" tabindex="-1">
+<main id="site" tabindex="-1">
 
 <!-- ============ CHECKLIST: a room-by-room checklist in cobalt ============ -->
-<div class="style is-on" id="s-checklist" data-theme="#ffffff" aria-label="Checklist style">
+<div class="style is-on" id="s-checklist" data-theme="#ffffff">
   <header class="ca-head ca-wrap">
     <a class="ca-logo" href="#s-checklist"><svg viewBox="0 0 28 28" width="28" height="28" aria-hidden="true"><rect width="28" height="28" rx="7" fill="#1f4fd8"/><path d="M8 14.5l4 4 8-9" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>One Clean</a>
     <nav class="ca-nav" aria-label="Checklist style sections"><a href="#ca-incl">What we clean</a><a href="#ca-prices">Prices</a><a href="#ca-faq">Questions</a></nav>
@@ -48,7 +49,7 @@
       <div class="ca-actions"><a class="ca-btn" href="#book" data-book>Book a clean</a><a class="ca-link" href="tel:+14035550190">or call 403-555-0190</a></div>
       <ul class="ca-ticks"><li>Same cleaner each visit</li><li>All supplies included</li><li>Not right? We come back free</li></ul>
     </div>
-    <div class="ca-card" aria-label="An example cleaning checklist">
+    <div class="ca-card" role="group" aria-label="An example cleaning checklist">
       <img src="img/kitchen-1000.webp" srcset="img/kitchen-600.webp 600w, img/kitchen-1000.webp 1000w" sizes="(max-width: 860px) 92vw, 40vw" width="1000" height="1067" fetchpriority="high" alt="A bright, tidy kitchen and dining table with the garden doors open.">
       <div class="ca-list">
         <p class="ca-list-h">Kitchen checklist</p>
@@ -104,7 +105,7 @@
 </div>
 
 <!-- ============ SUNNY: lemon yellow, pick your home size ============ -->
-<div class="style" id="s-sunny" data-theme="#fff3a8" aria-label="Sunny style">
+<div class="style" id="s-sunny" data-theme="#fff3a8">
   <header class="cb-head">
     <a class="cb-logo" href="#s-sunny">one<b>clean</b></a>
     <a class="cb-btn cb-btn-sm" href="#book" data-book>Book</a>
@@ -116,7 +117,7 @@
       <div class="cb-actions"><a class="cb-btn" href="#book" data-book>Book a clean</a><a class="cb-tel" href="tel:+14035550190">403-555-0190</a></div>
     </div>
     <div class="cb-pics">
-      <img class="cb-p1" src="img/kitchen-1000.webp" srcset="img/kitchen-600.webp 600w, img/kitchen-1000.webp 1000w" sizes="(max-width: 860px) 70vw, 34vw" width="1000" height="1067" fetchpriority="high" alt="A bright, tidy kitchen and dining table.">
+      <img class="cb-p1" src="img/kitchen-1000.webp" srcset="img/kitchen-600.webp 600w, img/kitchen-1000.webp 1000w" sizes="(max-width: 860px) 70vw, 34vw" width="1000" height="1067" alt="A bright, tidy kitchen and dining table.">
       <img class="cb-p2" src="img/desk-480.webp" width="480" height="360" alt="A neat desk and chair by a sunny window.">
     </div>
   </section>
@@ -157,7 +158,7 @@
 </div>
 
 <!-- ============ TRUSTED: a calm, careful page about who comes into your home ============ -->
-<div class="style" id="s-trusted" data-theme="#f7f4ee" aria-label="Trusted style">
+<div class="style" id="s-trusted" data-theme="#f7f4ee">
   <header class="cc-head cc-wrap">
     <a class="cc-logo" href="#s-trusted">One Clean <span>Home care</span></a>
     <a class="cc-tel" href="tel:+14035550190">403-555-0190</a>
@@ -170,7 +171,7 @@
       <p class="cc-lead">Letting someone into your home takes trust. That's why you'll always know who's coming, what they'll do, and what it costs, before they arrive.</p>
       <div class="cc-actions"><a class="cc-btn" href="#book" data-book>Book your first clean</a><a class="cc-link" href="#cc-how">How it works</a></div>
     </div>
-    <figure class="cc-photo"><img src="img/kitchen-1000.webp" srcset="img/kitchen-600.webp 600w, img/kitchen-1000.webp 1000w" sizes="(max-width: 860px) 100vw, 46vw" width="1000" height="1067" fetchpriority="high" alt="A bright, tidy kitchen and dining table with the garden doors open."></figure>
+    <figure class="cc-photo"><img src="img/kitchen-1000.webp" srcset="img/kitchen-600.webp 600w, img/kitchen-1000.webp 1000w" sizes="(max-width: 860px) 100vw, 46vw" width="1000" height="1067" alt="A bright, tidy kitchen and dining table with the garden doors open."></figure>
   </section>
   <section class="cc-sec cc-wrap" id="cc-how" aria-labelledby="cc-how-h">
     <h2 id="cc-how-h">How it works</h2>
@@ -222,7 +223,7 @@
   <div class="dock"><a href="tel:+14035550190">Call</a><a href="#book" data-book>Book a clean</a></div>
 </div>
 
-</div>
+</main>
 
 <footer class="os-foot">
   <p><strong>A One Studio sample website.</strong> One Clean is a made-up business. Prices, people and reviews are examples, and the Book buttons are pretend. Photos are stock images used under the Unsplash Licence, not homes cleaned by this business. Type is self-hosted under the SIL Open Font Licence.</p>

@@ -334,3 +334,8 @@ a{color:inherit}
   .p-sub{display:none}
 }
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important}}
+/* "I want this" path from every sample to the contact page */
+.os-start{text-decoration:none;font-weight:700;background:#1b1b1b;color:#fff;border-radius:999px;padding:0 16px;min-height:38px;display:inline-flex;align-items:center;white-space:nowrap}
+.os-start:hover{background:#000;text-decoration:underline}
+.os-note-start{display:none;color:#fff;font-weight:700;margin-left:4px}
+@media (max-width:700px){.os-start{display:none}.os-note-start{display:inline-block;padding:6px 0}}
