@@ -325,3 +325,9 @@ form .button{width:100%}
 @media (max-width:1020px){.cat-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
 @media (max-width:560px){.cat-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (prefers-reduced-motion:reduce){.cat-phone{transition:none}.cat-grid a:hover .cat-phone{transform:none}}
+/* home: process link spans the whole step row */
+.steps-more{margin:28px 0 0;padding-top:8px;border-top:1px solid var(--line);display:flex;justify-content:center}
+/* short pages: no empty band above the footer */
+main>.section:last-child{padding-bottom:clamp(16px,2vw,24px)}
+.notfound{padding-block:clamp(48px,7vw,88px) clamp(16px,2vw,24px)}
+.notfound ul{background:var(--surface);border-radius:var(--radius);padding:8px 24px;margin-top:32px;width:fit-content;max-width:100%}
