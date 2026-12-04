@@ -1,0 +1,25 @@
+name: Ops checks
+on:
+  pull_request:
+  push:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  ops:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Orchestrator tests (gates, retries, locks, crash recovery)
+        run: python3 scripts/test_orchestrator.py
+      - name: Price and brand consistency against 01 (ops/brand-facts.json)
+        run: |
+          python3 - <<'PY'
+          import sys; sys.path.insert(0, "scripts"); import qa_gate as q
+          r = q.check_prices_and_brand(".")
+          for line in r["detail"] + r.get("warnings", []): print(line)
+          sys.exit(0 if r["pass"] else 1)
+          PY

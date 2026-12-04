@@ -1,0 +1,51 @@
+{
+  "_source": "01 \u2014 Services & Pricing (Drive 160P0YJJOfLQTouVNUehLurbI7Q5LjB3KOlCmqLk1gNE), approved 2-3 Dec 2026. Update ONLY after Zee changes 01. qa_gate.py fails any page that shows a CA$ amount not listed here.",
+  "_version": "01 as of 2026-12-03",
+  "allowed_cad_amounts": [
+    189,
+    95,
+    94,
+    49,
+    650,
+    950,
+    1250,
+    1850,
+    500,
+    750,
+    1400,
+    150,
+    400
+  ],
+  "retired_cad_amounts": [
+    149,
+    100
+  ],
+  "starter": {
+    "price": 189,
+    "deposit": 95,
+    "balance": 94,
+    "revision_rounds": 2
+  },
+  "care_monthly": 49,
+  "banned_phrases": [
+    "founding-client price",
+    "founding client price",
+    "Independent Web Designer",
+    "3 revision rounds",
+    "three revision rounds"
+  ],
+  "thresholds": {
+    "lighthouse_mobile": {
+      "performance": 90,
+      "accessibility": 95,
+      "best-practices": 95
+    },
+    "max_contrast_failures": 0,
+    "max_cls": 0.1,
+    "max_image_kb": 300,
+    "max_template_similarity": 0.5
+  },
+  "voice_warnings": [
+    "small businesses"
+  ]
+}

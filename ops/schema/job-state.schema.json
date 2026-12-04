@@ -1,0 +1,21 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "One Studio job state",
+  "type": "object",
+  "required": ["id", "state", "status", "last_good_state", "site", "resource", "attempts", "history"],
+  "properties": {
+    "id": {"type": "string"},
+    "state": {"enum": ["intake", "brief_ready", "building", "self_qa", "independent_qa", "founder_review", "client_review", "balance_due", "launch_qa", "ready_to_launch", "done"]},
+    "status": {"enum": ["ready", "running", "retry", "needs_human", "needs_founder", "waiting_lock", "blocked", "failed", "done"]},
+    "last_good_state": {"type": "string"},
+    "site": {"type": "string"},
+    "resource": {"type": "string"},
+    "attempts": {"type": "object", "additionalProperties": {"type": "integer"}},
+    "revision_rounds": {"type": "integer", "maximum": 3},
+    "history": {"type": "array"},
+    "failure_reason": {"type": ["string", "null"]},
+    "blocked": {"type": ["string", "null"]},
+    "simulation": {"type": "boolean"},
+    "in_flight": {"type": "object"}
+  }
+}
