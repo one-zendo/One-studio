@@ -18,7 +18,7 @@ window.DETAILS = {
   name: "One Pet",
   kind: "Dog grooming",
   area: "Northwest Calgary",
-  address: "123 Sample Street NW, Calgary, AB",
+  address: "14 Sample Street NW, Calgary, AB",
   directions: "Free parking out front. Five minutes from the Crowfoot CTrain station.",
   mapLink: "https://www.openstreetmap.org/search?query=Northwest%20Calgary",
   phone: "403-555-0142",
