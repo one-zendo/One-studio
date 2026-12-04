@@ -280,6 +280,8 @@ a{color:inherit}
   .os-note{font-size:12px;line-height:1.35;text-align:left;padding:3px 14px}
   .os-note-more{display:none}
   .os-note-short{display:inline}
+  .os-note.is-custom .os-note-more{display:inline}
+  .os-note.is-custom .os-note-short{display:none}
   .os-bar{padding-block:4px}
   .os-switch button{padding:0 13px;font-size:13.5px;min-height:36px}
   .p-tel{display:none}

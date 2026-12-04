@@ -27,6 +27,9 @@
     var v = get(el.getAttribute('data-f'));
     if (v != null) el.textContent = v;
   });
+  if (d.sample === false) {
+    all('.os-note', function (el) { el.classList.add('is-custom'); });
+  }
   all('[data-href]', function (el) {
     var v = links[el.getAttribute('data-href')];
     if (v) el.setAttribute('href', v); else el.hidden = true;
