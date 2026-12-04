@@ -22,7 +22,7 @@ Samples are never renamed for a prospect. A personalized preview is its own orig
 
 Unlisted (online, not linked from Home or Work): `work/spruce/` (now One Pet's Playful style), `work/zendo-grooming/` (forwards to One Pet), and the earlier samples and case studies `work/sorrel-hair/`, `work/steady-strength/`, `work/first-batch-bakery/`, `work/chinook-joinery/`, `work/northbound-coffee/`, `work/northgrade-industrial/` with `work/*.html`. Their prices are out of date.
 
-Photo provenance: stock images under the Unsplash Licence, reused from the earlier samples (their BRIEF.md files list the sources). One Fit, One Beauty and One Detail use no photos; their art is drawn in code.
+Older samples use stock images under the Unsplash Licence and list their sources in their BRIEF.md files. One Beauty, One Detail, One Fit and parts of One Clean and One Frame use stock images under the Pexels Licence. Each sample folder’s PHOTOS.md records the source, photographer and licence for photos added in this pass.
 
 Preview locally: run `python3 -m http.server 8000` in this folder and open http://localhost:8000/. No build step.
 

@@ -6,4 +6,4 @@ Downloaded with curl from images.pexels.com (no account, nothing paid), resized 
 | File | Style | Source | Photographer | Licence | Edits |
 |---|---|---|---|---|---|
 | img/sedan-640.webp, img/sedan-1200.webp | Showroom hero | https://www.pexels.com/photo/21821470/ | Mehrajul Karim | Pexels Licence | Cropped to the car |
-| img/driveway-640.webp, img/driveway-1100.webp | Mobile hero | https://www.pexels.com/photo/4876652/ | Erik Mclean | Pexels Licence | Cropped; licence plate and a product label blurred |
+| img/driveway-640.webp, img/driveway-1100.webp | Mobile hero | https://www.pexels.com/photo/4876652/ | Erik Mclean | Pexels Licence | Cropped; licence plate, a product label and the car badge are blurred |
