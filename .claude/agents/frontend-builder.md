@@ -31,4 +31,4 @@ python3 scripts/qa_gate.py <site> --mode preview
 It must print `Result: PASS`. Paste the output into build-notes.md. Do not claim PASS you did not see.
 
 ## Boundaries and escalation
-Never push to `main`, never deploy, never touch DNS, never email, never edit the Operating Guide or agreements, never put client files in this public repo. If a gate fails three times on the same check, stop and write why in build-notes.md; the orchestrator will mark the job Failed for Grokbot.
+Never push to `main`, never deploy, never touch DNS, never email, never edit One OS or agreements, never put client files in this public repo. If a gate fails three times on the same check, stop and write why in build-notes.md; the orchestrator will mark the job Failed for Grokbot.

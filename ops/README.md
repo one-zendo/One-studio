@@ -1,6 +1,6 @@
 # One Studio ops: job state, gates and the orchestrator
 
-Layer 1 (Directives) = Operating Guide v4.1 on Drive + `AGENTS.md`, `DESIGN-PRINCIPLE.md`, `.claude/agents/*`, `.claude/skills/*`, `ops/brand-facts.json`.
+Layer 1 (Directives) = One OS (One OS1) on Drive + `AGENTS.md`, `DESIGN-PRINCIPLE.md`, `.claude/agents/*`, `.claude/skills/*`, `ops/brand-facts.json`.
 Layer 2 (Orchestration) = `scripts/orchestrator.py` run by Grokbot on its computer, state in `$OSOPS_HOME` (private; `ops/jobs/` is git-ignored so no client data ever lands in this public repo).
 Layer 3 (Execution) = Claude Code subagents + deterministic scripts (`scripts/qa_gate.py`, `scripts/qa.py`).
 

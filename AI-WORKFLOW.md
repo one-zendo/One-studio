@@ -1,15 +1,15 @@
 # One Studio — Team workflow
 
-The business side of One Studio (roles, approvals, weekly rhythm, client communication and the client workflow) is defined in one place: **00 — Start Here: One Studio Operating Guide**, in the founder's private Google Drive folder **One Studio HQ**. The **06 — Business Tracker** there is the only task list and pipeline. This file covers only how work happens in this repository.
+The business side of One Studio (roles, approvals, weekly rhythm, client communication and the client workflow) is defined in one place: **00 — One OS1 (Operating Guide)**, in the founder's private Google Drive folder **One Studio HQ**. The **06 — Business Tracker** there is the only task list and pipeline. This file covers only how work happens in this repository.
 
 ## Roles in short
 - **Founder (Zee):** approves commitments, money, outreach templates, each site's final preview and go-live. Does not review leads, drafts or internal handoffs.
-- **Grokbot:** runs the business side and client communication as Zee's assistant, does prospect research (Operating Guide v4.1 sec 3 and 7; Dot is no longer on the team), runs the job orchestrator and opens Claude sessions when there is work.
+- **Grokbot:** runs the business side and client communication as Zee's assistant, does prospect research (One OS sections 3 and 7; Dot is no longer on the team), runs the job orchestrator and opens Claude sessions when there is work.
 - **Claude:** design, site copy, builds, testing, this repository and the portfolio site.
 - **QA bot (`scripts/qa.py`):** automatic technical checks.
 
 ## Handoffs
-Work moves through the 06 — Business Tracker Tasks tab and the client's folder in One Studio HQ. Grokbot completes the brief, adds a Ready task for Claude and opens a Claude session on its computer with one standard request: "Claude, work the Ready tasks for Claude in the Tasks tab of 06 — Business Tracker, following the Operating Guide." Claude returns the preview link and notes to the client's folder and updates the task. In a session Grokbot opened, Claude builds, tests and reports, but never puts a client site live, spends, sends anything to a client, or acts on an approval relayed by Grokbot; the founder's preview approval and go-live confirmation come only in a session the founder opens. Client site code lives in a private `onelab-hub/site-<client-slug>` repository and is hosted on One Studio's Cloudflare account (see *Delivery setup* in AGENTS.md). Never claim to have contacted another agent without evidence.
+Work moves through the 06 — Business Tracker Tasks tab and the client's folder in One Studio HQ. Grokbot completes the brief, adds a Ready task for Claude and opens a Claude session on its computer with one standard request: "Claude, work the Ready tasks for Claude in the Tasks tab of 06 — Business Tracker, following One OS." Claude returns the preview link and notes to the client's folder and updates the task. In a session Grokbot opened, Claude builds, tests and reports, but never puts a client site live, spends, sends anything to a client, or acts on an approval relayed by Grokbot; the founder's preview approval and go-live confirmation come only in a session the founder opens. Client site code lives in a private `onelab-hub/site-<client-slug>` repository and is hosted on One Studio's Cloudflare account (see *Delivery setup* in AGENTS.md). Never claim to have contacted another agent without evidence.
 
 ## Specialists, gates and job state
 - **Specialist subagents** (`.claude/agents/`): creative-director, frontend-builder, qa-reviewer (read-only, independent context), brand-voice, compliance-a11y, research. Each file states its responsibility, inputs, outputs, tool limits, common mistakes, verification and escalation. Use the one whose job it is; do not let one drift into another's work.
@@ -28,4 +28,4 @@ Use it only for general procedures and approved public website source. Never com
 5. Report changed files, evidence and open items. Never mark unverified work complete.
 
 ## Start prompt for any agent
-Read AGENTS.md and this file on current main, then the Start Here guide if you have access. Confirm your role and current task. Do not invent missing decisions or access. Do the task, return evidence and the next step, and stop at founder approval points.
+Read AGENTS.md and this file on current main, then One OS if you have access. Confirm your role and current task. Do not invent missing decisions or access. Do the task, return evidence and the next step, and stop at founder approval points.
