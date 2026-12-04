@@ -59,7 +59,8 @@
     .ba-nav{display:none}
     .ba-hero,.ba-grid,.ba-revs>div,.ba-visit{grid-template-columns:1fr}
   }
-  @media (max-width:480px){.ba-rack ul{gap:16px 8px}.ba-rack li{font-size:13px}.ba-rack li span{width:74%}}
+  @media (max-width:760px){.ba-hero{gap:22px;padding-top:14px}.ba-rack{order:-1;padding:16px 18px 14px;border-radius:24px}.ba-rack h2{font-size:12.5px;margin-bottom:12px}.ba-rack li span{height:58px;margin-bottom:6px}.ba-kicker{margin-bottom:10px}}
+  @media (max-width:480px){.ba-rack ul{gap:12px 8px}.ba-rack li{font-size:12.5px}.ba-rack li span{width:70%}}
 }
 
 /* ================= LOUNGE ================= */

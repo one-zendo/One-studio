@@ -36,7 +36,8 @@ table{border-collapse:collapse}
 .toast.show{display:block}
 @media (max-width:560px){
   .os-long{display:none}
-  .os-note{font-size:12.5px;text-align:left}
+  .os-note{font-size:12.5px;text-align:left;padding-block:4px}
+  .os-note-more{display:none}
   .os-bar{padding-block:6px}
   .os-switch button{padding:0 12px;font-size:13.5px;min-height:36px}
 }

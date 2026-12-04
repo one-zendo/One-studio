@@ -128,6 +128,7 @@
     .db-two,.db-visit-grid{grid-template-columns:1fr}
   }
   @media (max-width:560px){.db-head .db-btn{display:none}}
+  @media (max-width:760px){.db-hero{display:flex;flex-direction:column;padding-top:20px}.db-car{order:-1;width:100%;margin:0 0 14px}.db-kicker{margin-bottom:10px}.db-lead{font-size:17px;margin-bottom:22px}.db-actions{margin-bottom:0}}
 }
 
 /* ================= MOBILE ================= */

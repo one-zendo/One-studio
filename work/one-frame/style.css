@@ -177,4 +177,5 @@
     .fc-cards,.fc-how ol,.fc-rev{grid-template-columns:1fr}
     .fc-logos{justify-content:flex-start}
   }
+  @media (max-width:560px){.fc-hero{gap:14px;padding-top:12px}.fc-stack{height:232px}.fc-stack img{padding:6px 6px 22px}.fc-kicker{margin-bottom:8px;font-size:15px}}
 }
