@@ -299,6 +299,29 @@ form .button{width:100%}
 .about-phones a:nth-child(2){transform:translateY(-18px)}
 .about-phones img{width:100%;height:100%;object-fit:cover;object-position:top}
 .about-phones figcaption{grid-column:1/-1;margin-top:16px}
-@media (min-width:1000px){.steps.long{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media (min-width:1000px){.sky .steps.long{grid-template-columns:repeat(4,minmax(0,1fr))}}
 @media (max-width:900px){.about-hero{grid-template-columns:1fr}.about-phones{max-width:520px}}
 @media (max-width:620px){.about-phones a{border-width:4px;border-radius:16px}.about-phones a:nth-child(2){transform:translateY(-10px)}}
+/* price label sits under the figure, not hanging off it */
+.price small,.care-price small{display:block;margin:4px 0 0 2px;font-size:14px;letter-spacing:.02em;line-height:1.3}
+/* services: Starter matches the home offer card; Care is the supporting card */
+.starter-card{background:#171717;color:#F5F3EE;border:0;box-shadow:0 30px 60px rgba(23,23,23,.18)}
+.starter-card .eyebrow{color:#A9A59C!important}
+.starter-card h2,.starter-card .price{color:#fff}
+.starter-card .price small,.starter-card .muted{color:#BDB9B0}
+.starter-card .checks li{color:#D7D3CA}
+.starter-card .checks strong{color:#fff}
+.care-card{border-color:var(--line)}
+.care-card .price{font-size:clamp(36px,4.6vw,52px);color:var(--ink)}
+/* services: sample categories as small phones */
+.cat-grid{list-style:none;margin:24px 0 0;padding:0;display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:clamp(10px,1.6vw,20px)}
+.cat-grid a{display:flex;flex-direction:column;gap:4px;height:100%}
+.cat-phone{display:block;aspect-ratio:480/700;border:4px solid #171717;border-radius:18px;overflow:hidden;background:#171717;margin-bottom:8px;transition:transform .25s var(--ease)}
+.cat-phone img{width:100%;height:100%;object-fit:cover;object-position:top}
+.cat-grid a:hover .cat-phone{transform:translateY(-4px)}
+.cat-name{font-weight:650;color:var(--blue-ink);line-height:1.3}
+.cat-grid a:hover .cat-name{text-decoration:underline}
+.cat-sample{font-size:13px;color:var(--muted)}
+@media (max-width:1020px){.cat-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media (max-width:560px){.cat-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (prefers-reduced-motion:reduce){.cat-phone{transition:none}.cat-grid a:hover .cat-phone{transform:none}}
