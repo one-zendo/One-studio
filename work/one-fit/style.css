@@ -173,8 +173,14 @@
   .fc-btn{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:0 28px;border-radius:14px;background:var(--green);color:#fff;text-decoration:none;font-weight:700;font-size:16.5px}
   .fc-btn:hover{background:#163729}
   .fc-call{color:var(--green);font-weight:600;text-underline-offset:4px}
-  .fc-chart{background:#fffaf2;border-radius:28px;padding:24px 24px 18px;box-shadow:0 1px 0 var(--sand2),0 20px 40px -24px rgba(60,40,10,.25)}
-  .fc-chart figcaption{font-size:14px;color:var(--muted);margin-top:8px}
+  .fc-plan{background:#fffaf2;border-radius:28px;padding:clamp(22px,3vw,34px);box-shadow:0 1px 0 var(--sand2),0 20px 40px -24px rgba(60,40,10,.25)}
+  .fc-plan-tag{font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#a4501f;margin-bottom:8px}
+  .fc-plan h2{font-size:clamp(26px,2.6vw,34px);margin-bottom:14px}
+  .fc-plan li{display:grid;grid-template-columns:96px 1fr;gap:16px;padding:16px 0;border-top:1.5px solid var(--sand2)}
+  .fc-plan li>span{font-weight:700;font-size:14px;color:#1f4a3a;padding-top:3px}
+  .fc-plan h3{font-size:18px;margin-bottom:4px}
+  .fc-plan li p{font-size:15.5px;color:var(--muted);line-height:1.5}
+  .fc-plan-note{font-size:14px;color:var(--muted);border-top:1.5px solid var(--sand2);padding-top:14px}
   .fc-band{background:var(--green);color:#f1ece2;padding:clamp(56px,7vw,96px) 0}
   h2{font:800 clamp(30px,3.4vw,44px)/1.1 "Montserrat",sans-serif;letter-spacing:-.035em;margin-bottom:28px}
   .fc-steps{display:grid;grid-template-columns:repeat(3,1fr);gap:32px;counter-reset:s}
