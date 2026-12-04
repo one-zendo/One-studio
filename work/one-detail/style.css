@@ -147,6 +147,9 @@
   h1{font:800 clamp(60px,9vw,136px)/.92 "Bitter",serif;letter-spacing:-.015em;margin-bottom:22px}
   .dc-lead{font-size:17.5px;max-width:30em;margin-bottom:28px}
   .dc-actions{display:flex;flex-wrap:wrap;align-items:center;gap:14px 24px}
+  .dc-side{position:relative}
+  .dc-photo{width:100%;aspect-ratio:3/2;object-fit:cover;border:2px solid var(--line);border-radius:6px}
+  .dc-side .dc-route{position:relative;width:min(400px,88%);margin:-96px 0 0 -28px}
   .dc-route{background:var(--paper);border:2px solid var(--line);border-radius:6px;padding:26px 26px 18px;box-shadow:8px 8px 0 var(--ink)}
   .dc-route h2{font:800 28px/1 "Bitter",serif;margin-bottom:18px}
   .dc-route ol{position:relative;padding-left:30px}
@@ -190,6 +193,10 @@
   .dock a:last-child{background:var(--ink);color:var(--mustard)}
   @media (max-width:900px){
     .dc-hero,.dc-tickets,.dc-revs>div{grid-template-columns:1fr}
+    .dc-hero{padding-top:20px;gap:24px}
+    .dc-side{display:contents}
+    .dc-photo{order:-1;aspect-ratio:16/10}
+    .dc-side .dc-route{width:auto;margin:0}
     .dc-how ol{grid-template-columns:1fr}
   }
   @media (max-width:480px){
