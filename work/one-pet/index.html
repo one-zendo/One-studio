@@ -5,18 +5,19 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
 <title>One Pet · Dog grooming sample website in three styles (One Studio)</title>
-<meta name="description" content="One Pet is a made-up dog grooming business, shown as one website in three styles: Warm, Calm and Playful. A One Studio sample of the CA$149 Starter website.">
+<meta name="description" content="One Pet is a made-up dog grooming business, shown as one website in three styles: Playful, Warm and Calm. A One Studio sample of the Starter website.">
 <meta name="theme-color" content="#fbf4ec">
 <meta property="og:title" content="One Pet · A dog grooming website in three styles">
 <meta property="og:description" content="One business, three website styles. A One Studio sample.">
 <meta property="og:type" content="website">
-<meta property="og:image" content="https://onelab-hub.github.io/one-studio/img/work/one-pet-phones-1200.webp">
+<meta property="og:image" content="https://onelab-hub.github.io/one-studio/img/work/one-pet-1200.webp">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../shared/fonts.css">
 <link rel="stylesheet" href="style.css">
 <script src="details.js"></script>
 <script defer src="app.js"></script>
 </head>
-<body data-style="warm">
+<body data-style="playful">
 <a class="skip" href="#site">Skip to the website</a>
 
 <!-- One Studio controls: sample notice, portfolio link and style switch. Not part of the business's site. -->
@@ -24,157 +25,16 @@
 <div class="os-bar" role="region" aria-label="One Studio sample controls">
   <a class="os-home" href="../../index.html">← <span class="os-long">One Studio </span>portfolio</a>
   <div class="os-switch" role="group" aria-label="Website style">
-    <button type="button" data-pick="warm" aria-pressed="true">Warm</button>
+    <button type="button" data-pick="playful" aria-pressed="true">Playful</button>
+    <button type="button" data-pick="warm" aria-pressed="false">Warm</button>
     <button type="button" data-pick="calm" aria-pressed="false">Calm</button>
-    <button type="button" data-pick="playful" aria-pressed="false">Playful</button>
   </div>
 </div>
 
 <div id="site" tabindex="-1">
 
-<!-- ============ WARM: minimal and friendly ============ -->
-<div class="style s-warm is-on" id="s-warm" aria-label="Warm style">
-  <header class="w-head w-wrap">
-    <a class="w-logo" href="#s-warm">
-      <svg class="w-mark" viewBox="0 0 32 32" width="34" height="34" aria-hidden="true"><ellipse cx="8.5" cy="13" rx="4.6" ry="8.2" transform="rotate(22 8.5 13)" fill="#8a3219"/><ellipse cx="23.5" cy="13" rx="4.6" ry="8.2" transform="rotate(-22 23.5 13)" fill="#8a3219"/><circle cx="16" cy="17.5" r="10.5" fill="#c4532f"/><circle cx="12.6" cy="16.2" r="1.4" fill="#fff6ec"/><circle cx="19.4" cy="16.2" r="1.4" fill="#fff6ec"/><ellipse cx="16" cy="21" rx="2.3" ry="1.7" fill="#3b2116"/></svg>
-      <span data-f="name">One Pet</span>
-    </a>
-    <div class="w-head-act">
-      <a class="w-tel" data-href="tel">Call <span data-f="phone">403-555-0142</span></a>
-      <a class="w-btn w-btn-sm" href="#book" data-book>Book</a>
-    </div>
-  </header>
-
-  <section class="w-hero w-wrap" aria-labelledby="w-h1">
-    <div class="w-hero-copy">
-      <p class="w-kicker"><span data-f="kind"></span> · <span data-f="area"></span></p>
-      <h1 id="w-h1" data-f="headlines.warm"></h1>
-      <p class="w-lead" data-f="intro"></p>
-      <div class="w-actions">
-        <a class="w-btn" href="#book" data-book>Book a groom</a>
-        <a class="w-textlink" data-href="tel">or call <span data-f="phone"></span></a>
-      </div>
-      <p class="w-news" data-if="announcement"><span data-f="announcement"></span></p>
-    </div>
-    <figure class="w-hero-photo">
-      <img src="img/towel-1200.webp" srcset="img/towel-700.webp 700w, img/towel-1200.webp 1200w" sizes="(max-width: 760px) 92vw, 44vw" width="1200" height="800" fetchpriority="high" alt="A Pomeranian with a pink towel wrapped around its head while a groomer gently combs its chest.">
-    </figure>
-  </section>
-
-  <section class="w-sec w-wrap" aria-labelledby="w-prices">
-    <div class="w-sec-head">
-      <h2 id="w-prices">Services and prices</h2>
-      <p data-f="priceNote"></p>
-    </div>
-    <ul class="w-services" data-list="services" data-v="warm"></ul>
-  </section>
-
-  <section class="w-sec w-about w-wrap" aria-labelledby="w-about">
-    <img class="w-about-photo" src="img/samoyed-760.webp" srcset="img/samoyed-480.webp 480w, img/samoyed-760.webp 760w" sizes="(max-width: 760px) 70vw, 30vw" width="760" height="950" loading="lazy" alt="A white Samoyed with a freshly blown-out coat smiling against a pink wall.">
-    <div>
-      <h2 id="w-about">How we look after your dog</h2>
-      <ul class="w-promises" data-list="promises" data-v="warm"></ul>
-    </div>
-  </section>
-
-  <section class="w-sec w-wrap" aria-labelledby="w-reviews">
-    <div class="w-sec-head">
-      <h2 id="w-reviews">What owners say</h2>
-      <p><span class="w-stars" aria-hidden="true">★★★★★</span> <span data-f="rating"></span> from <span data-f="reviewCount"></span> <span class="lc" data-f="reviewLabel"></span></p>
-    </div>
-    <div class="w-reviews" data-list="reviews" data-v="warm"></div>
-  </section>
-
-  <section class="w-sec w-visit w-wrap" aria-labelledby="w-visit">
-    <h2 id="w-visit" class="sr">Visit</h2>
-    <div>
-      <h3>Hours</h3>
-      <table class="hours"><tbody data-list="hours"></tbody></table>
-    </div>
-    <div>
-      <h3>Find us</h3>
-      <p class="w-addr" data-f="address"></p>
-      <p data-f="directions"></p>
-      <p><a class="w-textlink" data-href="map" target="_blank" rel="noopener">Open the map<span class="sr"> (opens in a new tab)</span></a></p>
-    </div>
-    <div>
-      <h3>Good to know</h3>
-      <div class="faq" data-list="policies"></div>
-    </div>
-  </section>
-
-  <section class="w-cta" aria-labelledby="w-cta">
-    <div class="w-wrap">
-      <h2 id="w-cta">Ready for a fresh groom?</h2>
-      <div class="w-actions">
-        <a class="w-btn w-btn-light" href="#book" data-book>Book a groom</a>
-        <a class="w-textlink" data-href="tel">or call <span data-f="phone"></span></a>
-      </div>
-    </div>
-  </section>
-
-  <footer class="w-foot w-wrap"><span data-f="name"></span> · <span data-f="kind"></span> in <span data-f="area"></span> · <a data-href="tel"><span data-f="phone"></span></a></footer>
-</div>
-
-<!-- ============ CALM: quiet and premium ============ -->
-<div class="style s-calm" id="s-calm" aria-label="Calm style">
-  <header class="c-head">
-    <a class="c-tel" data-href="tel"><span data-f="phone"></span></a>
-    <a class="c-logo" href="#s-calm">
-      <span class="c-mono" aria-hidden="true"><span data-f="initials"></span></span>
-      <span class="c-name" data-f="name">One Pet</span>
-      <span class="c-sub"><span data-f="kind"></span> · <span data-f="area"></span></span>
-    </a>
-    <a class="c-book-sm" href="#book" data-book>Book</a>
-  </header>
-
-  <section class="c-hero c-wrap" aria-labelledby="c-h1">
-    <h1 id="c-h1" class="c-serif" data-f="headlines.calm"></h1>
-    <p class="c-lead" data-f="intro"></p>
-    <div class="c-actions">
-      <a class="c-btn c-btn-solid" href="#book" data-book>Book an appointment</a>
-      <a class="c-textlink" data-href="tel">Call <span data-f="phone"></span></a>
-    </div>
-    <p class="c-news" data-if="announcement"><span data-f="announcement"></span></p>
-  </section>
-  <figure class="c-photo">
-    <img src="img/bath-1200.webp" srcset="img/bath-700.webp 700w, img/bath-1200.webp 1200w" sizes="(max-width: 1180px) 100vw, 1180px" width="1200" height="800" loading="lazy" alt="A groomer gently working through the coat of a happy golden retriever in soft window light.">
-  </figure>
-
-  <section class="c-sec c-wrap" aria-label="Our approach">
-    <ol class="c-promises" data-list="promises" data-v="calm"></ol>
-  </section>
-
-  <section class="c-sec c-wrap" aria-labelledby="c-prices">
-    <h2 id="c-prices" class="c-serif">Services</h2>
-    <ul class="c-services" data-list="services" data-v="calm"></ul>
-    <p class="c-small" data-f="priceNote"></p>
-  </section>
-
-  <section class="c-sec c-wrap" aria-labelledby="c-reviews">
-    <h2 id="c-reviews" class="sr">Reviews</h2>
-    <div data-list="reviews" data-v="calm"></div>
-  </section>
-
-  <section class="c-sec c-split c-wrap" aria-labelledby="c-know">
-    <img src="img/bundle-900.webp" srcset="img/bundle-560.webp 560w, img/bundle-900.webp 900w" sizes="(max-width: 760px) 80vw, 36vw" width="900" height="1125" loading="lazy" alt="A small dachshund peeking out of a white towel bundle after a bath.">
-    <div>
-      <h2 id="c-know" class="c-serif">Before your visit</h2>
-      <div class="faq" data-list="policies"></div>
-    </div>
-  </section>
-
-  <section class="c-sec c-info c-wrap" aria-label="Visit">
-    <div><h3>Hours</h3><table class="hours"><tbody data-list="hours"></tbody></table></div>
-    <div><h3>Visit</h3><p data-f="address"></p><p class="c-small" data-f="directions"></p><p><a class="c-textlink" data-href="map" target="_blank" rel="noopener">Map<span class="sr"> (opens in a new tab)</span></a></p></div>
-    <div><h3>Contact</h3><p><a data-href="tel"><span data-f="phone"></span></a></p><p><a class="c-btn" href="#book" data-book>Book an appointment</a></p></div>
-  </section>
-
-  <footer class="c-foot"><span data-f="name"></span> · <span data-f="area"></span></footer>
-</div>
-
-<!-- ============ PLAYFUL: from the Spruce sample, at Starter scope ============ -->
-<div class="style s-play" id="s-playful" aria-label="Playful style">
+<!-- ============ PLAYFUL (shown first): from the Spruce sample, at Starter scope ============ -->
+<div class="style s-play is-on" id="s-playful" aria-label="Playful style">
   <header class="p-head">
     <div class="p-head-in">
       <a class="p-logo" href="#s-playful">
@@ -271,6 +131,131 @@
   </section>
 
   <footer class="p-foot"><span class="p-foot-mark" data-f="name"></span><span><span data-f="kind"></span> · <span data-f="area"></span> · <a data-href="tel"><span data-f="phone"></span></a></span></footer>
+</div>
+
+<!-- ============ WARM: the groomer down the street (minimal) ============ -->
+<div class="style s-warm" id="s-warm" aria-label="Warm style">
+  <header class="w-head w-wrap">
+    <a class="w-logo" href="#s-warm">
+      <svg class="w-mark" viewBox="0 0 36 32" width="36" height="32" aria-hidden="true"><path d="M2 9h32l-3-7H5z" fill="#b8492a"/><path d="M2 9h8v3.2a4 4 0 0 1-8 0zM18 9h8v3.2a4 4 0 0 1-8 0z" fill="#b8492a"/><path d="M10 9h8v3.2a4 4 0 0 1-8 0zM26 9h8v3.2a4 4 0 0 1-8 0z" fill="#f3d9cf"/><path d="M5 16.5V30h26V16.5" fill="none" stroke="#23201d" stroke-width="2"/><path d="M14 30v-7.5h8V30" fill="none" stroke="#23201d" stroke-width="2"/></svg>
+      <span data-f="name">One Pet</span>
+    </a>
+    <nav class="w-nav" aria-label="Warm style sections"><a href="#w-prices">Prices</a><a href="#w-visit">Visit</a></nav>
+    <a class="w-btn w-btn-sm" href="#book" data-book>Book</a>
+  </header>
+
+  <section class="w-hero w-wrap" aria-labelledby="w-h1">
+    <div class="w-hero-copy">
+      <p class="w-open"><span class="w-dot" aria-hidden="true"></span><span data-f="kind"></span> on your street in <span data-f="area"></span></p>
+      <h1 id="w-h1" data-f="headlines.warm"></h1>
+      <p class="w-lead" data-f="intro"></p>
+      <div class="w-actions">
+        <a class="w-btn" href="#book" data-book>Book a groom</a>
+        <a class="w-textlink" data-href="tel">or call <span data-f="phone"></span></a>
+      </div>
+      <p class="w-news" data-if="announcement"><span data-f="announcement"></span></p>
+    </div>
+    <figure class="w-hero-photo">
+      <img src="img/shihtzu-bow-760.webp" srcset="img/shihtzu-bow-480.webp 480w, img/shihtzu-bow-760.webp 760w" sizes="(max-width: 760px) 80vw, 34vw" width="760" height="950" fetchpriority="high" alt="A black and white shih tzu with a red bow in its topknot, tongue out, against a pale wall.">
+      <figcaption>Topknot &amp; bow, fresh off the table.</figcaption>
+    </figure>
+  </section>
+
+  <section class="w-promises w-wrap" aria-label="How we look after your dog">
+    <ol data-list="promises" data-v="warm"></ol>
+  </section>
+
+  <section class="w-sec w-wrap" id="w-prices" aria-labelledby="w-prices-h">
+    <div class="w-sec-head">
+      <h2 id="w-prices-h">Prices</h2>
+      <p data-f="priceNote"></p>
+    </div>
+    <ul class="w-services" data-list="services" data-v="warm"></ul>
+    <p class="w-after"><a class="w-btn" href="#book" data-book>Pick a time</a></p>
+  </section>
+
+  <section class="w-sec w-wrap" aria-labelledby="w-reviews-h">
+    <div class="w-sec-head">
+      <h2 id="w-reviews-h">From the neighbours</h2>
+      <p><span class="w-stars" aria-hidden="true">★★★★★</span> <span data-f="rating"></span> from <span data-f="reviewCount"></span> <span class="lc" data-f="reviewLabel"></span></p>
+    </div>
+    <div class="w-reviews" data-list="reviews" data-v="warm"></div>
+  </section>
+
+  <section class="w-sec w-visit w-wrap" id="w-visit" aria-labelledby="w-visit-h">
+    <div class="w-visit-where">
+      <h2 id="w-visit-h">Come by</h2>
+      <p class="w-addr" data-f="address"></p>
+      <p data-f="directions"></p>
+      <p><a class="w-textlink" data-href="map" target="_blank" rel="noopener">Open the map<span class="sr"> (opens in a new tab)</span></a></p>
+    </div>
+    <div>
+      <h3>Hours</h3>
+      <table class="hours"><tbody data-list="hours"></tbody></table>
+    </div>
+    <div>
+      <h3>Good to know</h3>
+      <div class="faq" data-list="policies"></div>
+    </div>
+  </section>
+
+  <footer class="w-foot w-wrap"><span data-f="name"></span> · <span data-f="kind"></span> in <span data-f="area"></span> · <a data-href="tel"><span data-f="phone"></span></a></footer>
+</div>
+
+<!-- ============ CALM: a quiet spa visit, photo beside the page ============ -->
+<div class="style s-calm" id="s-calm" aria-label="Calm style">
+  <div class="c-layout">
+    <div class="c-side">
+      <img src="img/bath-1200.webp" srcset="img/bath-700.webp 700w, img/bath-1200.webp 1200w" sizes="(max-width: 900px) 100vw, 46vw" width="1200" height="800" alt="A groomer gently working through the coat of a relaxed golden retriever in soft window light.">
+      <p class="c-side-note" aria-hidden="true">One dog on the table.<br>No crates, no rush.</p>
+    </div>
+    <div class="c-main">
+      <header class="c-head">
+        <a class="c-logo" href="#s-calm">
+          <span class="c-mono" aria-hidden="true"><span data-f="initials"></span></span>
+          <span><span class="c-name" data-f="name">One Pet</span><span class="c-sub"><span data-f="kind"></span> · <span data-f="area"></span></span></span>
+        </a>
+        <a class="c-link" href="#book" data-book>Book</a>
+      </header>
+
+      <section class="c-hero" aria-labelledby="c-h1">
+        <h1 id="c-h1" data-f="headlines.calm"></h1>
+        <p class="c-lead" data-f="intro"></p>
+        <div class="c-actions">
+          <a class="c-btn" href="#book" data-book>Book an appointment</a>
+          <a class="c-textlink" data-href="tel">Call <span data-f="phone"></span></a>
+        </div>
+        <p class="c-news" data-if="announcement"><span data-f="announcement"></span></p>
+      </section>
+
+      <section class="c-sec" aria-labelledby="c-visit-h">
+        <h2 id="c-visit-h">How a visit goes</h2>
+        <ol class="c-steps" data-list="promises" data-v="calm"></ol>
+      </section>
+
+      <section class="c-sec c-menu" aria-labelledby="c-prices">
+        <h2 id="c-prices">Grooming menu</h2>
+        <ul class="c-services" data-list="services" data-v="calm"></ul>
+        <p class="c-small" data-f="priceNote"></p>
+      </section>
+
+      <section class="c-sec" aria-labelledby="c-reviews">
+        <h2 id="c-reviews" class="sr">Reviews</h2>
+        <div data-list="reviews" data-v="calm"></div>
+      </section>
+
+      <section class="c-sec c-info" aria-labelledby="c-info-h">
+        <h2 id="c-info-h">Before your visit</h2>
+        <div class="c-info-grid">
+          <div><h3>Hours</h3><table class="hours"><tbody data-list="hours"></tbody></table></div>
+          <div><h3>Where</h3><p data-f="address"></p><p class="c-small" data-f="directions"></p><p><a class="c-textlink" data-href="map" target="_blank" rel="noopener">Map<span class="sr"> (opens in a new tab)</span></a></p></div>
+        </div>
+        <div class="faq" data-list="policies"></div>
+      </section>
+
+      <footer class="c-foot"><span data-f="name"></span> · <span data-f="area"></span> · <a data-href="tel"><span data-f="phone"></span></a></footer>
+    </div>
+  </div>
 </div>
 
 </div>

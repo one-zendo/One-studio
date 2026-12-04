@@ -1,0 +1,54 @@
+/* One Studio sample controls, shared by every "One ___" sample.
+   Not part of the business's website: the sample notice, the portfolio link,
+   the style switch, the footer note and the pretend-booking message. */
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:64px}
+body{margin:0;background:#fff;color:#1b1b1b;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+img,svg{display:block;max-width:100%}
+img{height:auto}
+a{color:inherit}
+button{font:inherit;color:inherit}
+h1,h2,h3,h4,p,ul,ol,figure,blockquote,dl,dd{margin:0}
+ul,ol{padding:0;list-style:none}
+table{border-collapse:collapse}
+:focus-visible{outline:3px solid #0A84FF;outline-offset:3px}
+.skip{position:absolute;left:12px;top:-60px;z-index:60;background:#111;color:#fff;padding:10px 14px;border-radius:8px;text-decoration:none}
+.skip:focus{top:10px}
+.sr{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+#site:focus{outline:none}
+
+.style{display:none}
+.style.is-on{display:block}
+
+.os-note{margin:0;background:#1b1b1b;color:#ecebe7;font:13px/1.4 system-ui,-apple-system,"Segoe UI",sans-serif;padding:8px 16px;text-align:center}
+.os-bar{position:sticky;top:0;z-index:40;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:8px clamp(12px,3vw,24px);background:rgba(255,255,255,.95);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid #e4e2dc;font:14px/1.2 system-ui,-apple-system,"Segoe UI",sans-serif;color:#1b1b1b}
+.os-home{text-decoration:none;font-weight:600;padding:10px 4px;white-space:nowrap}
+.os-home:hover{text-decoration:underline}
+.os-switch{display:flex;gap:2px;background:#efede8;border-radius:999px;padding:3px}
+.os-switch button{font:600 14px/1 system-ui,-apple-system,"Segoe UI",sans-serif;border:0;background:transparent;color:#3d3d3a;padding:0 16px;min-height:38px;border-radius:999px;cursor:pointer}
+.os-switch button:hover{color:#111}
+.os-switch button[aria-pressed="true"]{background:#1b1b1b;color:#fff}
+.os-foot{background:#f1f0ec;color:#4a4a46;font:13.5px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;padding:22px 16px 26px;text-align:center}
+.os-foot p{max-width:62em;margin:0 auto}
+.os-foot p+p{margin-top:8px}
+.os-foot a{font-weight:600}
+.toast{position:fixed;left:50%;bottom:92px;transform:translateX(-50%);z-index:50;background:#1b1b1b;color:#fff;padding:12px 16px;border-radius:12px;font:14.5px/1.4 system-ui,-apple-system,"Segoe UI",sans-serif;width:max-content;max-width:min(92vw,440px);display:none;box-shadow:0 10px 30px rgba(0,0,0,.2)}
+.toast.show{display:block}
+@media (max-width:560px){
+  .os-long{display:none}
+  .os-note{font-size:12.5px;text-align:left}
+  .os-bar{padding-block:6px}
+  .os-switch button{padding:0 12px;font-size:13.5px;min-height:36px}
+}
+@media (max-width:370px){.os-switch button{padding:0 9px}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+/* Phone dock: Call and Book always one tap away on small screens. Each style colours it. */
+.dock{display:none}
+@media (max-width:760px){
+  body{padding-bottom:76px}
+  .dock{display:flex;gap:10px;position:fixed;left:0;right:0;bottom:0;z-index:45;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.95);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-top:1px solid rgba(0,0,0,.1)}
+  .dock a{display:flex;align-items:center;justify-content:center;min-height:50px;text-decoration:none;font-weight:700;font-size:16.5px}
+  .dock a:first-child{flex:0 0 92px;border:2px solid currentColor}
+  .dock a:last-child{flex:1}
+}

@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>One Fit · Personal training sample website in three styles (One Studio)</title>
+<meta name="description" content="One Fit is a made-up personal training business, shown as one website in three styles: Coach, Studio and Steady. A One Studio sample of the Starter website.">
+<meta name="theme-color" content="#f1f0ea">
+<meta property="og:title" content="One Fit · A personal training website in three styles">
+<meta property="og:description" content="One business, three website styles. A One Studio sample.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://onelab-hub.github.io/one-studio/img/work/one-fit-1200.webp">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../shared/os.css">
+<link rel="stylesheet" href="../shared/fonts.css">
+<link rel="stylesheet" href="style.css">
+<script defer src="../shared/os.js"></script>
+</head>
+<body data-style="coach">
+<a class="skip" href="#site">Skip to the website</a>
+
+<!-- One Studio controls: sample notice, portfolio link and style switch. Not part of the business's site. -->
+<p class="os-note"><strong>Sample website.</strong> One Fit is a made-up business. Prices, people, classes and reviews are examples, and the Book buttons are pretend.</p>
+<div class="os-bar" role="region" aria-label="One Studio sample controls">
+  <a class="os-home" href="../../index.html">← <span class="os-long">One Studio </span>portfolio</a>
+  <div class="os-switch" role="group" aria-label="Website style">
+    <button type="button" data-pick="coach" aria-pressed="true">Coach</button>
+    <button type="button" data-pick="studio" aria-pressed="false">Studio</button>
+    <button type="button" data-pick="steady" aria-pressed="false">Steady</button>
+  </div>
+</div>
+
+<div id="site" tabindex="-1">
+
+<!-- ============ COACH: the coach's clipboard of your first session ============ -->
+<div class="style is-on" id="s-coach" data-theme="#f1f0ea" aria-label="Coach style">
+  <header class="fa-head fa-wrap">
+    <a class="fa-logo" href="#s-coach"><svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#d9f24a" stroke="#151515" stroke-width="2"/><path d="M8 11v10M12 8v16M20 8v16M24 11v10M12 16h8" stroke="#151515" stroke-width="3" stroke-linecap="round"/></svg>ONE FIT <em>with Jo</em></a>
+    <nav class="fa-nav" aria-label="Coach style sections"><a href="#fa-prices">Prices</a><a href="#fa-start">Start here</a></nav>
+    <a class="fa-btn fa-btn-sm" href="#book" data-book>Book a free call</a>
+  </header>
+  <section class="fa-hero fa-wrap" aria-labelledby="fa-h1">
+    <div>
+      <p class="fa-kicker">1:1 strength coaching · Mission, Calgary</p>
+      <h1 id="fa-h1">Get strong. <mark>Start where</mark> <mark>you are.</mark></h1>
+      <p class="fa-lead">Private strength training for beginners, busy parents and anyone coming back after a break. One coach, one quiet studio, and a plan that fits the week you actually have.</p>
+      <div class="fa-actions"><a class="fa-btn" href="#book" data-book>Book a free intro call</a><a class="fa-btn fa-btn-ghost" href="#fa-prices">See prices</a></div>
+      <!-- EDIT: announcement --><p class="fa-news">New-year spots are open: two morning times left.</p><!-- /EDIT -->
+    </div>
+    <div class="fa-card" aria-label="What happens in your first session">
+      <div class="fa-clip" aria-hidden="true"></div>
+      <p class="fa-card-h">Your first session <span>60 min</span></p>
+      <ol>
+        <li><b>01</b><div><h3>Chat</h3><p>Your goals, your week, old injuries</p></div><i>15′</i></li>
+        <li><b>02</b><div><h3>Move check</h3><p>How you squat, hinge, push and pull</p></div><i>10′</i></li>
+        <li><b>03</b><div><h3>First workout</h3><p class="fa-sets"><span>Goblet squat</span><span>3 × 8</span><span>Incline push-up</span><span>3 × 6</span><span>Cable row</span><span>3 × 10</span></p></div><i>30′</i></li>
+        <li><b>04</b><div><h3>Your plan</h3><p>What we'll do for the next 4 weeks</p></div><i>5′</i></li>
+      </ol>
+      <p class="fa-sign">No mirrors, no shouting, no judgment. Just steady progress. — Jo</p>
+    </div>
+  </section>
+  <section class="fa-sec fa-wrap" id="fa-prices" aria-labelledby="fa-prices-h">
+    <h2 id="fa-prices-h">Simple prices</h2>
+    <div class="fa-prices">
+      <article><h3>Intro call</h3><p class="fa-p">Free</p><p>20 minutes on the phone. We'll see if we're a fit.</p></article>
+      <article class="fa-hot"><h3>One session</h3><p class="fa-p">$85</p><p>60 minutes, one to one. Pay as you go.</p></article>
+      <article><h3>10 sessions</h3><p class="fa-p">$790</p><p>Save $60. Use them within four months.</p></article>
+      <article><h3>Small group</h3><p class="fa-p">$35</p><p>45 minutes, four people at most, same coaching.</p></article>
+    </div>
+    <p class="fa-note">Prices include GST. Reschedule free up to 12 hours before.</p>
+  </section>
+  <section class="fa-sec fa-wrap fa-start" id="fa-start" aria-labelledby="fa-start-h">
+    <h2 id="fa-start-h">Start here</h2>
+    <div class="fa-qa">
+      <details open><summary>I've never lifted. Is that okay?</summary><p>Most people who come here haven't. We start with what you can do today and build from there.</p></details>
+      <details><summary>What should I bring?</summary><p>Water, clean indoor shoes and clothes you can move in.</p></details>
+      <details><summary>Can I train around an old injury?</summary><p>Tell Jo on your intro call. If it needs a physio first, we'll say so.</p></details>
+    </div>
+    <figure class="fa-quote"><blockquote>“I'm 52 and deadlifting for the first time. Jo made it feel normal.”</blockquote><figcaption>Karen D. · sample review · ★★★★★ 5.0 from 37 sample reviews</figcaption></figure>
+  </section>
+  <section class="fa-sec fa-wrap fa-visit" aria-labelledby="fa-visit-h">
+    <div><h2 id="fa-visit-h">The studio</h2><p class="fa-addr">123 Sample Street SW, Calgary</p><p>4th Street, Mission. Two free parking spots out back.</p><p><a href="tel:+14035550178">403-555-0178</a></p></div>
+    <table class="fa-hours"><caption>Hours</caption><tbody><tr><th scope="row">Mon – Fri</th><td>6 am – 8 pm</td></tr><tr><th scope="row">Saturday</th><td>8 am – 12 pm</td></tr><tr><th scope="row">Sunday</th><td>Closed</td></tr></tbody></table>
+    <a class="fa-btn" href="#book" data-book>Book a free intro call</a>
+  </section>
+  <footer class="fa-foot fa-wrap">One Fit with Jo · Strength coaching in Mission, Calgary</footer>
+  <div class="dock"><a href="tel:+14035550178">Call</a><a href="#book" data-book>Book a free call</a></div>
+</div>
+
+<!-- ============ STUDIO: a small-group timetable you can book from ============ -->
+<div class="style" id="s-studio" data-theme="#0e1a2b" aria-label="Studio style">
+  <header class="fb-head">
+    <a class="fb-logo" href="#s-studio"><span aria-hidden="true">1</span>ONE FIT STUDIO</a>
+    <a class="fb-tel" href="tel:+14035550178">403-555-0178</a>
+    <a class="fb-btn" href="#book" data-book>Book a class</a>
+  </header>
+  <section class="fb-hero" aria-labelledby="fb-h1">
+    <div class="fb-hero-copy">
+      <p class="fb-kicker">Small-group strength · Mission, Calgary</p>
+      <h1 id="fb-h1">Four people.<br>One coach.<br><span>Real coaching.</span></h1>
+      <p class="fb-lead">45-minute strength classes, capped at four, so the coach watches every rep. Pick a time below and book in seconds.</p>
+      <p class="fb-price"><strong>$35</strong> a class <span>·</span> <strong>$260</strong> for 8 <span>·</span> first class free</p>
+    </div>
+    <div class="fb-week" aria-labelledby="fb-week-h">
+      <h2 id="fb-week-h">This week</h2>
+      <ul class="fb-days">
+        <li><h3>Mon</h3><a href="#book" data-book><b>6:00</b> Strength<i>2 spots</i></a><a href="#book" data-book><b>12:15</b> Lunch lift<i>1 spot</i></a><a href="#book" data-book><b>18:00</b> Strength<i>3 spots</i></a></li>
+        <li><h3>Tue</h3><a href="#book" data-book><b>7:00</b> Mobility<i>4 spots</i></a><a href="#book" data-book><b>17:30</b> Strength<i>2 spots</i></a></li>
+        <li><h3>Wed</h3><a href="#book" data-book><b>6:00</b> Strength<i>1 spot</i></a><a href="#book" data-book><b>12:15</b> Lunch lift<i>2 spots</i></a><a href="#book" data-book><b>18:00</b> Strength<i>4 spots</i></a></li>
+        <li><h3>Thu</h3><a href="#book" data-book><b>7:00</b> Mobility<i>3 spots</i></a><a href="#book" data-book><b>17:30</b> Strength<i>2 spots</i></a></li>
+        <li><h3>Fri</h3><a href="#book" data-book><b>6:00</b> Strength<i>2 spots</i></a><a href="#book" data-book><b>12:15</b> Lunch lift<i>3 spots</i></a></li>
+        <li><h3>Sat</h3><a href="#book" data-book><b>9:00</b> Beginners<i>4 spots</i></a><a href="#book" data-book><b>10:15</b> Strength<i>1 spot</i></a></li>
+      </ul>
+      <p class="fb-small">Sample timetable. Tap a class to book it.</p>
+    </div>
+  </section>
+  <section class="fb-sec" aria-labelledby="fb-classes-h">
+    <h2 id="fb-classes-h">The classes</h2>
+    <div class="fb-classes">
+      <article><p class="fb-tag">45 min</p><h3>Strength</h3><p>Squat, hinge, push, pull and carry, with weights picked for you.</p></article>
+      <article><p class="fb-tag">45 min</p><h3>Lunch lift</h3><p>The same session, tightened for a lunch break. Shower on site.</p></article>
+      <article><p class="fb-tag">40 min</p><h3>Mobility</h3><p>Slow strength and stretching for stiff hips, backs and shoulders.</p></article>
+      <article><p class="fb-tag">60 min</p><h3>Beginners</h3><p>Saturday intro. Learn the five main lifts before your first class.</p></article>
+    </div>
+  </section>
+  <section class="fb-sec fb-split" aria-labelledby="fb-rev-h">
+    <div><h2 id="fb-rev-h">Members say</h2><p class="fb-stars"><span aria-hidden="true">★★★★★</span> 5.0 · 37 sample reviews</p></div>
+    <div class="fb-revs">
+      <figure><blockquote>“Small enough that the coach actually fixes your form.”</blockquote><figcaption>Mike P. · sample</figcaption></figure>
+      <figure><blockquote>“Booking and moving classes takes ten seconds.”</blockquote><figcaption>Lena W. · sample</figcaption></figure>
+    </div>
+  </section>
+  <section class="fb-sec fb-visit" aria-labelledby="fb-visit-h">
+    <h2 id="fb-visit-h">Find the studio</h2>
+    <div class="fb-visit-grid">
+      <p><b>Where</b>123 Sample Street SW, Calgary. Two free parking spots out back.</p>
+      <p><b>Open</b>Mon – Fri 6 am – 8 pm<br>Sat 8 am – 12 pm · Sun closed</p>
+      <p><b>Cancel</b>Free up to 12 hours before class.</p>
+      <p><b>Bring</b>Water, indoor shoes, a towel.</p>
+    </div>
+    <a class="fb-btn fb-btn-lg" href="#book" data-book>Book your free first class</a>
+  </section>
+  <footer class="fb-foot">One Fit Studio · Mission, Calgary · <a href="tel:+14035550178">403-555-0178</a></footer>
+  <div class="dock"><a href="tel:+14035550178">Call</a><a href="#book" data-book>Book a class</a></div>
+</div>
+
+<!-- ============ STEADY: a calm 12-week story for people starting later ============ -->
+<div class="style" id="s-steady" data-theme="#f5efe6" aria-label="Steady style">
+  <header class="fc-head fc-wrap">
+    <a class="fc-logo" href="#s-steady">one fit<span>.</span></a>
+    <a class="fc-link" href="#book" data-book>Book a free chat</a>
+  </header>
+  <section class="fc-hero fc-wrap" aria-labelledby="fc-h1">
+    <div class="fc-hero-copy">
+      <p class="fc-kicker">Strength coaching for 40, 50, 60 and beyond</p>
+      <h1 id="fc-h1">It's not too late to get stronger.</h1>
+      <p class="fc-lead">Gentle, steady strength training in a private Mission studio. Climb stairs easily, carry the groceries and play with the grandkids without thinking twice.</p>
+      <div class="fc-actions"><a class="fc-btn" href="#book" data-book>Book a free 20-minute chat</a><a class="fc-call" href="tel:+14035550178">or call 403-555-0178</a></div>
+    </div>
+    <figure class="fc-chart" aria-label="An example of steady progress over 12 weeks">
+      <svg viewBox="0 0 420 300" role="img" aria-labelledby="fc-chart-t"><title id="fc-chart-t">Example: a goblet squat going from 8 kg in week 1 to 20 kg in week 12</title>
+        <g stroke="#d9cdb9" stroke-width="1"><path d="M40 250H400M40 190H400M40 130H400M40 70H400"/></g>
+        <path d="M40 240 C100 232 130 215 160 200 S240 150 280 128 S360 86 400 60" fill="none" stroke="#1f4a3a" stroke-width="4" stroke-linecap="round"/>
+        <g fill="#f5efe6" stroke="#1f4a3a" stroke-width="3"><circle cx="40" cy="240" r="7"/><circle cx="160" cy="200" r="7"/><circle cx="280" cy="128" r="7"/></g>
+        <circle cx="400" cy="60" r="10" fill="#e07a3f"/>
+        <g font-family="Montserrat, sans-serif" font-size="14" fill="#5b5446"><text x="40" y="282" text-anchor="middle">Week 1</text><text x="160" y="282" text-anchor="middle">Week 4</text><text x="280" y="282" text-anchor="middle">Week 8</text><text x="392" y="282" text-anchor="middle">Week 12</text></g>
+        <g font-family="Montserrat, sans-serif" font-weight="700" fill="#1f4a3a"><text x="52" y="226" font-size="16">8 kg</text><text x="356" y="44" font-size="18">20 kg</text></g>
+      </svg>
+      <figcaption>A typical goblet squat over 12 weeks. Example only; everyone moves at their own pace.</figcaption>
+    </figure>
+  </section>
+  <section class="fc-band" aria-labelledby="fc-how-h">
+    <div class="fc-wrap">
+      <h2 id="fc-how-h">Three easy steps to start</h2>
+      <ol class="fc-steps">
+        <li><h3>Have a chat</h3><p>A free 20-minute call about your health, your goals and anything that worries you.</p></li>
+        <li><h3>Try a session</h3><p>One hour, one to one, at whatever pace feels right. No one else in the room.</p></li>
+        <li><h3>Follow your plan</h3><p>Two sessions a week, written for your body, adjusted every month.</p></li>
+      </ol>
+    </div>
+  </section>
+  <section class="fc-sec fc-wrap fc-two" aria-labelledby="fc-prices-h">
+    <div>
+      <h2 id="fc-prices-h">What it costs</h2>
+      <ul class="fc-prices">
+        <li><span>Free chat, 20 min</span><b>$0</b></li>
+        <li><span>One session, 60 min</span><b>$85</b></li>
+        <li><span>10 sessions</span><b>$790</b></li>
+        <li><span>Pair session (bring a friend)</span><b>$110</b></li>
+      </ul>
+      <p class="fc-note">GST included. Reschedule free up to 12 hours before.</p>
+    </div>
+    <div>
+      <h2>Common worries</h2>
+      <details><summary>“I have bad knees.”</summary><p>Many clients do. We work around sore joints and choose moves that feel good.</p></details>
+      <details><summary>“I'm out of shape.”</summary><p>That's why you're coming. Week one is about learning, not sweating.</p></details>
+      <details><summary>“I don't like gyms.”</summary><p>Neither do lots of our clients. It's a small private room, just you and Jo.</p></details>
+    </div>
+  </section>
+  <section class="fc-sec fc-wrap fc-quote" aria-labelledby="fc-q-h">
+    <h2 id="fc-q-h" class="sr">Reviews</h2>
+    <blockquote>“At 61 I can lift my suitcase into the overhead bin again. I didn't think that was coming back.”</blockquote>
+    <p>Ruth A. · sample review · <span aria-hidden="true">★★★★★</span> 5.0 from 37 sample reviews</p>
+  </section>
+  <section class="fc-sec fc-wrap fc-visit" aria-labelledby="fc-visit-h">
+    <h2 id="fc-visit-h">Visit</h2>
+    <p>123 Sample Street SW, Calgary · ground floor, no stairs · two parking spots out back</p>
+    <p>Mon – Fri 6 am – 8 pm · Sat 8 am – 12 pm · Sun closed</p>
+    <p><a class="fc-btn" href="#book" data-book>Book a free chat</a></p>
+  </section>
+  <footer class="fc-foot fc-wrap">one fit · Strength coaching in Mission, Calgary · <a href="tel:+14035550178">403-555-0178</a></footer>
+  <div class="dock"><a href="tel:+14035550178">Call</a><a href="#book" data-book>Book a free chat</a></div>
+</div>
+
+</div>
+
+<footer class="os-foot">
+  <p><strong>A One Studio sample website.</strong> One Fit is a made-up business. Prices, people, classes and reviews are examples, and the Book buttons are pretend. No photos: the coach's card, timetable and progress chart are drawn in code. Type is self-hosted under the SIL Open Font Licence.</p>
+  <p><a href="../../index.html">← Back to the One Studio portfolio</a></p>
+</footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

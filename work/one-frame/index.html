@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>One Frame · Photography and video sample website in three styles (One Studio)</title>
+<meta name="description" content="One Frame is a made-up photography and video business, shown as one website in three styles: Gallery, Film and Local. A One Studio sample of the Starter website.">
+<meta name="theme-color" content="#ffffff">
+<meta property="og:title" content="One Frame · A photography and video website in three styles">
+<meta property="og:description" content="One business, three website styles. A One Studio sample.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://onelab-hub.github.io/one-studio/img/work/one-frame-1200.webp">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../shared/os.css">
+<link rel="stylesheet" href="../shared/fonts.css">
+<link rel="stylesheet" href="style.css">
+<script defer src="../shared/os.js"></script>
+</head>
+<body data-style="gallery">
+<a class="skip" href="#site">Skip to the website</a>
+
+<!-- One Studio controls: sample notice, portfolio link and style switch. Not part of the business's site. -->
+<p class="os-note"><strong>Sample website.</strong> One Frame is a made-up business. Prices, people and reviews are examples, and the Book buttons are pretend.</p>
+<div class="os-bar" role="region" aria-label="One Studio sample controls">
+  <a class="os-home" href="../../index.html">← <span class="os-long">One Studio </span>portfolio</a>
+  <div class="os-switch" role="group" aria-label="Website style">
+    <button type="button" data-pick="gallery" aria-pressed="true">Gallery</button>
+    <button type="button" data-pick="film" aria-pressed="false">Film</button>
+    <button type="button" data-pick="local" aria-pressed="false">Local</button>
+  </div>
+</div>
+
+<div id="site" tabindex="-1">
+
+<!-- ============ GALLERY: the photos do the talking ============ -->
+<div class="style is-on" id="s-gallery" data-theme="#ffffff" aria-label="Gallery style">
+  <header class="fa-head">
+    <a class="fa-logo" href="#s-gallery">One Frame</a>
+    <nav class="fa-nav" aria-label="Gallery style sections"><a href="#fa-work">Work</a><a href="#fa-sessions">Sessions</a><a href="#fa-about">About</a></nav>
+    <a class="fa-btn" href="#book" data-book>Book a session</a>
+  </header>
+  <section class="fa-intro" aria-labelledby="fa-h1">
+    <h1 id="fa-h1">Photos and short films of Calgary's people, pets and local businesses.</h1>
+    <p>Natural light, real moments, and an online gallery within two weeks. <a href="#fa-sessions">Sessions from $150.</a></p>
+  </section>
+  <section class="fa-grid" id="fa-work" aria-label="Recent work">
+    <figure class="w2"><img src="img/kneading-1400.webp" srcset="img/kneading-800.webp 800w, img/kneading-1400.webp 1400w" sizes="(max-width: 760px) 100vw, 66vw" width="1400" height="933" fetchpriority="high" alt="Hands kneading dough on a floured counter."><figcaption>Bakery brand session</figcaption></figure>
+    <figure><img src="img/barista-900.webp" srcset="img/barista-480.webp 480w, img/barista-900.webp 900w" sizes="(max-width: 760px) 100vw, 33vw" width="900" height="1125" loading="lazy" alt="A barista in a yellow beanie making coffee behind the counter."><figcaption>Café, morning shift</figcaption></figure>
+    <figure><img src="img/samoyed-760.webp" srcset="img/samoyed-480.webp 480w, img/samoyed-760.webp 760w" sizes="(max-width: 760px) 100vw, 33vw" width="760" height="950" loading="lazy" alt="A smiling white Samoyed against a pink wall."><figcaption>Pet portrait</figcaption></figure>
+    <figure><img src="img/turning-800.webp" srcset="img/turning-480.webp 480w, img/turning-800.webp 800w" sizes="(max-width: 760px) 100vw, 33vw" width="800" height="1000" loading="lazy" alt="A woodworker turning wood on a lathe, shavings flying."><figcaption>Workshop story</figcaption></figure>
+    <figure><img src="img/window-seat-1000.webp" srcset="img/window-seat-560.webp 560w, img/window-seat-1000.webp 1000w" sizes="(max-width: 760px) 100vw, 33vw" width="1000" height="1250" loading="lazy" alt="A coffee, a notebook and sunglasses on a café table by the window."><figcaption>Details</figcaption></figure>
+    <figure class="w2"><img src="img/park-1600.webp" srcset="img/park-800.webp 800w, img/park-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 66vw" width="1600" height="1067" loading="lazy" alt="A fluffy white dog running across the grass towards the camera."><figcaption>Off-leash, Nose Hill</figcaption></figure>
+    <figure><img src="img/counter-1000.webp" srcset="img/counter-600.webp 600w, img/counter-1000.webp 1000w" sizes="(max-width: 760px) 100vw, 33vw" width="1000" height="1251" loading="lazy" alt="A bakery counter full of fresh pastries."><figcaption>Bakery counter</figcaption></figure>
+  </section>
+  <section class="fa-sessions" id="fa-sessions" aria-labelledby="fa-s-h">
+    <h2 id="fa-s-h">Sessions</h2>
+    <ul>
+      <li><h3>Headshots</h3><p>30 min · 3 edited photos</p><b>$150</b></li>
+      <li><h3>Pet session</h3><p>45 min · 15 photos</p><b>$250</b></li>
+      <li><h3>Family or portrait</h3><p>1 hr · 25 photos</p><b>$350</b></li>
+      <li><h3>Small business</h3><p>2 hr · 40 photos for web and social</p><b>$450</b></li>
+      <li><h3>Short video</h3><p>Half-day filming · one 30–60 s film and 3 cut-downs</p><b>$600</b></li>
+    </ul>
+    <p class="fa-note">Within Calgary. Your online gallery arrives within two weeks, ready to download and print.</p>
+    <a class="fa-btn" href="#book" data-book>Book a session</a>
+  </section>
+  <section class="fa-about" id="fa-about" aria-labelledby="fa-about-h">
+    <div>
+      <h2 id="fa-about-h">Hi, I'm Alex.</h2>
+      <p>I photograph the people, pets and small businesses that make Calgary feel like home. Sessions are relaxed: we talk first, walk a bit, and the good photos happen when everyone forgets the camera.</p>
+    </div>
+    <figure><blockquote>“Our bakery photos finally look as good as the bread tastes.”</blockquote><figcaption>Lucia, bakery owner · sample review · ★★★★★ 5.0 from 52 sample reviews</figcaption></figure>
+  </section>
+  <section class="fa-contact" aria-labelledby="fa-c-h">
+    <h2 id="fa-c-h">Let's make something.</h2>
+    <p>Studio visits by appointment at 123 Sample Street NE · Tue – Sat · <a href="tel:+14035550151">403-555-0151</a></p>
+    <a class="fa-btn" href="#book" data-book>Book a session</a>
+  </section>
+  <footer class="fa-foot">One Frame · Photo &amp; video, Calgary</footer>
+  <div class="dock"><a href="tel:+14035550151">Call</a><a href="#book" data-book>Book a session</a></div>
+</div>
+
+<!-- ============ FILM: a contact sheet with grease-pencil picks ============ -->
+<div class="style" id="s-film" data-theme="#161412" aria-label="Film style">
+  <header class="fb-head">
+    <a class="fb-logo" href="#s-film"><span aria-hidden="true">▣</span> ONE FRAME</a>
+    <p class="fb-roll" aria-hidden="true">ROLL 24 · CALGARY</p>
+    <a class="fb-btn" href="#book" data-book>Book</a>
+  </header>
+  <section class="fb-hero" aria-labelledby="fb-h1">
+    <p class="fb-kicker">Photo &amp; video · Calgary</p>
+    <h1 id="fb-h1">Every roll has <em>one frame</em> you'll keep forever.</h1>
+    <p class="fb-lead">Relaxed photo and video sessions for families, pets and local businesses. We shoot plenty, then hand-pick the keepers.</p>
+    <a class="fb-btn fb-btn-lg" href="#book" data-book>Book a session</a>
+  </section>
+  <section class="fb-sheet" aria-label="A contact sheet of recent frames">
+    <div class="fb-strip">
+      <figure><span>14</span><img src="img/barista-480.webp" sizes="(max-width: 760px) 46vw, 23vw" width="480" height="600" loading="lazy" alt="A barista making coffee."></figure>
+      <figure><span>15</span><img src="img/pourover-480.webp" sizes="(max-width: 760px) 46vw, 23vw" width="480" height="600" loading="lazy" alt="Pour-over coffee being made."></figure>
+      <figure class="fb-pick"><span>16</span><img src="img/schnauzer-640.webp" sizes="(max-width: 760px) 46vw, 23vw" width="640" height="800" loading="lazy" alt="A schnauzer with a fresh trim against a yellow wall."><svg viewBox="0 0 100 120" aria-hidden="true" preserveAspectRatio="none"><path d="M50 6C20 4 5 30 6 62c1 34 20 54 46 52 28-2 44-26 42-58C92 26 74 6 46 8" fill="none" stroke="#e8452c" stroke-width="3.5" stroke-linecap="round"/></svg></figure>
+      <figure><span>17</span><img src="img/turning-480.webp" sizes="(max-width: 760px) 46vw, 23vw" width="480" height="600" loading="lazy" alt="A woodworker at a lathe."></figure>
+      <figure><span>18</span><img src="img/window-seat-560.webp" sizes="(max-width: 760px) 46vw, 23vw" width="560" height="700" loading="lazy" alt="Coffee and a notebook by a window."></figure>
+      <figure class="fb-pick"><span>19</span><img src="img/samoyed-480.webp" sizes="(max-width: 760px) 46vw, 23vw" width="480" height="600" loading="lazy" alt="A smiling Samoyed against a pink wall."><svg viewBox="0 0 100 120" aria-hidden="true" preserveAspectRatio="none"><path d="M48 5C18 6 4 34 6 64c2 30 22 52 48 50 26-2 42-28 40-58C92 24 72 4 44 9" fill="none" stroke="#e8452c" stroke-width="3.5" stroke-linecap="round"/></svg></figure>
+      <figure><span>20</span><img src="img/counter-600.webp" sizes="(max-width: 760px) 46vw, 23vw" width="600" height="750" loading="lazy" alt="A bakery counter full of pastries."></figure>
+      <figure><span>21</span><img src="img/flat-white-640.webp" srcset="img/flat-white-360.webp 360w, img/flat-white-640.webp 640w" sizes="(max-width: 760px) 46vw, 23vw" width="640" height="641" loading="lazy" alt="A flat white with latte art."></figure>
+    </div>
+    <p class="fb-cap">Circled frames are the ones that made the final gallery.</p>
+  </section>
+  <section class="fb-rolls" aria-labelledby="fb-rolls-h">
+    <h2 id="fb-rolls-h">Pick your roll</h2>
+    <ol>
+      <li><span>A</span><h3>Headshots</h3><p>30 min · 3 edited photos</p><b>$150</b></li>
+      <li><span>B</span><h3>Pets</h3><p>45 min · 15 photos</p><b>$250</b></li>
+      <li><span>C</span><h3>Family &amp; portrait</h3><p>1 hr · 25 photos</p><b>$350</b></li>
+      <li><span>D</span><h3>Small business</h3><p>2 hr · 40 photos for web &amp; social</p><b>$450</b></li>
+      <li><span>E</span><h3>Short film</h3><p>Half day · 30–60 s film + 3 cut-downs</p><b>$600</b></li>
+    </ol>
+    <p class="fb-note">Online gallery within two weeks. Travel within Calgary included.</p>
+  </section>
+  <section class="fb-quote" aria-labelledby="fb-q-h">
+    <h2 id="fb-q-h" class="sr">Reviews</h2>
+    <blockquote>“Alex got our wiggly dog to sit still. Once. And that was the photo.”</blockquote>
+    <p>Ben &amp; Kate · sample review · ★★★★★ 5.0 from 52 sample reviews</p>
+  </section>
+  <section class="fb-info" aria-labelledby="fb-info-h">
+    <h2 id="fb-info-h">Before we shoot</h2>
+    <details><summary>Where do sessions happen?</summary><p>At your home, your business, a park you love, or the studio at 123 Sample Street NE.</p></details>
+    <details><summary>What if it rains?</summary><p>We move the date for free, or shoot indoors.</p></details>
+    <details><summary>What should we wear?</summary><p>Plain colours you feel good in. We'll send a short guide after you book.</p></details>
+    <p class="fb-hours">Studio by appointment · Tue – Sat · <a href="tel:+14035550151">403-555-0151</a></p>
+  </section>
+  <footer class="fb-foot">ONE FRAME · PHOTO &amp; VIDEO · CALGARY</footer>
+  <div class="dock"><a href="tel:+14035550151">Call</a><a href="#book" data-book>Book a session</a></div>
+</div>
+
+<!-- ============ LOCAL: a friendly photographer for local businesses ============ -->
+<div class="style" id="s-local" data-theme="#fff4ec" aria-label="Local style">
+  <header class="fc-head fc-wrap">
+    <a class="fc-logo" href="#s-local"><span aria-hidden="true"></span>One Frame</a>
+    <nav class="fc-nav" aria-label="Local style sections"><a href="#fc-pk">Packages</a><a href="#fc-how">How it works</a></nav>
+    <a class="fc-btn fc-btn-sm" href="#book" data-book>Book</a>
+  </header>
+  <section class="fc-hero fc-wrap" aria-labelledby="fc-h1">
+    <div>
+      <p class="fc-kicker">Photographer for Calgary's local businesses</p>
+      <h1 id="fc-h1">Photos that make people want to <em>come in.</em></h1>
+      <p class="fc-lead">Your team, your space and your work, photographed so your website, Google listing and socials finally look like the real thing.</p>
+      <div class="fc-actions"><a class="fc-btn" href="#book" data-book>Book a brand session</a><a class="fc-link" href="tel:+14035550151">or call 403-555-0151</a></div>
+    </div>
+    <div class="fc-stack" aria-hidden="true">
+      <img class="p1" src="img/barista-480.webp" width="480" height="600" alt="">
+      <img class="p2" src="img/kneading-800.webp" width="800" height="533" alt="">
+      <img class="p3" src="img/turning-480.webp" width="480" height="600" alt="">
+    </div>
+  </section>
+  <section class="fc-logos fc-wrap" aria-label="The kinds of businesses we photograph">
+    <p>Cafés</p><p>Bakeries</p><p>Salons</p><p>Groomers</p><p>Trainers</p><p>Workshops</p>
+  </section>
+  <section class="fc-sec fc-wrap" id="fc-pk" aria-labelledby="fc-pk-h">
+    <h2 id="fc-pk-h">Packages</h2>
+    <div class="fc-cards">
+      <article><img src="img/updo-480.webp" width="480" height="360" loading="lazy" alt="A braided updo with a red hair ornament."><div><h3>Team headshots</h3><p>30 min per person · 3 edited photos each</p><b>$150</b><a href="#book" data-book>Book</a></div></article>
+      <article class="fc-hot"><img src="img/croissant-640.webp" srcset="img/croissant-360.webp 360w, img/croissant-640.webp 640w" sizes="(max-width: 760px) 92vw, 30vw" width="640" height="640" loading="lazy" alt="Golden croissants on baking paper."><div><p class="fc-tag">Most booked</p><h3>Brand session</h3><p>2 hours · 40 photos of your team, space and work</p><b>$450</b><a href="#book" data-book>Book</a></div></article>
+      <article><img src="img/pourover-480.webp" width="480" height="600" loading="lazy" alt="Hot water being poured over coffee."><div><h3>Short video</h3><p>Half-day filming · one 30–60 s film + 3 cut-downs for social</p><b>$600</b><a href="#book" data-book>Book</a></div></article>
+    </div>
+    <p class="fc-note">Also available: pet sessions $250 and family portraits $350.</p>
+  </section>
+  <section class="fc-sec fc-wrap fc-how" id="fc-how" aria-labelledby="fc-how-h">
+    <h2 id="fc-how-h">How it works</h2>
+    <ol>
+      <li><h3>A quick call</h3><p>We plan the shots you need: website banner, team page, Google photos, socials.</p></li>
+      <li><h3>We shoot on a quiet morning</h3><p>Before you open or during a slow hour, so customers aren't disturbed.</p></li>
+      <li><h3>Your gallery in two weeks</h3><p>Sized for web and print, with a short guide to where each photo works best.</p></li>
+    </ol>
+  </section>
+  <section class="fc-sec fc-wrap fc-rev" aria-labelledby="fc-rev-h">
+    <h2 id="fc-rev-h" class="sr">Reviews</h2>
+    <figure><blockquote>“Our bakery photos finally look as good as the bread tastes.”</blockquote><figcaption>Lucia, bakery owner · sample</figcaption></figure>
+    <figure><blockquote>“Fast, friendly, and the photos were ready in ten days.”</blockquote><figcaption>Sara N., salon owner · sample</figcaption></figure>
+  </section>
+  <section class="fc-end" aria-labelledby="fc-end-h">
+    <div class="fc-wrap">
+      <h2 id="fc-end-h">Let's show people what you do.</h2>
+      <p>Studio by appointment at 123 Sample Street NE · Tue – Sat · <a href="tel:+14035550151">403-555-0151</a></p>
+      <a class="fc-btn fc-btn-light" href="#book" data-book>Book a brand session</a>
+    </div>
+  </section>
+  <footer class="fc-foot fc-wrap">One Frame · Photo &amp; video for local businesses, Calgary</footer>
+  <div class="dock"><a href="tel:+14035550151">Call</a><a href="#book" data-book>Book a session</a></div>
+</div>
+
+</div>
+
+<footer class="os-foot">
+  <p><strong>A One Studio sample website.</strong> One Frame is a made-up business. Prices, people and reviews are examples, and the Book buttons are pretend. Photos are stock images used under the Unsplash Licence, standing in for a photographer's own work. Type is self-hosted under the SIL Open Font Licence.</p>
+  <p><a href="../../index.html">← Back to the One Studio portfolio</a></p>
+</footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

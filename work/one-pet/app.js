@@ -3,7 +3,7 @@
 (function () {
   'use strict';
   var d = window.DETAILS || {};
-  var STYLES = ['warm', 'calm', 'playful'];
+  var STYLES = ['playful', 'warm', 'calm'];
 
   function esc(s) {
     return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) {
@@ -45,8 +45,8 @@
     },
     'services-calm': function () {
       return S.map(function (s) {
-        return '<li><p class="c-row"><span class="c-serif">' + esc(s.name) + '</span><span class="c-dots" aria-hidden="true"></span><span>' + esc(s.price) + '</span></p>' +
-          '<p class="c-small">' + esc(s.text) + ' ' + esc(s.time) + '.</p></li>';
+        return '<li><div><h3>' + esc(s.name) + '</h3><p>' + esc(s.text) + '</p></div>' +
+          '<p class="c-price"><span>' + esc(s.price) + '</span><small>' + esc(s.time) + '</small></p></li>';
       }).join('');
     },
     'services-play': function () {
@@ -59,7 +59,7 @@
       return P.map(function (p) { return '<li><h3>' + esc(p.title) + '</h3><p>' + esc(p.text) + '</p></li>'; }).join('');
     },
     'promises-calm': function () {
-      return P.map(function (p) { return '<li><h3 class="c-serif">' + esc(p.title) + '</h3><p>' + esc(p.text) + '</p></li>'; }).join('');
+      return P.map(function (p) { return '<li><h3>' + esc(p.title) + '</h3><p>' + esc(p.text) + '</p></li>'; }).join('');
     },
     'promises-play': function () {
       return P.map(function (p) { return '<li><h3>' + esc(p.title) + '</h3><p>' + esc(p.text) + '</p></li>'; }).join('');
@@ -70,7 +70,7 @@
     'reviews-calm': function () {
       if (!R.length) return '';
       var first = R[0], rest = R.slice(1);
-      return '<figure class="c-quote"><blockquote class="c-serif">“' + esc(first.text) + '”</blockquote><figcaption>' + who(first) + '</figcaption></figure>' +
+      return '<figure class="c-quote"><blockquote>“' + esc(first.text) + '”</blockquote><figcaption>' + who(first) + '</figcaption></figure>' +
         '<p class="c-rating"><span aria-hidden="true">★★★★★</span> ' + esc(d.rating) + ' from ' + esc(d.reviewCount) + ' ' + esc(String(d.reviewLabel || '').toLowerCase()) + '</p>' +
         '<div class="c-more">' + rest.map(function (r) { return '<figure><blockquote>“' + esc(r.text) + '”</blockquote><figcaption>' + who(r) + '</figcaption></figure>'; }).join('') + '</div>';
     },
@@ -120,7 +120,7 @@
       window.scrollTo(0, 0);
     });
   });
-  show(styleOf(decodeURIComponent(location.hash.slice(1))) || 'warm', false);
+  show(styleOf(decodeURIComponent(location.hash.slice(1))) || 'playful', false);
   window.addEventListener('hashchange', function () {
     var s = styleOf(decodeURIComponent(location.hash.slice(1)));
     if (s) show(s, false);

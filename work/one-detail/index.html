@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>One Detail · Car detailing sample website in three styles (One Studio)</title>
+<meta name="description" content="One Detail is a made-up car detailing business, shown as one website in three styles: Garage, Showroom and Mobile. A One Studio sample of the Starter website.">
+<meta name="theme-color" content="#111315">
+<meta property="og:title" content="One Detail · A car detailing website in three styles">
+<meta property="og:description" content="One business, three website styles. A One Studio sample.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://onelab-hub.github.io/one-studio/img/work/one-detail-1200.webp">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../shared/os.css">
+<link rel="stylesheet" href="../shared/fonts.css">
+<link rel="stylesheet" href="style.css">
+<script defer src="../shared/os.js"></script>
+</head>
+<body data-style="garage">
+<a class="skip" href="#site">Skip to the website</a>
+
+<!-- One Studio controls: sample notice, portfolio link and style switch. Not part of the business's site. -->
+<p class="os-note"><strong>Sample website.</strong> One Detail is a made-up business. Prices, people and reviews are examples, and the Book buttons are pretend.</p>
+<div class="os-bar" role="region" aria-label="One Studio sample controls">
+  <a class="os-home" href="../../index.html">← <span class="os-long">One Studio </span>portfolio</a>
+  <div class="os-switch" role="group" aria-label="Website style">
+    <button type="button" data-pick="garage" aria-pressed="true">Garage</button>
+    <button type="button" data-pick="showroom" aria-pressed="false">Showroom</button>
+    <button type="button" data-pick="mobile" aria-pressed="false">Mobile</button>
+  </div>
+</div>
+
+<div id="site" tabindex="-1">
+
+<!-- ============ GARAGE: dark, glossy and loud ============ -->
+<div class="style is-on" id="s-garage" data-theme="#111315" aria-label="Garage style">
+  <header class="da-head">
+    <a class="da-logo" href="#s-garage">ONE<span>DETAIL</span></a>
+    <nav class="da-nav" aria-label="Garage style sections"><a href="#da-pk">Packages</a><a href="#da-visit">Find us</a></nav>
+    <a class="da-tel" href="tel:+14035550115">403-555-0115</a>
+    <a class="da-btn" href="#book" data-book>Book</a>
+  </header>
+  <section class="da-hero" aria-labelledby="da-h1">
+    <div class="da-panel" aria-hidden="true"><span></span></div>
+    <div class="da-copy">
+      <p class="da-kicker">Car detailing · Southeast Calgary</p>
+      <h1 id="da-h1">Make it <span>bead</span> again.</h1>
+      <p class="da-lead">Hand washes, deep interiors, paint correction and ceramic coatings. Heated bay all winter, so your car leaves dry and spotless.</p>
+      <div class="da-actions"><a class="da-btn da-btn-lg" href="#book" data-book>Book a detail</a><a class="da-ghost" href="#da-pk">See packages</a></div>
+    </div>
+  </section>
+  <section class="da-sec" id="da-pk" aria-labelledby="da-pk-h">
+    <h2 id="da-pk-h">Packages</h2>
+    <div class="da-pk">
+      <article><p class="da-t">1 hr</p><h3>Express</h3><p class="da-p">$69</p><ul><li>Hand wash and dry</li><li>Wheels and tire shine</li><li>Quick vacuum</li></ul><a class="da-ghost" href="#book" data-book>Book Express</a></article>
+      <article><p class="da-t">2.5 hr</p><h3>Interior</h3><p class="da-p">$149</p><ul><li>Deep vacuum</li><li>Seats and mats shampooed</li><li>Vents steamed, glass cleaned</li></ul><a class="da-ghost" href="#book" data-book>Book Interior</a></article>
+      <article class="da-hot"><p class="da-t">4 hr · most booked</p><h3>Full detail</h3><p class="da-p">$249</p><ul><li>Everything in Interior</li><li>Clay bar and one-step polish</li><li>3-month paint sealant</li></ul><a class="da-btn" href="#book" data-book>Book Full detail</a></article>
+      <article><p class="da-t">1 day</p><h3>Ceramic</h3><p class="da-p"><small>from</small>$599</p><ul><li>Paint correction</li><li>Ceramic coating</li><li>Care guide and check-up</li></ul><a class="da-ghost" href="#book" data-book>Book Ceramic</a></article>
+    </div>
+    <p class="da-note">SUVs and trucks +$30. Add pet hair removal $40, headlight restore $60 or engine bay $45.</p>
+  </section>
+  <section class="da-sec da-revs" aria-labelledby="da-revs-h">
+    <h2 id="da-revs-h">Drivers say <small><span aria-hidden="true">★★★★★</span> 4.9 · 143 sample reviews</small></h2>
+    <div>
+      <figure><blockquote>“Looked better than the day I bought it.”</blockquote><figcaption>Raj P. · sample</figcaption></figure>
+      <figure><blockquote>“Three kids and a dog. The interior is unrecognizable, in the best way.”</blockquote><figcaption>Megan H. · sample</figcaption></figure>
+      <figure><blockquote>“Booked online, dropped it off, picked it up gleaming.”</blockquote><figcaption>Tom C. · sample</figcaption></figure>
+    </div>
+  </section>
+  <section class="da-sec da-visit" id="da-visit" aria-labelledby="da-visit-h">
+    <h2 id="da-visit-h">Find the bay</h2>
+    <div class="da-visit-grid">
+      <p><b>Address</b>123 Sample Street SE, Calgary<br>Bay 4, off 50th Avenue</p>
+      <p><b>Hours</b>Mon – Sat 8 am – 6 pm<br>Sunday closed</p>
+      <p><b>Drop-off</b>Leave your keys in the lockbox before 8 am. We text when it's ready.</p>
+      <p><b>Cancel</b>Free up to 24 hours before.</p>
+    </div>
+  </section>
+  <footer class="da-foot">ONE DETAIL · Southeast Calgary · <a href="tel:+14035550115">403-555-0115</a></footer>
+  <div class="dock"><a href="tel:+14035550115">Call</a><a href="#book" data-book>Book a detail</a></div>
+</div>
+
+<!-- ============ SHOWROOM: clean white, compare the packages ============ -->
+<div class="style" id="s-showroom" data-theme="#ffffff" aria-label="Showroom style">
+  <header class="db-head db-wrap">
+    <a class="db-logo" href="#s-showroom">One Detail</a>
+    <nav class="db-nav" aria-label="Showroom style sections"><a href="#db-compare">Compare</a><a href="#db-faq">Questions</a><a href="#db-visit">Visit</a></nav>
+    <a class="db-btn db-btn-sm" href="#book" data-book>Book</a>
+  </header>
+  <section class="db-hero db-wrap" aria-labelledby="db-h1">
+    <p class="db-kicker">Car detailing in Southeast Calgary</p>
+    <h1 id="db-h1">Showroom clean. Without the showroom price.</h1>
+    <p class="db-lead">Four clear packages, fixed prices and online booking. Drop your car off in the morning and pick it up looking new.</p>
+    <div class="db-actions"><a class="db-btn" href="#book" data-book>Book a detail</a><a class="db-link" href="#db-compare">Compare packages</a></div>
+    <svg class="db-car" viewBox="0 0 900 260" role="img" aria-label="Line drawing of a car from the side"><path d="M40 196h50a52 52 0 0 1 104 0h470a52 52 0 0 1 104 0h70c10 0 16-8 14-18l-8-34c-3-12-12-20-24-22l-110-16-118-62c-18-9-38-14-58-14H310c-24 0-46 9-63 25l-64 63-108 18C55 140 40 156 40 176z" fill="none" stroke="#0e1416" stroke-width="3" stroke-linejoin="round"/><path d="M262 132l52-52c10-10 24-16 38-16h88v68zM466 64h50c16 0 32 4 46 11l96 57H466z" fill="none" stroke="#0e1416" stroke-width="3" stroke-linejoin="round"/><circle cx="142" cy="196" r="38" fill="none" stroke="#0e1416" stroke-width="3"/><circle cx="142" cy="196" r="14" fill="#0b7a75"/><circle cx="716" cy="196" r="38" fill="none" stroke="#0e1416" stroke-width="3"/><circle cx="716" cy="196" r="14" fill="#0b7a75"/><path d="M90 110l60-8M770 128l40 6" stroke="#0b7a75" stroke-width="3" stroke-linecap="round"/><path d="M0 238H900" stroke="#d6dfe0" stroke-width="2"/></svg>
+  </section>
+  <section class="db-sec db-wrap" id="db-compare" aria-labelledby="db-compare-h">
+    <h2 id="db-compare-h">Compare packages</h2>
+    <div class="db-scroll" tabindex="0" role="region" aria-labelledby="db-compare-h">
+      <table class="db-table">
+        <thead><tr><td></td><th scope="col">Express<span>$69 · 1 hr</span></th><th scope="col">Interior<span>$149 · 2.5 hr</span></th><th scope="col" class="db-pick">Full detail<span>$249 · 4 hr</span></th><th scope="col">Ceramic<span>from $599 · 1 day</span></th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Hand wash &amp; dry</th><td>✓</td><td>✓</td><td class="db-pick">✓</td><td>✓</td></tr>
+          <tr><th scope="row">Wheels &amp; tires</th><td>✓</td><td>✓</td><td class="db-pick">✓</td><td>✓</td></tr>
+          <tr><th scope="row">Deep vacuum</th><td>Quick</td><td>✓</td><td class="db-pick">✓</td><td>✓</td></tr>
+          <tr><th scope="row">Seats &amp; mats shampooed</th><td>–</td><td>✓</td><td class="db-pick">✓</td><td>✓</td></tr>
+          <tr><th scope="row">Clay bar &amp; polish</th><td>–</td><td>–</td><td class="db-pick">✓</td><td>✓</td></tr>
+          <tr><th scope="row">Paint protection</th><td>–</td><td>–</td><td class="db-pick">3-month sealant</td><td>Ceramic coating</td></tr>
+          <tr><th scope="row"><span class="sr">Book</span></th><td><a href="#book" data-book>Book</a></td><td><a href="#book" data-book>Book</a></td><td class="db-pick"><a href="#book" data-book>Book</a></td><td><a href="#book" data-book>Book</a></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="db-note">SUVs and trucks +$30. Extras: pet hair $40 · headlight restore $60 · engine bay $45.</p>
+  </section>
+  <section class="db-sec db-wrap db-two" id="db-faq" aria-labelledby="db-faq-h">
+    <div>
+      <h2 id="db-faq-h">Questions</h2>
+      <details><summary>Can I wait while you work?</summary><p>For Express, yes. There's coffee and Wi-Fi. For longer packages, drop off and we'll text you.</p></details>
+      <details><summary>Do you work in winter?</summary><p>Every day we're open. The bay is heated, so cars leave fully dry.</p></details>
+      <details><summary>How long does ceramic coating last?</summary><p>Usually two to three years with the care guide we give you. We'll tell you honestly what to expect for your car.</p></details>
+    </div>
+    <div class="db-revs">
+      <p class="db-stars"><span aria-hidden="true">★★★★★</span> 4.9 · 143 sample reviews</p>
+      <figure><blockquote>“Looked better than the day I bought it.”</blockquote><figcaption>Raj P. · sample</figcaption></figure>
+      <figure><blockquote>“Clear prices, no upselling, great result.”</blockquote><figcaption>Nora L. · sample</figcaption></figure>
+    </div>
+  </section>
+  <section class="db-sec db-wrap db-visit" id="db-visit" aria-labelledby="db-visit-h">
+    <h2 id="db-visit-h">Visit</h2>
+    <div class="db-visit-grid">
+      <p><span>Address</span>123 Sample Street SE, Calgary · Bay 4</p>
+      <p><span>Hours</span>Mon – Sat 8 am – 6 pm · Sun closed</p>
+      <p><span>Phone</span><a href="tel:+14035550115">403-555-0115</a></p>
+    </div>
+    <a class="db-btn" href="#book" data-book>Book a detail</a>
+  </section>
+  <footer class="db-foot db-wrap">One Detail · Car detailing in Southeast Calgary</footer>
+  <div class="dock"><a href="tel:+14035550115">Call</a><a href="#book" data-book>Book a detail</a></div>
+</div>
+
+<!-- ============ MOBILE: we come to you, ticket-style packages ============ -->
+<div class="style" id="s-mobile" data-theme="#f2b632" aria-label="Mobile style">
+  <header class="dc-head">
+    <a class="dc-logo" href="#s-mobile">ONE DETAIL <span>on wheels</span></a>
+    <a class="dc-btn dc-btn-sm" href="#book" data-book>Book</a>
+  </header>
+  <section class="dc-hero" aria-labelledby="dc-h1">
+    <div class="dc-copy">
+      <p class="dc-kicker">Mobile car detailing · SE Calgary &amp; area</p>
+      <h1 id="dc-h1">We come to you.</h1>
+      <p class="dc-lead">Your driveway or your office parking lot. Our van carries its own water and power, so you don't lift a finger.</p>
+      <div class="dc-actions"><a class="dc-btn" href="#book" data-book>Book a visit</a><a class="dc-call" href="tel:+14035550115">403-555-0115</a></div>
+    </div>
+    <div class="dc-route" aria-labelledby="dc-zones">
+      <h2 id="dc-zones">Where we drive</h2>
+      <ol>
+        <li><b>Southeast Calgary</b><span>No travel fee</span></li>
+        <li><b>Rest of Calgary</b><span>+ $15</span></li>
+        <li><b>Chestermere</b><span>+ $20</span></li>
+        <li><b>Okotoks</b><span>+ $25</span></li>
+      </ol>
+    </div>
+  </section>
+  <section class="dc-sec" aria-labelledby="dc-pk-h">
+    <h2 id="dc-pk-h">Pick a ticket</h2>
+    <div class="dc-tickets">
+      <article><div class="dc-main"><h3>Express</h3><p>Hand wash, wheels, tire shine, quick vacuum.</p></div><div class="dc-stub"><b>$69</b><span>1 hr</span><a href="#book" data-book>Book</a></div></article>
+      <article><div class="dc-main"><h3>Interior</h3><p>Deep vacuum, seats and mats shampooed, vents and glass.</p></div><div class="dc-stub"><b>$149</b><span>2.5 hr</span><a href="#book" data-book>Book</a></div></article>
+      <article><div class="dc-main"><h3>Full detail</h3><p>Interior plus clay bar, polish and a 3-month sealant.</p></div><div class="dc-stub"><b>$249</b><span>4 hr</span><a href="#book" data-book>Book</a></div></article>
+      <article><div class="dc-main"><h3>Ceramic</h3><p>Paint correction and ceramic coating. At our bay only.</p></div><div class="dc-stub"><b><small>from</small>$599</b><span>1 day</span><a href="#book" data-book>Book</a></div></article>
+    </div>
+    <p class="dc-note">SUVs and trucks +$30. Extras: pet hair $40 · headlights $60 · engine bay $45.</p>
+  </section>
+  <section class="dc-sec dc-how" aria-labelledby="dc-how-h">
+    <h2 id="dc-how-h">How a visit works</h2>
+    <ol>
+      <li><b>Book a time</b>Pick your package and add your address.</li>
+      <li><b>We text when we're close</b>Leave the keys out or hand them over.</li>
+      <li><b>Done where you parked</b>We send a photo and you pay through the booking app.</li>
+    </ol>
+  </section>
+  <section class="dc-sec dc-revs" aria-labelledby="dc-revs-h">
+    <h2 id="dc-revs-h">Happy drivers</h2>
+    <div>
+      <figure><blockquote>“They came to my office parking lot. Done by lunch.”</blockquote><figcaption>Tom C. · sample</figcaption></figure>
+      <figure><blockquote>“Three kids and a dog. The interior is unrecognizable.”</blockquote><figcaption>Megan H. · sample</figcaption></figure>
+    </div>
+    <p class="dc-stars"><span aria-hidden="true">★★★★★</span> 4.9 · 143 sample reviews</p>
+  </section>
+  <section class="dc-sec dc-visit" aria-labelledby="dc-visit-h">
+    <h2 id="dc-visit-h">Good to know</h2>
+    <ul>
+      <li>Mon – Sat, 8 am – 6 pm. Sunday closed.</li>
+      <li>Below −10 °C we move your booking to our heated bay at 123 Sample Street SE.</li>
+      <li>Reschedule free up to 24 hours before.</li>
+    </ul>
+    <a class="dc-btn" href="#book" data-book>Book a visit</a>
+  </section>
+  <footer class="dc-foot">ONE DETAIL on wheels · SE Calgary · <a href="tel:+14035550115">403-555-0115</a></footer>
+  <div class="dock"><a href="tel:+14035550115">Call</a><a href="#book" data-book>Book a visit</a></div>
+</div>
+
+</div>
+
+<footer class="os-foot">
+  <p><strong>A One Studio sample website.</strong> One Detail is a made-up business. Prices, people and reviews are examples, and the Book buttons are pretend. No photos: the paint panel, car outline and route are drawn in code. A real client would add before-and-after photos of their own work. Type is self-hosted under the SIL Open Font Licence.</p>
+  <p><a href="../../index.html">← Back to the One Studio portfolio</a></p>
+</footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
