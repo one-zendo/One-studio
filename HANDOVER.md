@@ -1,6 +1,6 @@
 # Updating your website — [Business name]
 
-Your website belongs to you. One Studio hosts it for you, and its files are kept on GitHub ([repository link]), where you've been invited to edit your everyday details. Your domain stays in your name. Anything else (design, new sections, new pages) is handled by One Studio.
+Your website belongs to you. [With One Studio Care: One Studio hosts it for you, and its files are kept on GitHub ([repository link]), where you've been invited to edit your everyday details.] [Without Care: your site files are in the ZIP we sent; you host them yourself, and the steps below work the same way in your own copy of the files.] Your domain stays in your name. Anything else (design, new sections, new pages) is handled by One Studio.
 
 ## What you can change yourself
 
