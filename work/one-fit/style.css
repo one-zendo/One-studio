@@ -75,10 +75,13 @@
     .fa-prices{grid-template-columns:1fr 1fr}
   }
   @media (max-width:560px){
-    .fa-hero{padding-top:18px;gap:30px}
+    .fa-hero{padding-top:14px;gap:28px}
     .fa-kicker{font-size:12.5px;margin-bottom:10px}
-    h1{font-size:50px;margin-bottom:14px}
-    .fa-lead{font-size:16.5px;margin-bottom:18px}
+    h1{font-size:46px;margin-bottom:12px}
+    .fa-lead{font-size:16px;line-height:1.45;margin-bottom:16px}
+    .fa-card{padding-top:22px}
+    .fa-card .fa-card-h{font-size:24px;padding-bottom:8px}
+    .fa-card li{padding:10px 0}
     .fa-actions{gap:10px;flex-wrap:nowrap}
     .fa-actions .fa-btn{padding-inline:14px;font-size:15.5px}
     .fa-news{margin-top:14px}
