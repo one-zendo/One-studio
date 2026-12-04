@@ -18,12 +18,12 @@ window.DETAILS = {
   name: "One Pet",
   kind: "Dog grooming",
   area: "Northwest Calgary",
-  address: "123 Sample Street NW, Calgary, AB",
+  address: "14 Sample Street NW, Calgary, AB",
   directions: "Free parking out front. Five minutes from the Crowfoot CTrain station.",
   mapLink: "https://www.openstreetmap.org/search?query=Northwest%20Calgary",
   phone: "403-555-0142",
 
-  // The client's own booking page (MoeGo, Square Appointments, Gingr…).
+  // The client's own booking page (MoeGo, Gingr, Time To Pet, Square Appointments…).
   // Leave empty in samples: the Book buttons then explain what they would do.
   bookingUrl: "",
 

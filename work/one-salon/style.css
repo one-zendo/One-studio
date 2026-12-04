@@ -181,7 +181,7 @@
   .sc-note{margin-top:18px;color:var(--muted)}
   .sc-people{display:grid;grid-template-columns:1fr 1fr;gap:14px}
   .sc-people article{display:flex;gap:20px;align-items:center;background:#fff;border-radius:28px;padding:24px}
-  .sc-av{flex:none;display:grid;place-items:center;width:84px;height:84px;border-radius:30px;font-weight:700;font-size:34px}
+  .sc-av{flex:none;display:block;width:112px;height:112px;border-radius:30px;object-fit:cover}
   .sc-av1{background:var(--sun)}
   .sc-av2{background:var(--mint)}
   .sc-people h3{font-size:22px;font-weight:700}
@@ -221,6 +221,6 @@
     .sc-photo{order:-1}
     .sc-new{display:none}
     .sc-people article{padding:18px}
-    .sc-av{width:64px;height:64px;font-size:26px;border-radius:22px}
+    .sc-av{width:88px;height:88px;border-radius:22px}
   }
 }

@@ -107,7 +107,7 @@
     .fb-rolls p{grid-column:2;grid-row:2}
     .fb-rolls b{grid-column:3;grid-row:1/3;align-self:center}
   }
-  @media (max-width:560px){.fb-head .fb-btn{display:none}}
+  @media (max-width:560px){.fb-head .fb-btn{display:none}.fb-hero{padding-top:22px;padding-bottom:22px}.fb-sheet{padding-top:16px}.fb-strip{grid-template-columns:repeat(4,1fr);gap:8px}.fb-strip figure{padding-top:16px}.fb-strip figure>span{font-size:12px}.fb-strip figure>span::after{display:none}}
 }
 
 /* ================= LOCAL ================= */
@@ -177,4 +177,5 @@
     .fc-cards,.fc-how ol,.fc-rev{grid-template-columns:1fr}
     .fc-logos{justify-content:flex-start}
   }
+  @media (max-width:560px){.fc-hero{gap:14px;padding-top:12px}.fc-stack{height:232px}.fc-stack img{padding:6px 6px 22px}.fc-kicker{margin-bottom:8px;font-size:15px}}
 }

@@ -71,6 +71,10 @@
   }
   @media (max-width:560px){
     .ca-head .ca-btn{display:none}
+    .ca-hero{gap:20px;padding-top:16px}
+    .ca-card{display:contents}
+    .ca-card img{order:-1;aspect-ratio:16/10;border-radius:16px}
+    .ca-list{position:static;min-width:0;box-shadow:0 0 0 1px var(--rule)}
     .ca-rooms{grid-template-columns:1fr}
     .ca-table thead{display:none}
     .ca-table tr{display:grid;grid-template-columns:1fr auto;border-bottom:1px solid var(--rule);padding:12px 0}

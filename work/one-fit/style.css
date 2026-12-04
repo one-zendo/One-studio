@@ -24,6 +24,11 @@
   .fa-lead{font-size:19px;color:var(--muted);max-width:30em;margin-bottom:30px}
   .fa-actions{display:flex;flex-wrap:wrap;gap:16px}
   .fa-news{margin-top:20px;font-size:15px;color:var(--muted)}
+  .fa-hero>div:first-child{grid-row:1/3;align-self:start;margin-top:clamp(16px,3vw,48px)}
+  .fa-photo{margin:0 0 0 8%;align-self:end;position:relative;transform:rotate(-2deg);background:#fff;padding:10px 10px 12px;border:2px solid var(--ink);box-shadow:6px 6px 0 var(--ink)}
+  .fa-photo::before{content:"";position:absolute;top:-12px;left:50%;width:96px;height:24px;margin-left:-48px;background:rgba(214,240,80,.85);transform:rotate(3deg)}
+  .fa-photo img{width:100%;aspect-ratio:6/5;object-fit:cover}
+  .fa-hero .fa-card{margin-top:-64px;align-self:start}
   .fa-card{position:relative;background:var(--card);border:2px solid var(--ink);border-radius:14px;box-shadow:10px 10px 0 var(--ink);padding:30px 26px 22px;transform:rotate(1.2deg);background-image:repeating-linear-gradient(transparent 0 33px,#e7e5dc 33px 34px)}
   .fa-clip{position:absolute;top:-16px;left:50%;width:92px;height:28px;margin-left:-46px;background:#2e3a3a;border-radius:7px}
   .fa-card .fa-card-h{display:flex;justify-content:space-between;align-items:baseline;font:700 30px/1 "Big Shoulders",sans-serif;text-transform:uppercase;border-bottom:2px solid var(--ink);padding-bottom:12px;margin-bottom:6px}
@@ -72,7 +77,24 @@
     .fa-nav,.fa-head .fa-btn{display:none}
     .fa-hero,.fa-start,.fa-visit{grid-template-columns:1fr}
     .fa-card{transform:none;box-shadow:6px 6px 0 var(--ink)}
+    .fa-hero>div:first-child{grid-row:auto}
+    .fa-photo{order:-1;margin:6px 4px 0;transform:rotate(-1deg);padding:6px 6px 8px;box-shadow:4px 4px 0 var(--ink)}
+    .fa-photo::before{width:72px;height:18px;margin-left:-36px;top:-9px}
+    .fa-photo img{aspect-ratio:16/9}
+    .fa-hero .fa-card{margin-top:0}
     .fa-prices{grid-template-columns:1fr 1fr}
+  }
+  @media (max-width:560px){
+    .fa-hero{padding-top:14px;gap:28px}
+    .fa-kicker{font-size:12.5px;margin-bottom:10px}
+    h1{font-size:46px;margin-bottom:12px}
+    .fa-lead{font-size:16px;line-height:1.45;margin-bottom:16px}
+    .fa-card{padding-top:22px}
+    .fa-card .fa-card-h{font-size:24px;padding-bottom:8px}
+    .fa-card li{padding:10px 0}
+    .fa-actions{gap:10px;flex-wrap:nowrap}
+    .fa-actions .fa-btn{padding-inline:14px;font-size:15.5px}
+    .fa-news{margin-top:14px}
   }
   @media (max-width:480px){
     .fa-logo{font-size:24px}
@@ -94,7 +116,8 @@
   .fb-btn:hover{background:#ff8752}
   .fb-btn-lg{min-height:58px;padding:0 30px;font-size:21px}
   .fb-hero>*{min-width:0}
-  .fb-hero{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(32px,5vw,64px);padding:clamp(40px,6vw,80px) clamp(20px,4vw,48px);align-items:start}
+  .fb-photo{grid-column:1/-1;width:100%;aspect-ratio:5/2;max-height:200px;object-fit:cover;object-position:50% 30%;border-radius:14px;border:1px solid var(--line)}
+  .fb-hero{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(24px,4vw,44px) clamp(32px,5vw,64px);padding:clamp(20px,3vw,40px) clamp(20px,4vw,48px) clamp(40px,6vw,80px);align-items:start}
   .fb-kicker{font:600 17px/1 "Barlow Condensed",sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--orange);margin-bottom:18px}
   h1{font:800 clamp(56px,7vw,104px)/.9 "Barlow Condensed",sans-serif;text-transform:uppercase;margin-bottom:24px}
   h1 span{color:var(--orange)}
@@ -135,6 +158,7 @@
   .dock a:last-child{background:var(--orange);color:#140a04}
   @media (max-width:1000px){
     .fb-hero{grid-template-columns:1fr}
+    .fb-photo{aspect-ratio:2/1}
     .fb-classes{grid-template-columns:1fr 1fr}
     .fb-split{grid-template-columns:1fr}
     .fb-visit-grid{grid-template-columns:1fr 1fr}
@@ -164,8 +188,18 @@
   .fc-btn{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:0 28px;border-radius:14px;background:var(--green);color:#fff;text-decoration:none;font-weight:700;font-size:16.5px}
   .fc-btn:hover{background:#163729}
   .fc-call{color:var(--green);font-weight:600;text-underline-offset:4px}
-  .fc-chart{background:#fffaf2;border-radius:28px;padding:24px 24px 18px;box-shadow:0 1px 0 var(--sand2),0 20px 40px -24px rgba(60,40,10,.25)}
-  .fc-chart figcaption{font-size:14px;color:var(--muted);margin-top:8px}
+  .fc-photo{margin:0;justify-self:end;width:min(380px,100%)}
+  .fc-photo img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:200px 200px 28px 28px}
+  .fc-plan-wrap{padding-bottom:clamp(56px,7vw,96px)}
+  .fc-plan-wrap .fc-plan{max-width:760px;margin:0 auto}
+  .fc-plan{background:#fffaf2;border-radius:28px;padding:clamp(22px,3vw,34px);box-shadow:0 1px 0 var(--sand2),0 20px 40px -24px rgba(60,40,10,.25)}
+  .fc-plan-tag{font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#a4501f;margin-bottom:8px}
+  .fc-plan h2{font-size:clamp(26px,2.6vw,34px);margin-bottom:14px}
+  .fc-plan li{display:grid;grid-template-columns:96px 1fr;gap:16px;padding:16px 0;border-top:1.5px solid var(--sand2)}
+  .fc-plan li>span{font-weight:700;font-size:14px;color:#1f4a3a;padding-top:3px}
+  .fc-plan h3{font-size:18px;margin-bottom:4px}
+  .fc-plan li p{font-size:15.5px;color:var(--muted);line-height:1.5}
+  .fc-plan-note{font-size:14px;color:var(--muted);border-top:1.5px solid var(--sand2);padding-top:14px}
   .fc-band{background:var(--green);color:#f1ece2;padding:clamp(56px,7vw,96px) 0}
   h2{font:800 clamp(30px,3.4vw,44px)/1.1 "Montserrat",sans-serif;letter-spacing:-.035em;margin-bottom:28px}
   .fc-steps{display:grid;grid-template-columns:repeat(3,1fr);gap:32px;counter-reset:s}
@@ -196,6 +230,8 @@
   .dock a:last-child{background:var(--green);color:#fff}
   @media (max-width:860px){
     .fc-hero,.fc-two{grid-template-columns:1fr}
+    .fc-photo{order:-1;justify-self:stretch;width:auto}
+    .fc-photo img{aspect-ratio:16/10;border-radius:120px 120px 20px 20px;object-position:50% 6%}
     .fc-steps{grid-template-columns:1fr;gap:20px}
     .fc-link{display:none}
   }
