@@ -21,7 +21,7 @@
 <a class="skip" href="#site">Skip to the website</a>
 
 <!-- One Studio controls: sample notice, portfolio link and style switch. Not part of the business's site. -->
-<p class="os-note"><strong>Sample website.</strong> One Salon is a made-up business. Prices, people and reviews are examples, and the Book buttons are pretend.</p>
+<aside class="os-note" aria-label="Sample notice"><strong>Sample website.</strong> One Salon is a made-up business. Prices, people and reviews are examples, and the Book buttons are pretend. <a class="os-note-start" href="../../contact.html">Want a site like this? Get my site started →</a></aside>
 <div class="os-bar" role="region" aria-label="One Studio sample controls">
   <a class="os-home" href="../../index.html">← <span class="os-long">One Studio </span>portfolio</a>
   <div class="os-switch" role="group" aria-label="Website style">
@@ -29,12 +29,13 @@
     <button type="button" data-pick="bold" aria-pressed="false">Bold</button>
     <button type="button" data-pick="fresh" aria-pressed="false">Fresh</button>
   </div>
+  <a class="os-start" href="../../contact.html">Get my site started</a>
 </div>
 
-<div id="site" tabindex="-1">
+<main id="site" tabindex="-1">
 
 <!-- ============ SOFT: blush, serif and arches ============ -->
-<div class="style is-on" id="s-soft" data-theme="#fbf1ec" aria-label="Soft style">
+<div class="style is-on" id="s-soft" data-theme="#fbf1ec">
   <header class="sa-head sa-wrap">
     <a class="sa-logo" href="#s-soft"><svg viewBox="0 0 40 40" width="38" height="38" aria-hidden="true"><path d="M8 36V18a12 12 0 0 1 24 0v18" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M20 30c0-7 3-11 7-13-1 5-3 9-7 13zm0 0c0-6-2-9-6-11 0 4 2 8 6 11z" fill="#b4573e"/></svg><span>One Salon</span></a>
     <nav class="sa-nav" aria-label="Soft style sections"><a href="#sa-menu">Prices</a><a href="#sa-team">Stylists</a><a href="#sa-visit">Visit</a></nav>
@@ -120,7 +121,7 @@
 </div>
 
 <!-- ============ BOLD: black, condensed type and photo strips ============ -->
-<div class="style" id="s-bold" data-theme="#0e0e0e" aria-label="Bold style">
+<div class="style" id="s-bold" data-theme="#0e0e0e">
   <header class="sb-head">
     <a class="sb-logo" href="#s-bold">One<span>/</span>Salon</a>
     <nav class="sb-nav" aria-label="Bold style sections"><a href="#sb-prices">Prices</a><a href="#sb-visit">Hours</a></nav>
@@ -131,7 +132,7 @@
     <p class="sb-kicker">Kensington, Calgary · Cuts &amp; colour</p>
     <h1 id="sb-h1">Good hair <span>grows out</span> well.</h1>
     <div class="sb-strips">
-      <figure><img src="img/cut-860.webp" srcset="img/cut-480.webp 480w, img/cut-860.webp 860w" sizes="(max-width: 760px) 50vw, 25vw" width="860" height="645" fetchpriority="high" alt="A stylist blow-drying long hair with a round brush."><figcaption>Cut</figcaption></figure>
+      <figure><img src="img/cut-860.webp" srcset="img/cut-480.webp 480w, img/cut-860.webp 860w" sizes="(max-width: 760px) 50vw, 25vw" width="860" height="645" alt="A stylist blow-drying long hair with a round brush."><figcaption>Cut</figcaption></figure>
       <figure><img src="img/balayage-860.webp" srcset="img/balayage-480.webp 480w, img/balayage-860.webp 860w" sizes="(max-width: 760px) 50vw, 25vw" width="860" height="645" alt="Softly waved hair with a honey balayage."><figcaption>Balayage</figcaption></figure>
       <figure><img src="img/root-860.webp" srcset="img/root-480.webp 480w, img/root-860.webp 860w" sizes="(max-width: 760px) 50vw, 25vw" width="860" height="645" alt="A client's hair being rinsed at the basin."><figcaption>Colour</figcaption></figure>
       <figure><img src="img/updo-860.webp" srcset="img/updo-480.webp 480w, img/updo-860.webp 860w" sizes="(max-width: 760px) 50vw, 25vw" width="860" height="645" alt="A braided updo with a red hair ornament."><figcaption>Updo</figcaption></figure>
@@ -191,7 +192,7 @@
 </div>
 
 <!-- ============ FRESH: mint, rounded and friendly tiles ============ -->
-<div class="style" id="s-fresh" data-theme="#f2faf6" aria-label="Fresh style">
+<div class="style" id="s-fresh" data-theme="#f2faf6">
   <header class="sc-head sc-wrap">
     <a class="sc-logo" href="#s-fresh"><span class="sc-dot" aria-hidden="true"></span>one salon</a>
     <a class="sc-btn sc-btn-sm" href="#book" data-book>Book</a>
@@ -204,7 +205,7 @@
       <p>Friendly cuts and colour, with a stylist who explains what they're doing and how to keep it looking good at home.</p>
       <div class="sc-actions"><a class="sc-btn" href="#book" data-book>Book online</a><a class="sc-ghost" href="tel:+14035550163">Call us</a></div>
     </div>
-    <figure class="sc-tile sc-photo"><img src="img/cut-860.webp" srcset="img/cut-480.webp 480w, img/cut-860.webp 860w" sizes="(max-width: 760px) 92vw, 40vw" width="860" height="645" fetchpriority="high" alt="A stylist blow-drying a client's long hair with a round brush."></figure>
+    <figure class="sc-tile sc-photo"><img src="img/cut-860.webp" srcset="img/cut-480.webp 480w, img/cut-860.webp 860w" sizes="(max-width: 760px) 92vw, 40vw" width="860" height="645" alt="A stylist blow-drying a client's long hair with a round brush."></figure>
     <div class="sc-tile sc-rate"><p class="sc-big">4.9</p><p><span aria-hidden="true">★★★★★</span><br>112 sample reviews</p></div>
     <div class="sc-tile sc-late"><p class="sc-big">8 pm</p><p>Open late on Thursday and Friday</p></div>
     <div class="sc-tile sc-new"><p class="sc-big">15 min</p><p>Free chat before a big change</p></div>
@@ -273,7 +274,7 @@
   <div class="dock"><a href="tel:+14035550163">Call</a><a href="#book" data-book>Book online</a></div>
 </div>
 
-</div>
+</main>
 
 <footer class="os-foot">
   <p><strong>A One Studio sample website.</strong> One Salon is a made-up business. Prices, people and reviews are examples, and the Book buttons are pretend. Photos are stock images used under the Unsplash Licence, not work from this salon. Type is self-hosted under the SIL Open Font Licence.</p>

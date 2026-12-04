@@ -12,6 +12,8 @@
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://onelab-hub.github.io/one-studio/img/work/one-fit-1200.webp">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../shared/fonts/bigshoulders-bold.woff" as="font" type="font/woff" crossorigin>
+<link rel="preload" href="../shared/fonts/instrumentsans.woff" as="font" type="font/woff" crossorigin>
 <link rel="stylesheet" href="../shared/os.css">
 <link rel="stylesheet" href="../shared/fonts.css">
 <link rel="stylesheet" href="style.css">
@@ -21,7 +23,7 @@
 <a class="skip" href="#site">Skip to the website</a>
 
 <!-- One Studio controls: sample notice, portfolio link and style switch. Not part of the business's site. -->
-<p class="os-note"><strong>Sample website.</strong> One Fit is a made-up business. Prices, people, classes and reviews are examples, and the Book buttons are pretend.</p>
+<aside class="os-note" aria-label="Sample notice"><strong>Sample website.</strong> One Fit is a made-up business. Prices, people, classes and reviews are examples, and the Book buttons are pretend. <a class="os-note-start" href="../../contact.html">Want a site like this? Get my site started →</a></aside>
 <div class="os-bar" role="region" aria-label="One Studio sample controls">
   <a class="os-home" href="../../index.html">← <span class="os-long">One Studio </span>portfolio</a>
   <div class="os-switch" role="group" aria-label="Website style">
@@ -29,12 +31,13 @@
     <button type="button" data-pick="studio" aria-pressed="false">Studio</button>
     <button type="button" data-pick="steady" aria-pressed="false">Steady</button>
   </div>
+  <a class="os-start" href="../../contact.html">Get my site started</a>
 </div>
 
-<div id="site" tabindex="-1">
+<main id="site" tabindex="-1">
 
 <!-- ============ COACH: the coach's clipboard of your first session ============ -->
-<div class="style is-on" id="s-coach" data-theme="#f1f0ea" aria-label="Coach style">
+<div class="style is-on" id="s-coach" data-theme="#f1f0ea">
   <header class="fa-head fa-wrap">
     <a class="fa-logo" href="#s-coach"><svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#d9f24a" stroke="#151515" stroke-width="2"/><path d="M8 11v10M12 8v16M20 8v16M24 11v10M12 16h8" stroke="#151515" stroke-width="3" stroke-linecap="round"/></svg>ONE FIT <em>with Jo</em></a>
     <nav class="fa-nav" aria-label="Coach style sections"><a href="#fa-prices">Prices</a><a href="#fa-start">Start here</a></nav>
@@ -48,9 +51,9 @@
       <div class="fa-actions"><a class="fa-btn" href="#book" data-book>Book a free intro call</a><a class="fa-btn fa-btn-ghost" href="#fa-prices">See prices</a></div>
       <!-- EDIT: announcement --><p class="fa-news">New-year spots are open: two morning times left.</p><!-- /EDIT -->
     </div>
-    <div class="fa-card" aria-label="What happens in your first session">
+    <div class="fa-card" role="group" aria-label="What happens in your first session">
       <div class="fa-clip" aria-hidden="true"></div>
-      <p class="fa-card-h">Your first session <span>60 min</span></p>
+      <h2 class="fa-card-h">Your first session <span>60 min</span></h2>
       <ol>
         <li><b>01</b><div><h3>Chat</h3><p>Your goals, your week, old injuries</p></div><i>15′</i></li>
         <li><b>02</b><div><h3>Move check</h3><p>How you squat, hinge, push and pull</p></div><i>10′</i></li>
@@ -89,7 +92,7 @@
 </div>
 
 <!-- ============ STUDIO: a small-group timetable you can book from ============ -->
-<div class="style" id="s-studio" data-theme="#0e1a2b" aria-label="Studio style">
+<div class="style" id="s-studio" data-theme="#0e1a2b">
   <header class="fb-head">
     <a class="fb-logo" href="#s-studio"><span aria-hidden="true">1</span>ONE FIT STUDIO</a>
     <a class="fb-tel" href="tel:+14035550178">403-555-0178</a>
@@ -146,7 +149,7 @@
 </div>
 
 <!-- ============ STEADY: a calm 12-week story for people starting later ============ -->
-<div class="style" id="s-steady" data-theme="#f5efe6" aria-label="Steady style">
+<div class="style" id="s-steady" data-theme="#f5efe6">
   <header class="fc-head fc-wrap">
     <a class="fc-logo" href="#s-steady">one fit<span>.</span></a>
     <a class="fc-link" href="#book" data-book>Book a free chat</a>
@@ -213,7 +216,7 @@
   <div class="dock"><a href="tel:+14035550178">Call</a><a href="#book" data-book>Book a free chat</a></div>
 </div>
 
-</div>
+</main>
 
 <footer class="os-foot">
   <p><strong>A One Studio sample website.</strong> One Fit is a made-up business. Prices, people, classes and reviews are examples, and the Book buttons are pretend. No photos: the coach's card, timetable and progress chart are drawn in code. Type is self-hosted under the SIL Open Font Licence.</p>

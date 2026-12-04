@@ -12,6 +12,8 @@
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://onelab-hub.github.io/one-studio/img/work/one-pet-1200.webp">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/bricolage.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/figtree.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../shared/fonts.css">
 <link rel="stylesheet" href="style.css">
 <script src="details.js"></script>
@@ -21,7 +23,7 @@
 <a class="skip" href="#site">Skip to the website</a>
 
 <!-- One Studio controls: sample notice, portfolio link and style switch. Not part of the business's site. -->
-<p class="os-note"><strong>Sample website.</strong> <span data-f="notice">One Pet is a made-up business. Prices and reviews are examples, and the Book buttons are pretend.</span></p>
+<aside class="os-note" aria-label="Sample notice"><strong>Sample website.</strong> <span data-f="notice">One Pet is a made-up business. Prices and reviews are examples, and the Book buttons are pretend.</span> <a class="os-note-start" href="../../contact.html">Want a site like this? Get my site started →</a></aside>
 <div class="os-bar" role="region" aria-label="One Studio sample controls">
   <a class="os-home" href="../../index.html">← <span class="os-long">One Studio </span>portfolio</a>
   <div class="os-switch" role="group" aria-label="Website style">
@@ -29,12 +31,13 @@
     <button type="button" data-pick="warm" aria-pressed="false">Warm</button>
     <button type="button" data-pick="calm" aria-pressed="false">Calm</button>
   </div>
+  <a class="os-start" href="../../contact.html">Get my site started</a>
 </div>
 
-<div id="site" tabindex="-1">
+<main id="site" tabindex="-1">
 
 <!-- ============ PLAYFUL (shown first): from the Spruce sample, at Starter scope ============ -->
-<div class="style s-play is-on" id="s-playful" aria-label="Playful style">
+<div class="style s-play is-on" id="s-playful">
   <header class="p-head">
     <div class="p-head-in">
       <a class="p-logo" href="#s-playful">
@@ -53,7 +56,7 @@
     <div class="p-hero-in">
       <div class="p-hero-copy">
         <p class="p-kicker"><span data-f="kind"></span> in <span data-f="area"></span></p>
-        <h1 id="p-h1" data-f="headlines.playful"></h1>
+        <h1 id="p-h1" data-f="headlines.playful">Muddy in. Fluffy out.</h1>
         <p class="p-lead" data-f="intro"></p>
         <div class="p-actions">
           <a class="p-btn p-btn-lg" href="#book" data-book>Book a groom</a>
@@ -62,7 +65,7 @@
         <p class="p-news" data-if="announcement"><span data-f="announcement"></span></p>
       </div>
       <div class="p-hero-photo">
-        <img src="img/schnauzer-1100.webp" srcset="img/schnauzer-640.webp 640w, img/schnauzer-1100.webp 1100w" sizes="(max-width: 760px) 100vw, 46vw" width="1100" height="1375" loading="lazy" alt="A grey and white miniature schnauzer with a fresh trim and fluffy ears, in front of a yellow wall.">
+        <img src="img/schnauzer-1100.webp" srcset="img/schnauzer-640.webp 640w, img/schnauzer-1100.webp 1100w" sizes="(max-width: 760px) 100vw, 46vw" width="1100" height="1375" fetchpriority="high" alt="A grey and white miniature schnauzer with a fresh trim and fluffy ears, in front of a yellow wall.">
       </div>
     </div>
   </section>
@@ -72,7 +75,7 @@
       <h2 id="p-wall">Fresh off the table.</h2>
       <p>Bring a photo of the look you like, or pick one of these. We'll agree on it together at drop-off.</p>
     </div>
-    <ul class="p-wall-list" role="list">
+    <ul class="p-wall-list" role="list" tabindex="0" aria-label="Recent grooms, scroll sideways for more">
       <li style="--tile:#8dc276"><img src="img/teddy-760.webp" srcset="img/teddy-480.webp 480w, img/teddy-760.webp 760w" sizes="(max-width: 760px) 66vw, 19vw" width="760" height="950" loading="lazy" alt="A small fluffy tan dog with a rounded teddy-bear face on a green backdrop."><h3>Teddy trim</h3><p>Round face, even coat all over.</p></li>
       <li style="--tile:#e8b232"><img src="img/afghan-760.webp" srcset="img/afghan-480.webp 480w, img/afghan-760.webp 760w" sizes="(max-width: 760px) 66vw, 19vw" width="760" height="950" loading="lazy" alt="An Afghan hound with a long, brushed-out silver coat on a mustard backdrop."><h3>Long-coat brush-out</h3><p>Length stays, tangles go.</p></li>
       <li style="--tile:#b01c2e"><img src="img/shihtzu-red-760.webp" srcset="img/shihtzu-red-480.webp 480w, img/shihtzu-red-760.webp 760w" sizes="(max-width: 760px) 66vw, 19vw" width="760" height="950" loading="lazy" alt="A small shaggy shih tzu mix in a red sweater on a red backdrop."><h3>Face, feet &amp; tidy</h3><p>Neat between full grooms.</p></li>
@@ -123,18 +126,18 @@
         <h2 id="p-find-h">Find us</h2>
         <p class="p-addr" data-f="address"></p>
         <p data-f="directions"></p>
-        <p class="p-actions"><a class="p-btn" href="#book" data-book>Book a groom</a><a class="p-btn p-btn-ghost" data-href="map" target="_blank" rel="noopener">Map<span class="sr"> (opens in a new tab)</span></a></p>
+        <p class="p-actions"><a class="p-btn" href="#book" data-book>Book a groom</a><a class="p-btn p-btn-ghost" data-href="map" href="https://www.openstreetmap.org/search?query=Northwest%20Calgary" target="_blank" rel="noopener">Map<span class="sr"> (opens in a new tab)</span></a></p>
       </div>
       <div><h3>Hours</h3><table class="hours"><tbody data-list="hours"></tbody></table></div>
       <div><h3>Good to know</h3><div class="faq" data-list="policies"></div></div>
     </div>
   </section>
 
-  <footer class="p-foot"><span class="p-foot-mark" data-f="name"></span><span><span data-f="kind"></span> · <span data-f="area"></span> · <a data-href="tel"><span data-f="phone"></span></a></span></footer>
+  <footer class="p-foot"><span class="p-foot-mark" data-f="name"></span><span><span data-f="kind"></span> · <span data-f="area"></span> · <a data-href="tel" href="tel:+14035550142"><span data-f="phone">403-555-0142</span></a></span></footer>
 </div>
 
 <!-- ============ WARM: the groomer down the street (minimal) ============ -->
-<div class="style s-warm" id="s-warm" aria-label="Warm style">
+<div class="style s-warm" id="s-warm">
   <header class="w-head w-wrap">
     <a class="w-logo" href="#s-warm">
       <svg class="w-mark" viewBox="0 0 36 32" width="36" height="32" aria-hidden="true"><path d="M2 9h32l-3-7H5z" fill="#b8492a"/><path d="M2 9h8v3.2a4 4 0 0 1-8 0zM18 9h8v3.2a4 4 0 0 1-8 0z" fill="#b8492a"/><path d="M10 9h8v3.2a4 4 0 0 1-8 0zM26 9h8v3.2a4 4 0 0 1-8 0z" fill="#f3d9cf"/><path d="M5 16.5V30h26V16.5" fill="none" stroke="#23201d" stroke-width="2"/><path d="M14 30v-7.5h8V30" fill="none" stroke="#23201d" stroke-width="2"/></svg>
@@ -147,7 +150,7 @@
   <section class="w-hero w-wrap" aria-labelledby="w-h1">
     <div class="w-hero-copy">
       <p class="w-open"><span class="w-dot" aria-hidden="true"></span><span data-f="kind"></span> on your street in <span data-f="area"></span></p>
-      <h1 id="w-h1" data-f="headlines.warm"></h1>
+      <h1 id="w-h1" data-f="headlines.warm">Good grooming, just down the street.</h1>
       <p class="w-lead" data-f="intro"></p>
       <div class="w-actions">
         <a class="w-btn" href="#book" data-book>Book a groom</a>
@@ -156,12 +159,13 @@
       <p class="w-news" data-if="announcement"><span data-f="announcement"></span></p>
     </div>
     <figure class="w-hero-photo">
-      <img src="img/shihtzu-bow-760.webp" srcset="img/shihtzu-bow-480.webp 480w, img/shihtzu-bow-760.webp 760w" sizes="(max-width: 760px) 80vw, 34vw" width="760" height="950" fetchpriority="high" alt="A black and white shih tzu with a red bow in its topknot, tongue out, against a pale wall.">
+      <img src="img/shihtzu-bow-760.webp" srcset="img/shihtzu-bow-480.webp 480w, img/shihtzu-bow-760.webp 760w" sizes="(max-width: 760px) 80vw, 34vw" width="760" height="950" alt="A black and white shih tzu with a red bow in its topknot, tongue out, against a pale wall.">
       <figcaption>Topknot &amp; bow, fresh off the table.</figcaption>
     </figure>
   </section>
 
-  <section class="w-promises w-wrap" aria-label="How we look after your dog">
+  <section class="w-promises w-wrap" aria-labelledby="w-promises-h">
+    <h2 class="sr" id="w-promises-h">How we look after your dog</h2>
     <ol data-list="promises" data-v="warm"></ol>
   </section>
 
@@ -187,7 +191,7 @@
       <h2 id="w-visit-h">Come by</h2>
       <p class="w-addr" data-f="address"></p>
       <p data-f="directions"></p>
-      <p><a class="w-textlink" data-href="map" target="_blank" rel="noopener">Open the map<span class="sr"> (opens in a new tab)</span></a></p>
+      <p><a class="w-textlink" data-href="map" href="https://www.openstreetmap.org/search?query=Northwest%20Calgary" target="_blank" rel="noopener">Open the map<span class="sr"> (opens in a new tab)</span></a></p>
     </div>
     <div>
       <h3>Hours</h3>
@@ -199,11 +203,11 @@
     </div>
   </section>
 
-  <footer class="w-foot w-wrap"><span data-f="name"></span> · <span data-f="kind"></span> in <span data-f="area"></span> · <a data-href="tel"><span data-f="phone"></span></a></footer>
+  <footer class="w-foot w-wrap"><span data-f="name"></span> · <span data-f="kind"></span> in <span data-f="area"></span> · <a data-href="tel" href="tel:+14035550142"><span data-f="phone">403-555-0142</span></a></footer>
 </div>
 
 <!-- ============ CALM: a quiet spa visit, photo beside the page ============ -->
-<div class="style s-calm" id="s-calm" aria-label="Calm style">
+<div class="style s-calm" id="s-calm">
   <div class="c-layout">
     <div class="c-side">
       <img src="img/bath-1200.webp" srcset="img/bath-700.webp 700w, img/bath-1200.webp 1200w" sizes="(max-width: 900px) 100vw, 46vw" width="1200" height="800" alt="A groomer gently working through the coat of a relaxed golden retriever in soft window light.">
@@ -219,7 +223,7 @@
       </header>
 
       <section class="c-hero" aria-labelledby="c-h1">
-        <h1 id="c-h1" data-f="headlines.calm"></h1>
+        <h1 id="c-h1" data-f="headlines.calm">Quiet, careful grooming, one dog at a time.</h1>
         <p class="c-lead" data-f="intro"></p>
         <div class="c-actions">
           <a class="c-btn" href="#book" data-book>Book an appointment</a>
@@ -248,27 +252,27 @@
         <h2 id="c-info-h">Before your visit</h2>
         <div class="c-info-grid">
           <div><h3>Hours</h3><table class="hours"><tbody data-list="hours"></tbody></table></div>
-          <div><h3>Where</h3><p data-f="address"></p><p class="c-small" data-f="directions"></p><p><a class="c-textlink" data-href="map" target="_blank" rel="noopener">Map<span class="sr"> (opens in a new tab)</span></a></p></div>
+          <div><h3>Where</h3><p data-f="address"></p><p class="c-small" data-f="directions"></p><p><a class="c-textlink" data-href="map" href="https://www.openstreetmap.org/search?query=Northwest%20Calgary" target="_blank" rel="noopener">Map<span class="sr"> (opens in a new tab)</span></a></p></div>
         </div>
         <div class="faq" data-list="policies"></div>
       </section>
 
-      <footer class="c-foot"><span data-f="name"></span> · <span data-f="area"></span> · <a data-href="tel"><span data-f="phone"></span></a></footer>
+      <footer class="c-foot"><span data-f="name"></span> · <span data-f="area"></span> · <a data-href="tel" href="tel:+14035550142"><span data-f="phone">403-555-0142</span></a></footer>
     </div>
   </div>
 </div>
 
-</div>
+</main>
 
 <footer class="os-foot">
   <p><strong>A One Studio sample website.</strong> <span data-f="notice"></span> Photos are stock images used under the Unsplash Licence, not dogs groomed here. Type is self-hosted under the SIL Open Font Licence.</p>
   <p><a href="../../index.html">← Back to the One Studio portfolio</a></p>
 </footer>
 
-<div class="dock" aria-label="Quick actions">
-  <a class="dock-call" data-href="tel">Call</a>
+<nav class="dock" aria-label="Quick actions">
+  <a class="dock-call" data-href="tel" href="tel:+14035550142">Call</a>
   <a class="dock-book" href="#book" data-book>Book a groom</a>
-</div>
+</nav>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <noscript><p class="os-noscript">Please turn on JavaScript to see the three styles of this sample.</p></noscript>
 </body>
