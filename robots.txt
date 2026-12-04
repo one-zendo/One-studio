@@ -1,4 +1,14 @@
 User-agent: *
 Allow: /
+Disallow: /ops/
+Disallow: /scripts/
+Disallow: /.github/
+Disallow: /.claude/
+Disallow: /AGENTS.md
+Disallow: /AI-WORKFLOW.md
+Disallow: /DESIGN-PRINCIPLE.md
+Disallow: /HANDOVER.md
+Disallow: /README.md
+Disallow: /work/*/BRIEF.md
 
 Sitemap: https://onelab-hub.github.io/one-studio/sitemap.xml

@@ -3,7 +3,7 @@
 One Studio portfolio sample 06. **Made-up business.** No client information. Replaces Northgrade Industrial (removed 2026-12-01: large commercial contractors are not One Studio's customers).
 
 ## Brief
-The founder chose a solo personal trainer to represent one-person local businesses. Built at **Starter scale** (CA$149 package): three pages and a "Book a free call" button linked to the trainer's booking app.
+The founder chose a solo personal trainer to represent one-person local businesses. Built at **Starter scale** (CA$189 package): three pages and a "Book a free call" button linked to the trainer's booking app.
 
 ## Business as defined
 - **Name:** Steady Strength with Jo, a one-to-one strength coach in a private studio on 4 Street SW, Mission, Calgary. No street number. Phone 403-555-0178 (555 sample range).

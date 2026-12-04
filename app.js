@@ -5,6 +5,8 @@ const set=o=>{b.setAttribute('aria-expanded',String(o));l.classList.toggle('open
 b.addEventListener('click',()=>set(b.getAttribute('aria-expanded')!=='true'));
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&l.classList.contains('open')){set(false);b.focus();}});
 l.addEventListener('click',e=>{if(e.target.closest('a'))set(false);});})();
+(()=>{const c=document.getElementById('copy-email'),s=document.getElementById('copy-status');if(!c||!navigator.clipboard)return;c.hidden=false;
+c.addEventListener('click',()=>navigator.clipboard.writeText(c.dataset.email).then(()=>{if(s)s.textContent='Email address copied. Paste it into any email app.';},()=>{if(s)s.textContent='Copy didn’t work here. The address is onestudio.page@gmail.com.';}));})();
 const form=document.querySelector('#brief'),status=document.querySelector('#status');
 if(form){
 form.addEventListener('input',e=>{if(e.target.setCustomValidity)e.target.setCustomValidity('');if(status)status.textContent='';});

@@ -271,3 +271,19 @@ form .button{width:100%}
 @media (max-width:1020px){.home-grid>.work-card:last-child:nth-child(3n+1){grid-column:auto;display:flex}.home-grid>.work-card:last-child:nth-child(3n+1) .work-shot{border-right:0;border-bottom:1px solid var(--line)}.home-grid>.work-card:last-child:nth-child(odd){grid-column:1/-1;display:grid}.home-grid>.work-card:last-child:nth-child(odd) .work-shot{border-bottom:0;border-right:1px solid var(--line)}}
 @media (max-width:760px){.work-grid:not(.home-grid)>.work-card:last-child:nth-child(odd){display:flex}.work-grid:not(.home-grid)>.work-card:last-child:nth-child(odd) .work-shot{border-right:0;border-bottom:1px solid var(--line)}}
 @media (max-width:640px){.home-grid>.work-card:last-child:nth-child(n){grid-column:auto;display:flex}.home-grid>.work-card:last-child:nth-child(n) .work-shot{border-right:0;border-bottom:1px solid var(--line)}}
+/* improvement pass 2026-12 */
+.lead-strong{color:var(--ink);font-weight:600}
+.hero-phones{margin-bottom:28px}
+.hero-phones figcaption{bottom:-36px}
+.care-home{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px;padding:clamp(24px,5vw,48px);background:var(--surface);border:1px solid var(--line);border-radius:var(--radius)}
+.care-home h2{font-size:clamp(28px,3.6vw,44px)}
+.site-foot ul{gap:0}
+.site-foot ul a{display:inline-flex;align-items:center;min-height:44px}
+.textlink{display:inline-flex;align-items:center;min-height:44px}
+.copy-row{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px}
+.button.small{min-height:44px;padding:8px 14px;font-size:15px}
+.notfound{padding-block:clamp(56px,9vw,120px)}
+.notfound ul{list-style:none;padding:0;margin:24px 0 0;display:flex;flex-wrap:wrap;gap:8px 24px}
+@media (max-width:760px){.care-home{grid-template-columns:1fr}}
+.care-price{font-weight:750;font-size:clamp(32px,4vw,44px);letter-spacing:-.05em;line-height:1.1;margin:0 0 12px;color:var(--blue)}
+.care-price small{font-size:16px;letter-spacing:0;color:var(--muted);font-weight:600}

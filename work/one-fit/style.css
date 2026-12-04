@@ -26,8 +26,8 @@
   .fa-news{margin-top:20px;font-size:15px;color:var(--muted)}
   .fa-card{position:relative;background:var(--card);border:2px solid var(--ink);border-radius:14px;box-shadow:10px 10px 0 var(--ink);padding:30px 26px 22px;transform:rotate(1.2deg);background-image:repeating-linear-gradient(transparent 0 33px,#e7e5dc 33px 34px)}
   .fa-clip{position:absolute;top:-16px;left:50%;width:92px;height:28px;margin-left:-46px;background:#2e3a3a;border-radius:7px}
-  .fa-card-h{display:flex;justify-content:space-between;align-items:baseline;font:700 30px/1 "Big Shoulders",sans-serif;text-transform:uppercase;border-bottom:2px solid var(--ink);padding-bottom:12px;margin-bottom:6px}
-  .fa-card-h span{font:700 13px/1 "Instrument Sans",sans-serif;letter-spacing:.1em}
+  .fa-card .fa-card-h{display:flex;justify-content:space-between;align-items:baseline;font:700 30px/1 "Big Shoulders",sans-serif;text-transform:uppercase;border-bottom:2px solid var(--ink);padding-bottom:12px;margin-bottom:6px}
+  .fa-card .fa-card-h span{font:700 13px/1 "Instrument Sans",sans-serif;letter-spacing:.1em}
   .fa-card li{display:grid;grid-template-columns:42px 1fr auto;gap:12px;padding:14px 0;border-bottom:1.5px dashed #c9c6ba}
   .fa-card b{font:700 26px/1 "Big Shoulders",sans-serif}
   .fa-card i{font:700 26px/1 "Big Shoulders",sans-serif;font-style:normal}
