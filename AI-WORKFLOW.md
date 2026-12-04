@@ -5,8 +5,8 @@ The business side of One Studio (roles, approvals, weekly rhythm, client communi
 ## Roles in short
 - **Founder (Zee):** approves commitments, money, outreach templates, each site's final preview and go-live. Does not review leads, drafts or internal handoffs.
 - **Grokbot:** runs the business side and client communication as Zee's assistant, does prospect research (One OS sections 3 and 7; Dot is no longer on the team), runs the job orchestrator and opens Claude sessions when there is work.
-- **Claude:** design, site copy, builds, testing, this repository and the portfolio site. Client builds stay Claude-only.
-- **Codex (ChatGPT):** independent reviewer of every Claude pull request before Grokbot merges it; may also build on this portfolio repository only while Claude is paused or at its usage limit, with the same QA gate and Grokbot's review. Reviewed 18 December 2026.
+- **Claude:** design, site copy, builds, testing, this repository and the portfolio site. Client builds stay Claude-only; if Claude hits its limit, a client job stays Blocked.
+- **Codex (ChatGPT):** independent reviewer of every Claude pull request before Grokbot merges it; may also build on this portfolio repository (onelab-hub/one-studio) only while Claude is paused or at its usage limit, with the same QA gate (`scripts/qa_gate.py`), the qa-reviewer scorecard and Grokbot's review. Review on 18 December 2026: keep Codex only if its reviews caught real issues.
 - **QA bot (`scripts/qa.py`):** automatic technical checks.
 
 ## Handoffs
