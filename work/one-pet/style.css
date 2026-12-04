@@ -25,6 +25,7 @@ a{color:inherit}
 .style.is-on{display:block}
 
 /* ---------- One Studio sample controls (neutral, not part of the business's site) ---------- */
+.os-note-short{display:none}
 .os-note{margin:0;background:#1b1b1b;color:#ecebe7;font-size:13px;line-height:1.4;padding:8px 16px;text-align:center}
 .os-bar{position:sticky;top:0;z-index:40;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:8px clamp(12px,3vw,24px);background:rgba(255,255,255,.94);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid #e4e2dc;font-size:14px}
 .os-home{text-decoration:none;font-weight:600;padding:10px 4px;white-space:nowrap}
@@ -276,9 +277,10 @@ a{color:inherit}
 @media (max-width:760px){
   body{padding-bottom:78px}
   .os-long{display:none}
-  .os-note{font-size:12.5px;text-align:left;padding-block:4px}
+  .os-note{font-size:12px;line-height:1.35;text-align:left;padding:3px 14px}
   .os-note-more{display:none}
-  .os-bar{padding-block:6px}
+  .os-note-short{display:inline}
+  .os-bar{padding-block:4px}
   .os-switch button{padding:0 13px;font-size:13.5px;min-height:36px}
   .p-tel{display:none}
   .w-nav{display:none}
@@ -341,4 +343,4 @@ a{color:inherit}
 .os-start{text-decoration:none;font-weight:700;background:#1b1b1b;color:#fff;border-radius:999px;padding:0 16px;min-height:38px;display:inline-flex;align-items:center;white-space:nowrap}
 .os-start:hover{background:#000;text-decoration:underline}
 .os-note-start{display:none;color:#fff;font-weight:700;margin-left:4px}
-@media (max-width:700px){.os-start{display:none}.os-note-start{display:inline-block;padding:6px 0}}
+@media (max-width:700px){.os-start{display:none}.os-note-start{display:inline-block;padding:4px 0;margin-left:0}}
