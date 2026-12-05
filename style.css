@@ -321,3 +321,22 @@ form .button{width:100%;min-height:var(--large);margin-top:var(--s3)}
 .foot-bottom a{display:inline-flex;align-items:center;min-height:var(--target)}
 @media(max-width:600px){.foot-top{flex-direction:column;align-items:flex-start;gap:var(--s2)}.foot-top nav ul{gap:0 var(--s4)}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+
+/* Services packages: consistent hierarchy, restrained benefit icons and responsive layout. */
+.service-card{align-items:start;gap:clamp(24px,4vw,48px)}
+.service-offer{min-width:0;display:flex;flex-direction:column;align-items:flex-start}
+.service-offer h2{margin-bottom:var(--s2)}
+.service-offer>p:not(.eyebrow):not(.price){max-width:34ch}
+.service-offer .price{display:flex;align-items:baseline;flex-wrap:wrap;gap:8px;margin-top:var(--s4)}
+.service-offer .price small{margin-left:0}
+.service-offer .button{margin-top:var(--s3)}
+.service-includes{min-width:0}
+.service-includes h3{font-size:1rem;margin:0 0 var(--s3)}
+.service-benefits{list-style:none;padding:0;margin:0;display:grid;gap:var(--s3)}
+.service-benefits li{display:grid;grid-template-columns:24px minmax(0,1fr);gap:12px;align-items:start}
+.service-benefits svg{color:var(--action);margin-top:2px}
+.service-benefits strong{display:block;color:var(--ink);font-weight:600}
+.service-benefits p{font-size:.9375rem;color:var(--muted);margin:2px 0 0;line-height:1.5}
+.service-addon{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap;border-top:1px solid var(--outline);padding-top:var(--s3);margin:var(--s4) 0 var(--s2);font-size:.9375rem}
+.service-includes>.fine{margin-top:var(--s3)}
+@media(max-width:740px){.service-includes{border-top:1px solid var(--outline);padding-top:var(--s4)}.service-offer .button{width:100%;text-align:center}}
