@@ -1,0 +1,7 @@
+// Cloudflare Workers static assets for the One Studio portfolio (Worker "one-studio").
+// Connect this repo to the Worker in the Cloudflare dashboard; every merge to main then deploys.
+{
+  "name": "one-studio",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": "./", "not_found_handling": "404-page" }
+}
