@@ -39,26 +39,27 @@ p,li{line-height:1.42}
 .spark{width:12px;height:12px;flex:none;fill:var(--accent)}
 .ico{width:16px;height:16px;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .tag{display:inline-flex;align-items:center;min-height:28px;font-size:.875rem;color:var(--muted);background:var(--selected);border-radius:999px;padding:0 12px;margin-bottom:var(--s3)}
-/* header: frosted canvas, page tabs, one action */
-.site-head{position:sticky;top:0;z-index:10;background:rgba(245,245,247,.88);-webkit-backdrop-filter:blur(24px) saturate(125%);backdrop-filter:blur(24px) saturate(125%);border-bottom:1px solid rgba(24,24,27,.06)}
-.site-head .wrap{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:var(--s3);min-height:72px}
-.site-head .brand{justify-self:start;grid-column:1;grid-row:1}
-.brand{display:inline-flex;align-items:center;min-height:var(--target)}
+/* header: simple, single-row navigation */
+.site-head{position:sticky;top:0;z-index:10;background:rgba(245,245,247,.94);-webkit-backdrop-filter:blur(24px);backdrop-filter:blur(24px);border-bottom:1px solid var(--outline)}
+.site-head .wrap{display:flex;align-items:center;justify-content:space-between;gap:var(--s4);min-height:64px}
+.brand{display:inline-flex;align-items:center;min-height:var(--target);flex:none}
 .brand img{display:block;height:24px;width:auto}
-.nav{display:contents}
-.site-head .nav-links{grid-column:2;grid-row:1;justify-self:center}
-.site-head .nav .button{grid-column:3;grid-row:1;justify-self:end}
-.nav-links{display:flex;padding:var(--s1);border-radius:999px;background:var(--selected)}
-.nav-links a{display:inline-flex;align-items:center;justify-content:center;min-height:var(--target);padding:0 18px;border-radius:999px;font-size:1rem;font-weight:500;color:var(--muted);transition:background-color var(--standard-t) var(--ease),color var(--standard-t) var(--ease)}
-.nav-links a:hover{color:var(--ink)}
-.nav-links a[aria-current="page"]{background:var(--surface);color:var(--ink);box-shadow:0 1px 3px rgba(0,0,0,.08)}
-.nav .button{min-height:var(--target);font-size:1rem;padding:0 18px}
-@media (max-width:760px){
- .site-head .wrap{display:grid;grid-template-columns:1fr auto;gap:var(--s2);padding-block:var(--s2) var(--s3);min-height:0}
- .site-head .nav-links{grid-column:1/-1;grid-row:2;justify-self:stretch}
- .nav-links a{flex:1;padding:0 var(--s2);font-size:.9375rem}
- .site-head .nav .button{grid-column:2;grid-row:1;min-height:var(--target);padding:0 var(--s4)}
- html{scroll-padding-top:136px}
+.site-head .nav,.site-head .nav-links{display:flex;align-items:center;gap:var(--s5)}
+.site-head .nav-links a,.site-head .nav .button{display:inline-flex;align-items:center;justify-content:center;min-height:var(--target);padding:0;background:none;border:0;border-radius:0;box-shadow:none;color:var(--muted);font:500 .9375rem/1.25 Inter,sans-serif;white-space:nowrap;transition:color var(--quick) var(--ease)}
+.site-head .nav-links a:hover,.site-head .nav-links a[aria-current="page"]{color:var(--ink)}
+.site-head .nav .button{color:var(--action)}
+.site-head .nav .button:hover,.site-head .nav .button[aria-current="page"]{background:none;color:var(--action-ink)}
+@media (max-width:600px){
+ .site-head .wrap{min-height:56px;gap:var(--s3)}
+ .site-head .nav,.site-head .nav-links{gap:var(--s3)}
+ .site-head .brand img{height:20px}
+ .site-head .nav-links a,.site-head .nav .button{font-size:.8125rem}
+}
+@media (max-width:360px){
+ .site-head .wrap{gap:var(--s2)}
+ .site-head .nav,.site-head .nav-links{gap:var(--s2)}
+ .site-head .brand img{height:18px}
+ .site-head .nav-links a,.site-head .nav .button{font-size:.75rem}
 }
 /* buttons: primary, secondary (ghost) */
 .button{display:inline-flex;align-items:center;justify-content:center;gap:var(--s2);min-height:var(--standard);padding:0 var(--s4);border:0;border-radius:var(--button-radius);background:var(--action);color:#fff;font:500 1.1875rem/1.26 Inter,sans-serif;text-align:center;cursor:pointer;transition:background-color var(--quick) var(--ease)}
