@@ -25,7 +25,7 @@ Use it only for general procedures and approved public website source. Never com
 1. Sync main before editing and preserve unrelated work.
 2. Work on a branch and open a pull request.
 3. The QA bot must pass. Fix every error; never weaken a check.
-4. Every Claude pull request is reviewed by Codex before Grokbot merges it. The portfolio deploys from main and stops if QA fails.
+4. Every Claude pull request is reviewed by Codex before Grokbot merges it. The portfolio deploys from main through Cloudflare (Worker one-studio); merge only after the QA check passes.
 5. Report changed files, evidence and open items. Never mark unverified work complete.
 
 ## Start prompt for any agent
