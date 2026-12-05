@@ -11,4 +11,4 @@ Disallow: /HANDOVER.md
 Disallow: /README.md
 Disallow: /work/*/BRIEF.md
 
-Sitemap: https://onelab-hub.github.io/one-studio/sitemap.xml
+Sitemap: https://onestudiopage.ca/sitemap.xml

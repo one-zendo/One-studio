@@ -28,4 +28,4 @@ Preview locally: run `python3 -m http.server 8000` in this folder and open http:
 
 Client handover: `HANDOVER.md` is the template guide each client gets for updating their own hours, prices and contact details.
 
-QA: run `python3 scripts/qa.py .` before committing (and `--launch SITE_DIR` before a client site goes live). The QA bot runs on every pull request and blocks the deploy if it finds errors.
+QA: run `python3 scripts/qa.py .` before committing (and `--launch SITE_DIR` before a client site goes live). The QA bot runs on every pull request and on main. Hosting is Cloudflare only: the `one-studio` Worker (see `wrangler.jsonc`) deploys each merge to main at https://onestudiopage.ca. GitHub Pages is no longer used. Cloudflare doesn't wait for the QA bot, so only merge pull requests whose QA check has passed.

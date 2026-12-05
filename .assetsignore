@@ -4,7 +4,6 @@
 .gitignore
 .assetsignore
 wrangler.jsonc
-_config.yml
 *.md
 ops
 scripts
