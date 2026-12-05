@@ -1,0 +1,13 @@
+.git
+.github
+.claude
+.gitignore
+.assetsignore
+wrangler.jsonc
+_config.yml
+*.md
+ops
+scripts
+studies
+work/*/BRIEF.md
+work/*/review
